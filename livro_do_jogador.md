@@ -174,6 +174,7 @@ O personagem é **filho biológico de uma divindade.** Mãe ou pai imortal, outr
 - Os bônus de atributo do deus.
 - O atributo principal de PM ditado pelo deus.
 - A lista de heranças e escolhas do deus.
+- O **Traço de Sangue** do deus, se ele tiver um (Livro dos Poderes).
 
 A maioria dos jogadores cairá aqui.
 
@@ -212,13 +213,13 @@ Algumas linhagens existem, mas quase nunca aparecem: **filhos dos Três Grandes*
 Filhos de **Ares, Marte e Belona** não têm PM. Eles têm **Ímpeto** — uma reserva de fúria e aura divina que alimenta suas manifestações sobrenaturais (Coroa Vermelha, Olhar Aterrorizante, Grito de Guerra, etc).
 
 - **Ímpeto máximo = (modificador de Força + 1) × nível.**
-- **Exemplo.** A Cláudia, filha de Ares, nível 5, com For 18 (+4): Ímpeto = (4 + 1) × 5 = **25**. E quanto mais ela apanha, mais Ímpeto ganha — a dor, para um filho de Ares, é só mais lenha na fogueira.
+- **Exemplo.** A Cláudia, filha de Ares, nível 5, com For 18 (+4): Ímpeto = (4 + 1) × 5 = **25**. E cada golpe que ela leva rende mais um pouco de Ímpeto.
 
 Como ganha e recupera:
 - **Início de combate:** a guerra acende o guerreiro — ninguém entra numa briga com preguiça. Ao rolar iniciativa, se o seu Ímpeto estiver abaixo de **nível + mod For**, ele sobe até esse valor (sem passar do máximo).
 - **Descanso longo (dormir 8h):** recupera todo o Ímpeto.
 - **Em combate:** ganha **+1 Ímpeto cada vez que recebe dano** (a dor alimenta a fúria). Limitado ao máximo.
-- **Néctar e Ambrosia não recuperam Ímpeto** (é energia marcial, não vital).
+- **Néctar e Ambrosia não recuperam Ímpeto.**
 
 Habilidades passivas dos guerreiros (Fúria, Fortitude, Instinto de Batalha) **não custam Ímpeto** — são parte de quem o personagem é. Só as manifestações ativas/poderosas gastam o recurso.
 
@@ -263,7 +264,7 @@ Habilidades são os **treinos** de um semideus — o que você aprende na vida m
 - **Dom do deus:** escolha **1 Habilidade** ligada ao domínio do seu ancestral (filho de Atena → Saber dos Monstros; de Apolo → Primeiros Socorros ou Palco; de Hermes → Espreita; de Hécate → Domínio da Névoa). O Mestre valida.
 - **Por nível:** ganhe **+1 Habilidade nova** ao atingir os níveis **5, 10, 15 e 20** — você aprende sobrevivendo às missões.
 
-Um herói típico começa treinado em **3 Habilidades** e chega a **7** no nível 20: um especialista, não um faz-tudo.
+Um herói típico começa treinado em **3 Habilidades** e chega a **7** no nível 20.
 
 **Dom do deus — escolha 1 Habilidade do seu ancestral:**
 
@@ -294,7 +295,7 @@ Semideuses não são proficientes em "tudo" — cada um tem uma **arma-assinatur
 
 A **Arma Predileta** diz *qual arma* você domina; o **Estilo de Combate** diz *como você luta* — a escola marcial que move o seu corpo. Qualquer herói pode treinar um (até o mago sabe se virar com uma adaga numa emergência).
 
-Ter um estilo é **opcional**. Muitos heróis lutam "no talento" — Arma Predileta + as perícias de arma do deus bastam. Um estilo é um **aprofundamento marcial que se conquista treinando**; ninguém nasce esgrimista.
+Ter um estilo é **opcional**. Muitos heróis lutam só com a Arma Predileta e as perícias de arma do deus. Um estilo se conquista treinando.
 
 **Como se ganha um estilo:**
 - **De origem (background):** se o conceito do personagem já inclui treino marcial (ex-soldado, arqueiro de competição, esgrimista, lutador de rua), ele começa com **1 estilo** no Iniciado — com aval do Mestre.
@@ -323,24 +324,24 @@ Ter um estilo é **opcional**. Muitos heróis lutam "no talento" — Arma Predil
 | **Hefesto/Vulcano** | Secutor | **Belona** | *(2 livres; 1 deles é o afim)* |
 | **Hermes/Mercúrio** | Veles | **Dionísio/Baco** | Pancrácio |
 
-> **Afrodite/Vênus não tem estilo afim:** os filhos da deusa do amor não nascem guerreiros — a arma deles é o charme e a voz (charmspeak). Podem aprender qualquer estilo normalmente, por background ou treino; só não ganham um de graça na criação.
+> **Afrodite/Vênus não tem estilo afim:** os filhos da deusa do amor costumam resolver as coisas com charme e com a voz (charmspeak). Podem aprender qualquer estilo por background ou treino; só não ganham um de graça na criação.
 
 #### Dimachaerus — Duas Lâminas
-*Duas lâminas, uma em cada mão — e o dobro de problema para quem está na sua frente. Você não apara: responde. As sicas gêmeas de ouro imperial da Meg McCaffrey, guardadas como anéis, são o exemplo célebre.*
+*Uma lâmina leve em cada mão, atacando sem parar. As sicas gêmeas de ouro imperial da Meg McCaffrey, guardadas como anéis, são o exemplo mais conhecido.*
 **Armas:** duas armas leves (adaga, gládio, espada curta).
 - **Iniciado:** atacando com duas armas leves no turno, a penalidade do segundo ataque cai de −2 para **−1**.
 - **Adepto:** o segundo ataque não tem penalidade. Se ambos acertam o **mesmo alvo**, +1d6 de dano.
 - **Mestre:** 1× por rodada, quando um de seus ataques acerta, desfira um **terceiro corte imediato** contra o mesmo alvo (dano normal).
 
 #### Murmillo — Arma e Escudo
-*Você não cede um passo. O escudo não é só defesa — é metade do golpe que o inimigo não viu chegar.*
+*Escudo numa mão, arma na outra. Você segura a posição e usa o escudo tanto para se proteger quanto para abrir a guarda do inimigo.*
 **Armas:** uma arma de uma mão + escudo.
 - **Iniciado:** com escudo equipado, ganha **+1 AC adicional** (além do bônus do escudo).
 - **Adepto:** **Aparar** (reação): +3 AC contra um ataque; se ele errar por causa disso, contra-ataque imediato (1 ataque).
 - **Mestre:** imune a derrubada e empurrão; ataques contra você **nunca têm vantagem** — sua guarda não baixa.
 
 #### Retiarius — Rede e Tridente
-*Primeiro você prende, depois você fere. Quando o inimigo enxerga a rede, já era tarde demais para ele.*
+*O gladiador da rede e do tridente: primeiro prende o inimigo, depois ataca com calma.*
 **Armas:** rede, tridente, lança, chicote, corrente.
 - **Iniciado:** rede, chicote e corrente com peso ganham a propriedade **prender** (se ainda não tiverem) e o alvo faz o teste com desvantagem; tridente e lança ganham **+1,5 m de alcance** além do normal.
 - **Adepto:** contra alvo **Restrito ou Caído**, seus ataques têm **vantagem** e +1d6.
@@ -354,7 +355,7 @@ Ter um estilo é **opcional**. Muitos heróis lutam "no talento" — Arma Predil
 - **Mestre:** você pode desferir até **2 Botes por rodada** — o segundo **não gasta Reflexo**; cada um ainda precisa de um gatilho (um inimigo que entra ou sai do seu alcance).
 
 #### Sagittarius — Arco e Pontaria
-*Você respira, mira, solta — e o alvo cai antes de ouvir a corda. De longe, você é o problema que ninguém viu chegar.*
+*Arco ou besta, distância e paciência. Você prefere resolver a luta antes que o inimigo chegue perto.*
 **Armas:** arcos (curto, longo, composto) e bestas.
 - **Iniciado:** atirar adjacente a um inimigo **não dá desvantagem**; +2 no acerto à queima-roupa (até 3 m).
 - **Adepto:** 1× por turno, se você ficou parado, um **tiro mirado** ignora cobertura e causa +1d8.
@@ -368,21 +369,21 @@ Ter um estilo é **opcional**. Muitos heróis lutam "no talento" — Arma Predil
 - **Mestre:** 1× por rodada, ao ser alvo de um ataque corpo a corpo, use a reação para **recuar 3 m e anular o ataque** (esquiva).
 
 #### Pancrácio — Luta Desarmada
-*Sem arma nenhuma — você é a arma.*
+*A luta grega sem armas, com socos, chutes e agarrões. Nos Jogos Olímpicos antigos, quase tudo era permitido nela.*
 **Armas:** nenhuma — golpes desarmados (punhos, cotovelos, joelhos, agarrões).
 - **Iniciado:** seus **golpes desarmados** causam 1d6 (For) e contam como arma; **agarrar** vem com vantagem.
 - **Adepto:** ao agarrar, causa 1d6 e o alvo fica **Restrito**; pode arremessar um alvo agarrado 3 m (1d6 + queda).
-- **Mestre:** seus golpes desarmados **ferem monstros mitológicos** como uma arma de bronze celestial — não que seus punhos virem metal; é o sangue divino canalizado no impacto. 1× por rodada, ao acertar, o alvo testa For (sua **DC marcial**, ver 8.4.2-b) ou fica **Atordoado** por 1 turno (perde o próximo Feito).
+- **Mestre:** seus golpes desarmados **ferem monstros mitológicos** como uma arma de bronze celestial (o sangue divino faz o papel do metal). 1× por rodada, ao acertar, o alvo testa For (sua **DC marcial**, ver 8.4.2-b) ou fica **Atordoado** por 1 turno (perde o próximo Feito).
 
 #### Secutor — Perseguidor
-*Arma pesada, avanço implacável. Onde você bate, racha.*
+*Arma pesada e avanço constante, como o gladiador que perseguia o adversário pela arena até encurralá-lo.*
 **Armas:** espada de duas mãos, machado de batalha, martelo de guerra, clava, morning star e maça.
 - **Iniciado:** com uma arma pesada, **re-role resultados de 1 e 2** no dado de dano (fica com o novo).
 - **Adepto:** ao acertar, +1d6 e **empurra 1,5 m**; se o alvo bater em obstáculo, fica **Caído**.
 - **Mestre:** 1× por combate, um **golpe devastador** causa dano **máximo automático** (sem rolar). Além disso, sempre que você reduz um inimigo a 0 PV, pode avançar até 3 m e atacar outro (cleave).
 
 #### Pistoleiro — Fogo e Pólvora
-*Recarrega no susto, atira em movimento e resolve de perto o que o arqueiro resolve de longe. É o único estilo que **nenhum deus concede** — pólvora não corre no sangue, se aprende no mundo mortal. Por isso ele **não tem ancestral afim**: só se ganha por background (ex-policial, atirador, marginal) ou treinando com um mentor mortal.*
+*Armas de fogo usadas de perto e em movimento. **Nenhum deus ensina isso**: é coisa do mundo mortal. Por isso o estilo **não tem ancestral afim** e só se ganha por background (ex-policial, atirador esportivo, alguém criado no meio do crime) ou treinando com um mentor mortal.*
 **Armas:** armas de fogo (pistola, rifle, espingarda, submetralhadora, fuzil).
 - **Iniciado:** recarregar ou sacar uma arma de fogo é **Gesto 1× por turno**; disparar contra um inimigo adjacente **não dá desvantagem**.
 - **Adepto:** **saque rápido** — se você se moveu ao menos 3 m no turno, **+1d6** no primeiro tiro; pode empunhar **duas pistolas** e disparar as duas no mesmo turno (a segunda a −2 no acerto).
@@ -477,8 +478,9 @@ Algumas linhagens existem, mas **quase nunca** aparecem — e jogar com uma dela
 
 ### 4.1. Filhos dos Três Grandes
 
-**Zeus/Júpiter, Poseidon/Netuno e Hades/Plutão.** Depois da Segunda Guerra, os três irmãos juraram no Estige não ter mais filhos semideuses. O juramento já foi quebrado, mas cada filho é um acontecimento — e um alvo.
-- **Só com aval do Mestre**, e no máximo **1 por grupo** (salvo campanha construída em torno disso).
+**Zeus/Júpiter, Poseidon/Netuno e Hades/Plutão.** São os três filhos de Cronos que derrubaram o pai e dividiram o mundo entre si: Zeus ficou com o céu, Poseidon com o mar e Hades com o Mundo Inferior. Por isso são chamados de Três Grandes, e os filhos deles nascem mais fortes que os outros semideuses, com mais vida, mais atributos e poderes sobre o próprio ambiente. Depois da Segunda Guerra Mundial, os três juraram no Estige não ter mais filhos semideuses. O juramento já foi quebrado, e cada filho que nasce chama atenção, inclusive de quem o quer morto.
+- **Como surge:** com aval do Mestre, ou pela **rolagem dos Três Grandes** (abaixo). No máximo **1 por grupo**, salvo campanha construída em torno disso.
+- **Rolagem dos Três Grandes:** antes de escolher o ancestral, o jogador pode rolar **1d100**. Com **01 a 03**, o herói é filho de um dos Três Grandes; role **1d6**: 1–2 Zeus/Júpiter, 3–4 Poseidon/Netuno, 5–6 Hades/Plutão (grego ou romano conforme o acampamento). Só se rola **1 vez por personagem**, e não se rola se o grupo já tiver um filho dos Três Grandes. É separada das rolagens de Filho do Fogo e de Sangue Plural. Quem rola aceita o resultado: se tirar, não pode recusar; se não tirar, não pede ao Mestre depois. O Mestre pode proibir a rolagem na campanha dele.
 - **Faro de Poder:** monstros sentem o herói de longe. Em encontros aleatórios e emboscadas, o Mestre pode somar **1 monstro do Tier** ao grupo inimigo.
 - **Olhos do Olimpo:** deuses, Titãs e Gigantes sabem que o herói existe. O Mestre deve usar isso na trama (profecias, convites, ameaças).
 
@@ -493,7 +495,7 @@ Um filho de Hefesto que **nasce com o fogo no corpo** surge uma vez em séculos 
 
 > Um semideus com **mais de um ancestral divino**.
 >
-> Na mitologia do sistema, isso é praticamente único — algo que aconteceu uma vez em séculos (referência: Frank Zhang, filho de Marte e descendente distante de Poseidon pela linhagem de Periclímeno, *O Filho de Netuno*). Não é uma escolha de personagem comum. É um peso, um sinal das Moiras, e quase sempre vem acompanhado de uma morte anunciada.
+> Acontece uma vez em séculos (referência: Frank Zhang, filho de Marte e descendente distante de Poseidon pela linhagem de Periclímeno, *O Filho de Netuno*). Ninguém escolhe ter Sangue Plural: costuma ser um sinal das Moiras, e quase sempre vem acompanhado de uma morte anunciada.
 
 #### 4.3.1. Como surge
 
@@ -516,7 +518,7 @@ Quando o Sangue Plural é confirmado:
 
 #### 4.3.3. Benefícios do Sangue Plural
 
-> O personagem com Sangue Plural **recebe tudo de ambos os ancestrais**. Não é metade, não é uma só habilidade — é a herança completa dos dois lados.
+> O personagem com Sangue Plural **recebe a herança completa dos dois ancestrais**.
 
 - **Pontos de Vida:** iniciais = 10 + dado do ancestral A + dado do ancestral B; a cada nível, ganha a metade dos dados **de cada** ancestral (2.4).
 - **Bônus de atributos:** Soma os bônus dos dois ancestrais (se o mesmo atributo aparecer em ambos, soma).
@@ -588,7 +590,7 @@ Fórmula: XP acumulado para nível N = **180 × N × (N − 1) ÷ 2** (com bônu
 
 O personagem ganha XP de dois lados, que **somam no mesmo total**:
 
-**XP de Batalha — o tempero das missões.** Cada monstro **superado** rende o XP da ficha dele (Livro do Mestre, Bestiário) **a cada herói** que participou do encontro — o XP não é dividido. "Superar" não é só matar: enganar a Esfinge, fugir com astúcia de um drakon ou domar um inimigo contam igual. Como esses números são pequenos e fixos, o XP de Batalha **domina a progressão nos primeiros níveis** e vira complemento mais tarde — é o que faz o herói subir "apanhando e sobrevivendo".
+**XP de Batalha — o tempero das missões.** Cada monstro **superado** rende o XP da ficha dele (Livro do Mestre, Bestiário) **a cada herói** que participou do encontro — o XP não é dividido. Não precisa matar: enganar a Esfinge, fugir com astúcia de um drakon ou domar um inimigo contam igual. Como esses números são pequenos e fixos, o XP de Batalha **domina a progressão nos primeiros níveis** e vira complemento mais tarde — é o que faz o herói subir "apanhando e sobrevivendo".
 
 **Solução à sua imagem.** Contornar uma ameaça sem derrubá-la rende, por padrão, **metade** do XP de Batalha. **Mas** se a saída veio de uma solução **alinhada ao domínio de um dos heróis**, o grupo ganha o **XP total**: a Esfinge enganada por um filho de Atena, o guarda seduzido por um de Afrodite, o monstro adormecido por um de Hipnos, a fera enrolada na Névoa por um de Hécate. Resolver "à moda do seu deus" vale tanto quanto vencer na porrada — assim **cada linhagem tem seu caminho para o XP cheio**: os guerreiros lutando, os astutos usando a cabeça. (O Mestre valida que a solução realmente usou o domínio, e não foi só sair correndo.)
 
@@ -730,8 +732,9 @@ Várias habilidades, magias, monstros e resultados de crítico aplicam **condiç
 | **Caído (no chão)** | Ataques corpo a corpo **contra** ele têm vantagem; ataques à distância contra ele, desvantagem. Os **próprios** ataques têm desvantagem. Levantar custa metade do Deslocamento do turno. | "Prostrado". |
 | **Cego** | Desvantagem nos próprios ataques; ataques contra ele com vantagem. Falha automática em testes que dependam de visão. | — |
 | **Surdo** | Falha automática em testes que dependam de audição. | — |
-| **Encantado / Fascinado** | Não pode atacar nem prejudicar a fonte; conforme o efeito, perde ações admirando-a. A fonte tem vantagem em testes sociais contra ele. | Charme, sereias, beleza. |
-| **Confuso** | Não controla as próprias ações: a cada turno o Mestre determina (ou rola) um comportamento aleatório, que **pode incluir atacar o aliado mais próximo**. | Loucura báquica, ilusões. |
+| **Encantado** | Não pode atacar nem prejudicar a fonte. A fonte tem vantagem em testes sociais contra ele. | Charme, beleza. |
+| **Fascinado** | Como Encantado, e além disso perde o Feito, o Deslocamento e o Reflexo, olhando para a fonte. Acaba se ele sofrer dano ou se um aliado adjacente gastar 1 Feito para sacudi-lo. | Sereias, êxtase, transe. |
+| **Confuso** | No início de cada turno dele, role 1d6: **1–2**, usa o Feito para atacar a criatura mais próxima (aliada ou inimiga); **3–4**, gasta o Deslocamento andando numa direção aleatória e não usa o Feito; **5–6**, age normalmente. Não pode usar Reflexo. | Loucura báquica, ilusões. |
 | **Restrito (preso)** | Não pode se mover; desvantagem em ataques e em testes de Destreza; ataques contra ele têm vantagem. Escapa gastando **1 Feito** (com o teste que o efeito indicar; se não indicar, For ou Des contra a DC de quem prendeu). | Vinhas, teias, redes, correntes. |
 | **Paralisado** | Não age nem se move; não tem Reflexo. Ataques contra ele têm vantagem e são **crítico automático** se o atacante estiver a 1,5 m. Falha automática em testes de Força e Destreza. | — |
 | **Inconsciente** | Como **Paralisado** + Caído no chão + não percebe nada ao redor. | Sono, nocaute, 0 PV estabilizado. |
@@ -878,7 +881,7 @@ No início de cada combate, todos os participantes (jogadores e monstros) rolam 
 
 Quem tem o maior valor age primeiro, depois o segundo maior, e assim por diante.
 
-**Alerta de batalha (Instinto).** Quem é **treinado na Habilidade Instinto** pode rolar iniciativa com **modificador de Inteligência (mdi)** no lugar da Destreza, à escolha. Não é reflexo puro — é ler a briga chegando (o TDAH de semideus e o faro pra emboscada). Dá aos estrategistas e conjuradores de Int um caminho para agir cedo, sem tirar nada de quem aposta em Destreza.
+**Alerta de batalha (Instinto).** Quem é **treinado na Habilidade Instinto** pode rolar iniciativa com **modificador de Inteligência (mdi)** no lugar da Destreza, à escolha. É a leitura da briga que está para começar (o TDAH de semideus e o faro para emboscada). Dá aos estrategistas e conjuradores de Int um caminho para agir cedo, sem tirar nada de quem aposta em Destreza.
 
 **Empates:** desempate pelo valor bruto de Destreza (atributo, não modificador). Persistindo o empate, rola d20 sem modificadores entre os empatados.
 
@@ -891,7 +894,7 @@ Se um lado **ataca o outro de emboscada** (com furtividade bem-sucedida ou sem a
 
 ### 8.2. Estrutura do turno
 
-O turno de um semideus tem uma **forma própria** — não é sangue frio de máquina de guerra, é instinto e sangue divino. No seu turno, em ordem livre:
+No seu turno, em qualquer ordem, você tem:
 
 - **Feito** — o seu ato principal do turno: um ataque, conjurar uma magia, ativar uma habilidade de Escolha, usar um item complexo. **1 por turno.**
 - **Deslocamento** — mover-se até a sua velocidade base. **1 por turno.**
@@ -910,7 +913,7 @@ E **fora** do seu turno você tem o:
 
 #### 8.2.1. Rompante — o instinto de semideus
 
-O TDAH do semideus não é defeito: é reflexo de batalha, o corpo reagindo antes da cabeça — foi o que manteve gente como você viva até agora. Uma vez **por turno, de graça**, você solta um **Rompante**: um gesto rápido nascido do instinto e do sangue divino. **Nunca é um segundo ataque** — é textura heroica. Escolha um (os efeitos duram **até o início do seu próximo turno**, salvo indicação):
+O mesmo TDAH que atrapalha na escola faz o corpo de um semideus reagir antes da cabeça numa luta. Uma vez **por turno, de graça**, você pode soltar um **Rompante**: um gesto rápido de instinto. Ele **nunca é um ataque a mais**. Escolha um (os efeitos duram **até o início do seu próximo turno**, salvo indicação):
 
 - **Improvisar** — mexer no cenário ou num objeto: destampar a caneta-espada, chutar areia nos olhos, virar uma mesa, sacar ou guardar uma arma, agarrar algo ao alcance.
 - **Provocar** — uma alfinetada (banter): um inimigo que possa **ouvir e entender** você fica irritado/distraído — **−1 no próximo ataque** dele contra você. Criaturas sem mente ou que não te entendem ignoram.
@@ -922,11 +925,11 @@ O TDAH do semideus não é defeito: é reflexo de batalha, o corpo reagindo ante
 | Deus | Rompante de Domínio (grátis, 1/turno) |
 |---|---|
 | **Zeus** | **Rajada** — um sopro de vento empurra um alvo a até 3 m por 1,5 m, ou dispersa fumaça/névoa leve num raio de 3 m. |
-| **Poseidon** | **Respingo** — água encharca um alvo a 3 m; contra alvo molhado, seu próximo ataque tem +1. Pode molhar a si mesmo para ativar efeitos aquáticos. |
+| **Poseidon** | **Respingo** — água encharca um alvo a 3 m; contra alvo molhado, seu próximo ataque tem +1. Se molhar a si mesmo, fica em **Maré 1** (Livro dos Poderes) até o fim do seu próximo turno. |
 | **Hades** | **Sombra Fria** — as sombras se adensam: +1 em Espreita até o início do seu próximo turno, ou o próximo ataque à distância contra você tem −1. |
 | **Atena** | **Brecha** — você aponta um ponto fraco: um aliado que ouça soma +1 no próximo ataque contra o inimigo que você indicar. |
 | **Apolo** | **Verso** — uma nota certeira: um aliado a até 6 m soma +1 no próximo teste; ou um lampejo de luz revela o oculto num raio de 3 m. |
-| **Ares** | **Rosnado** — um encaro de fúria: um inimigo adjacente tem −1 no próximo ataque contra você. |
+| **Ares** | **Rosnado** — você encara um inimigo adjacente e chama a briga para si: se ele atacar alguém que **não seja você** antes do início do seu próximo turno, tem −1 nesse ataque. |
 | **Afrodite** | **Piscadela** — um olhar que desarma: seu próximo efeito de charme/social contra um alvo que te viu tem +1 na DC. |
 | **Hefesto** | **Fagulha** — acende algo pequeno, solda uma folga, ou seu próximo ataque contra alvo em armadura de metal ignora 1 de AC (o calor). |
 | **Hermes** | **Finta** — um gesto veloz: saque ou guarde um item e dê um passo de 1,5 m de graça, sem provocar Bote. |
@@ -1169,7 +1172,7 @@ Armadura não é indestrutível. Certos golpes e efeitos a **avariam** — amass
 
 - **O que avaria:** efeitos que digam explicitamente que danificam ou derretem armadura (ex.: **Aquecer Metal**, de Hefesto), ataques de cerco, garras/mandíbulas de monstros Enormes que o Mestre julgue esmagadoras, ou um **acerto crítico** que o Mestre opte por transformar em avaria em vez de dano dobrado (a opção narrativa da 6.4).
 - **Efeito:** cada avaria reduz o **bônus de AC da armadura em −1** (acumula). Uma armadura reduzida a **0 de bônus** está inutilizada até ser reforjada.
-- **Conserto:** **Soldar Brecha** (filho de Hefesto) restaura até **1d8** de AC avariada em pleno combate; um ferreiro competente conserta fora de combate (tempo e custo a critério do Mestre). Materiais míticos (bronze celestial, ouro imperial) só são reparados por quem sabe trabalhá-los. **Néctar e ambrosia não consertam metal** — curam o herói, não o equipamento.
+- **Conserto:** **Soldar Brecha** (filho de Hefesto) restaura até **1d8** de AC avariada em pleno combate; um ferreiro competente conserta fora de combate (tempo e custo a critério do Mestre). Materiais míticos (bronze celestial, ouro imperial) só são reparados por quem sabe trabalhá-los. **Néctar e ambrosia não consertam metal.**
 
 > Bônus de **escudo** e de **magia** (ex.: Armadura de Bronze) não sofrem avaria gradual por esta regra — só a armadura física vestida. Um escudo destruído é perda total.
 
@@ -1188,7 +1191,7 @@ Os resultados se acumulam (não precisam ser seguidos):
 - **3 sucessos** → você **estabiliza**: continua inconsciente a 0 PV, mas fora de perigo. Átropos baixa a tesoura.
 - **3 falhas** → o fio é cortado. **Você morre.**
 
-**Laços (o motor dos heróis).** Some **+2** ao Teste das Moiras se houver pelo menos **um aliado consciente a até 9 m** — alguém por quem vale a pena voltar. No mundo do Rick, é a amizade que arranca o herói da beira do abismo.
+**Laços (o motor dos heróis).** Some **+2** ao Teste das Moiras se houver pelo menos **um aliado consciente a até 9 m**. Nos livros do Rick, quem tem amigos por perto quase sempre volta.
 
 **Dano enquanto Caído.** Cada vez que sofre dano nesse estado conta como **1 falha** automática no Teste das Moiras (**2 falhas** se for acerto crítico).
 
@@ -1198,7 +1201,7 @@ Os resultados se acumulam (não precisam ser seguidos):
 - **Depois de estabilizado:** continua inconsciente a 0 PV. Recupera **1 PV após 1 hora**, ou acorda na hora com qualquer cura; um descanso curto/longo também o traz de volta.
 
 #### 8.6.3. Morte instantânea (golpe massivo)
-Se um único ataque reduzir o PV a **−(PV máximo) ou abaixo** — o excedente abaixo de zero iguala ou supera o PV total do personagem — não há Teste das Moiras: a morte é **imediata**. É o destino reservado aos golpes verdadeiramente colossais (a patada de um Gigante, a mordida de um drakon).
+Se um único ataque reduzir o PV a **−(PV máximo) ou abaixo** — o excedente abaixo de zero iguala ou supera o PV total do personagem — não há Teste das Moiras: a morte é **imediata**. Isso acontece com golpes enormes, como a pancada de um Gigante ou a mordida de um drakon.
 
 > **Nota do Mestre.** Néctar e ambrosia salvam quem está **morrendo** (estabilizam e curam), mas não trazem de volta quem já morreu — isso só por intervenção divina, e sempre a um custo (sequela, dívida, ferimento grave). Em campanhas longas, considere a **queda no Tártaro** como alternativa dramática à morte definitiva (Livro do Mestre, seção 1).
 

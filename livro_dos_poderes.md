@@ -26,6 +26,7 @@
 
 Cada deus tem quatro listas:
 
+- **Traço de Sangue** — a mecânica própria do deus, que você tem desde o nível 1 e usa em quase todo turno (as Cargas de Zeus, a Maré de Poseidon, as Mudas de Deméter…). Para Ares, Marte e Belona, esse papel é do Ímpeto. Os filhos de Roma herdam o Traço do par grego. As Bênçãos não dão Traço.
 - **Heranças** — recebidas automaticamente nos níveis indicados (jogador não escolhe).
 - **Escolhas** — o jogador escolhe entre as opções nos níveis 1, 3, 7, 10, 15 e 20 (e pode pegar mais nos Aprimoramentos e flex — Livro do Jogador 5.3).
 - **Magias** — gastam PM (ou Ímpeto, no caso dos guerreiros). O número à esquerda de cada magia é o seu **nível mínimo** (1, 3, 5, 8, 13, 20) — o nível a partir do qual ela pode ser escolhida. **Você não ganha uma magia em cada um desses níveis;** você ganha *slots* de magia nos níveis indicados pela tabela de progressão do Livro do Jogador (seção 5.2: níveis 2, 4, 6, 11, 16, 20, mais os flex de 14 e 18) e gasta cada slot em qualquer magia cujo nível mínimo você já tenha atingido.
@@ -33,6 +34,8 @@ Cada deus tem quatro listas:
 - **Rituais** — magias marcadas *(ritual)* só servem fora de combate. Você conhece todas as do seu deus até o seu nível **sem gastar slot**; conjurar leva no mínimo 1 minuto (Livro do Jogador 7.9).
 
 O número à esquerda de cada habilidade, magia ou truque é sempre o **nível mínimo**: ela só pode ser pega a partir daquele nível. Quantos slots de cada tipo você ganha e em quais níveis está na tabela mestre de progressão (Livro do Jogador, seção 5.2).
+
+> **Como cada poder é descrito.** Na ordem: ação (Feito, Gesto, Reflexo), limite de uso, alcance, alvo, teste, efeito e duração, com o custo na última coluna. Quando um poder não diz o alcance, ele é pessoal ou de toque, como o texto deixar claro; quando não diz a duração, o efeito é instantâneo.
 
 > **Como ler testes e ataques.** "Int (DC de magia)" = o alvo testa Int contra a sua DC de magia (**10 + mod do atributo de PM + ½ BDP**; guerreiros usam For — Jogador 7.7). **Ataque mágico** = d20 + mod do atributo de PM + BDP contra a AC do alvo. **Resist. Des (metade)** = o alvo testa Des; no sucesso, sofre metade do dano. Regras completas no Livro do Jogador, 7.8.
 
@@ -43,225 +46,271 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 ## Zeus
 > 3d8 PV · +1 em todos os atributos · PM = Car × nível · Resist: Car · Rei dos deuses, céus, raios, tempestade · **Três Grandes: origem rara (Jogador 4.1)**
 
-*Filho do chefe. O céu te obedece, o trovão te acode e a sua autoconfiança costuma chegar na sala antes de você. O problema de ser filho do rei dos deuses é que todo mundo repara: monstro, deus e, às vezes, o próprio Zeus. Voe alto — só não voe perto demais do sol. Isso já deu muito errado antes.*
+*Seu pai manda no céu, e o céu sabe disso: o vento muda de lado quando você fica com raiva e as tempestades costumam aparecer nos piores momentos. Filhos de Zeus tendem a ser confiantes, às vezes demais, e chamam a atenção de todo mundo, inclusive do próprio Zeus, que não é famoso pela paciência com os filhos. Aprenda a voar cedo, porque cair de lá de cima dói.*
+
+### Traço de Sangue — Carga
+
+O seu corpo guarda eletricidade como uma bateria, e você a solta nos golpes.
+
+- **Ganhar:** você ganha **1 Carga** quando acerta um ataque com arma de metal ou um poder de dano elétrico (no máximo 1 por turno dessa forma), quando sofre dano elétrico, e no início de cada turno seu a céu aberto durante uma tempestade.
+- **Máximo:** igual ao seu BDP. As Cargas somem no fim do combate.
+- **Gastar** (sem custo de ação):
+  - **Descarga:** quando você acerta um ataque ou poder que causa dano, gaste quantas Cargas quiser: **+1d6 elétrico** por Carga.
+  - **Arco:** 2 Cargas, quando um ataque ou poder seu causa dano elétrico: uma segunda criatura a até 3 m do alvo sofre metade desse dano elétrico, sem rolagem.
+  - **Pulso:** 1 Carga, como **Reflexo**, quando uma criatura adjacente te acerta: ela sofre **1d6 elétrico**.
 
 ### Heranças
 
 | Nv | Nome | Efeito |
 |---|---|---|
-| 1 | Coordenadas Aéreas | Sempre sabe sua posição cardeal e a direção/velocidade do vento. |
-| 3 | Voador | Controla os ventos para voar. Custa **5 PM a cada 5 min** de voo. |
-| 5 | Raio de Cura | Atingido por raio (de Zeus ou natural), cura **2d8 PV** em vez de receber dano. Se PV cheio, fica "guardado" para próxima vez que perder PV. |
-| 7 | Sentido da Tempestade | Sente uma tempestade chegar até 24h antes; sabe seu trajeto. |
-| 10 | Voo Excepcional | Em voo, **+5 Des** (até 24). |
-| 13 | Comando dos Ventos | **Gesto**, 1× por combate: por 3 turnos o vento sopra a seu favor — ataques à distância dos inimigos têm desvantagem, e você e os aliados a até 9 m ignoram terreno difícil e não sofrem dano de queda (planam). Fora de combate, ordena direção e força do vento à vontade. |
-| 20 | Força dos Ventos | A mais de 2 m do chão: **+5 For (até 26), +3 AC**. |
+| 1 | Coordenadas Aéreas | Sempre sabe onde fica o norte, a altitude em que está e a direção e a força do vento. |
+| 3 | Voador | **Gesto** para decolar: você voa com o seu Deslocamento normal. Custa **5 PM** a cada 5 minutos de voo; em combate, pague ao decolar e o voo dura até o fim do combate. Se ficar Atordoado, Paralisado ou Inconsciente em pleno ar, desce devagar até o chão, sem dano de queda. |
+| 5 | Para-raios | Imune a dano elétrico. Quando um efeito elétrico te atingiria, você recupera **1d8 PV** e ganha 1 Carga. |
+| 7 | Sentido da Tempestade | Sente uma tempestade até 24 h antes e sabe por onde ela vai passar. **Feito**, 1× por descanso longo, ao ar livre: você chama uma tempestade que cobre 1 km ao seu redor em 10 minutos e dura 1 hora (chuva forte, vento, raios ao longe, sem dano). Enquanto ela durar, você ganha 1 Carga no início de cada turno seu. |
+| 10 | Voo Excepcional | Voar deixa de custar PM, e em voo você tem **+5 Des** (até 24). |
+| 13 | Comando dos Ventos | **Gesto**, 1× por combate: por 3 turnos o vento sopra a seu favor. Ataques à distância de inimigos têm desvantagem, e você e os aliados a até 9 m ignoram terreno difícil e não sofrem dano de queda. Fora de combate, você decide a direção e a força do vento à vontade num raio de 100 m. |
+| 20 | Força dos Ventos | Voando ou a mais de 2 m do chão: **+5 For (até 26) e +3 AC**. |
 
 ### Escolhas
 
 | Nv mín | Nome | Efeito | Custo |
 |---|---|---|---|
-| 1 | Toque Chocante | **Feito, ataque mágico** (toque): **2d4 dano elétrico**; no acerto, o alvo testa For (DC de magia) ou fica **Atordoado** (perde o próximo Feito). | 5 PM |
-| 1 | Sentido Elétrico | Detecta correntes elétricas e campos magnéticos (naturais ou artificiais) num raio de **100 m + 10 m/nível**. Não sabe orientação cardeal — isso é com a herança Coordenadas Aéreas. | passivo |
-| 3 | Perícia com Lanças | Ataques com lança: **BDP soma no dano**. | passivo |
-| 3 | Olhos de Águia | **Gesto.** Por 1 minuto, enxerga 2 km com detalhes. 2× por descanso longo. | — |
-| 7 | Percepção Aérea | Detecta invisíveis pelo ar num raio de 30 m. | passivo |
-| 7 | Atmocinese | **Feito** (ativação). Controla o clima local (limpa/agrupa nuvens, esquenta, esfria, faz chuviscar). Efeito ambiental e utilitário — **sem dano direto**. Dura 1h. | 20 PM |
-| 10 | Soco de Expulsão | **Feito, ataque mágico** (toque). Soco carregado de raio: **2d8 dano** e empurra o alvo **até 6 m**; se colidir com parede/obstáculo, **+1d6 dano** e fica **Caído**. | 25 PM |
-| 10 | Arma Carregada | **Gesto.** Sua arma crepita de eletricidade até o fim do combate: **+1d6 elétrico** por acerto; num crítico, o alvo também testa For (DC de magia) ou fica **Atordoado**. | 10 PM |
-| 15 | Prisão de Correntes | **Feito.** Correntes elétricas brotam do chão: o alvo fica **Restrito** por 2 turnos (preso; escapa gastando 1 Feito, For (DC de magia)). Não funciona contra alvo em voo. | 30 PM |
+| 1 | Toque Chocante | **Feito, ataque mágico** (toque): **2d4 elétrico**; no acerto, o alvo testa For (DC de magia) ou fica **Atordoado** (perde o próximo Feito). | 5 PM |
+| 1 | Sentido Elétrico | Sente correntes elétricas e campos magnéticos num raio de **100 m + 10 m por nível**: onde há fiação, aparelhos ligados, baterias e criaturas que geram eletricidade. | passivo |
+| 3 | Perícia com Lanças | Todas as lanças (inclusive a longa e a de arremesso) contam como armas dominadas e somam o **BDP também no dano**. | passivo |
+| 3 | Olhos de Águia | **Gesto**, 2× por descanso longo: por 1 minuto, você enxerga até 2 km de distância com o detalhe de quem estivesse a 10 m. | — |
+| 7 | Percepção Aérea | Você sente o ar se mexer: criaturas **Invisíveis** a até 30 m não ganham vantagem contra você, e você sabe em que espaço elas estão. | passivo |
+| 7 | Atmocinese | **Feito.** Muda o clima num raio de 1 km por 1 hora: limpa ou junta nuvens, esquenta ou esfria até 10 °C, faz chover fraco ou para a chuva. Não causa dano. | 20 PM |
+| 7 | Relâmpago em Cadeia | O seu **Arco** pode continuar saltando: por +1 Carga cada, atinge até 2 criaturas a mais, cada uma a até 3 m da anterior, todas sofrendo metade do dano elétrico. | passivo |
+| 10 | Soco de Expulsão | **Feito, ataque mágico** (toque): **2d8 elétrico** e o alvo é empurrado até 6 m; se bater numa parede ou obstáculo, sofre **+1d6** e fica **Caído**. | 25 PM |
+| 10 | Arma Carregada | **Gesto.** Até o fim do combate, sua arma causa **+1d6 elétrico** por acerto, e você pode ganhar até **2 Cargas** por turno acertando com ela. | 10 PM |
+| 15 | Prisão de Correntes | **Feito.** Uma criatura no chão a até 18 m testa Des (DC de magia) ou fica **Restrita** por 2 turnos e sofre **1d6 elétrico** no início de cada turno dela presa. Para escapar, gasta 1 Feito e testa For contra a DC de magia. Não funciona contra quem está voando. | 30 PM |
 
 ### Magias
 
 | Nv | Nome | Efeito | Custo |
 |---|---|---|---|
-| 1 | Controle Parcial dos Ventos | **Feito** (ataque) **ou Reflexo** (defesa). *Ataque mágico* (alcance 15 m): rajada de ar, **2d4 dano** e empurra o alvo **3 m**. *Defesa:* anula o dano de **1 ataque** contra você. | 8 PM |
-| 3 | Voz do Trovão | **Feito.** Trovão sonoro: inimigos em raio 10 m testam Car (DC de magia); na falha, ficam **Amedrontados** e com **−2 AC** por 2 turnos. Surdos são imunes. 1× por combate. | 15 PM |
-| 3 | Vento Cortante | **Feito, ataque mágico** (alcance 20 m): lâmina de vento, **3d6 dano cortante**. | 12 PM |
-| 5 | Escudo Aéreo **[C]** | **Feito** (concentração). Redemoinho protetor (raio 1 m) que anula o dano de **1 ataque por rodada** contra você. Dura 5 min, +3 PM por min extra. | 18 PM |
-| 5 | Mensageiro Alado *(ritual)* | **Feito.** Conjura águia divina como mensageiro/batedor: voa até 50 km. | 15 PM |
-| 8 | Carga Reversa | **Feito.** Raio do solo para cima contra 1 inimigo a até 30 m: **5d10 dano elétrico**, Resist. Des (metade). | 30 PM |
-| 8 | Comando da Tempestade | **Feito.** Inimigos em raio 15 m testam Car (DC de magia) ou são forçados a **fugir de você por 2 turnos** — gastam todo o Deslocamento se afastando e não podem se aproximar (fuga obrigatória, mais forte que Amedrontado). | 25 PM |
-| 13 | Invocar Espírito da Tempestade **[C]** | **Feito** (concentração). Cria um espírito da tempestade (invocação maior, Jogador 7.6; voa, ataques elétricos). Dura 3 turnos. 1× por combate. | 40 PM |
-| 13 | Invocação de Raio | **Feito, ataque mágico** (alcance 60 m, a céu aberto). Raio dos céus: **6d10 dano elétrico**. | 35 PM |
-| 13 | Anjo do Olimpo | **Feito.** Conjura projeção de presença divina: 1 inimigo testa Car (DC de magia) ou **se rende** — larga a agressão e **não pode atacar por 3 turnos** (ou até sofrer dano de você ou seus aliados). | 40 PM |
-| 13 | Tela de Eletricidade **[C]** | **Feito** (concentração). Campo elétrico (raio 5 m): inimigos que tocarem perdem **2d6 PV/turno**. Dura 3 turnos. | 35 PM |
-| 20 | Tornado **[C]** | **Feito** (concentração). Raio 15 m ao seu redor: no início de cada turno seu, inimigos na área sofrem **7d6**, Resist. For (metade; na falha, também são arrastados 3 m e ficam **Caídos**). Dura 3 turnos. | 90 PM |
-| 20 | Convocação de Tempestades **[C]** | **Feito** (concentração). Catástrofe aérea/elétrica em grande área (raio 30 m): **10d6 dano** (concussivo/elétrico), Resist. Des (metade; na falha, também ficam **Caídos**). Fora de combate, arrasa clima e estruturas leves. 1× por semana. | 50% PM atuais |
-| 20 | Trono do Céu | **Feito** (ativação). Por 5 turnos: voa, **+5 em todos atributos**, ataques fazem **+2d8 elétrico**. Não invulnerável. **Não acumula com Força dos Ventos** — durante Trono do Céu, ignora o bônus condicional da herança nv 20. 1× por dia. | 70 PM |
+| 1 | Controle Parcial dos Ventos | **Feito** (ataque) **ou Reflexo** (defesa). *Ataque:* ataque mágico a até 15 m, **2d4 contundente**, e o alvo é empurrado **3 m**. *Defesa:* quando um ataque te acertar, uma rajada desvia o golpe e você não sofre o dano dele. | 8 PM |
+| 3 | Voz do Trovão | **Feito**, 1× por combate. Inimigos a até 10 m que te ouçam testam Car (DC de magia); na falha, ficam **Amedrontados** e com **−2 AC** por 2 turnos. Surdos são imunes. | 15 PM |
+| 3 | Vento Cortante | **Feito, ataque mágico** (até 20 m): **3d6 cortante**. | 12 PM |
+| 5 | Escudo Aéreo **[C]** | **Feito** (concentração, até 5 minutos). Um redemoinho ao seu redor anula o dano do **primeiro ataque que te acertar em cada rodada**. | 18 PM |
+| 5 | Mensageiro Alado *(ritual)* | Conjura uma águia que leva uma mensagem curta ou observa um lugar a até 50 km e volta em até 1 hora contando o que viu. | 15 PM |
+| 8 | Carga Reversa | **Feito.** Um raio sobe do chão sob uma criatura a até 30 m: **5d10 elétrico**, Resist. Des (metade). | 30 PM |
+| 8 | Comando da Tempestade | **Feito.** Inimigos a até 15 m testam Car (DC de magia); na falha, passam os próximos 2 turnos fugindo de você: gastam todo o Deslocamento se afastando e não podem se aproximar. | 25 PM |
+| 13 | Invocar Espírito da Tempestade **[C]** | **Feito** (concentração, 3 turnos), 1× por combate. Um espírito da tempestade aparece a até 9 m: invocação maior (Jogador 7.6), voa 18 m por turno e seus ataques causam dano elétrico com alcance de 9 m. | 40 PM |
+| 13 | Invocação de Raio | **Feito, ataque mágico** (até 60 m, a céu aberto): um raio cai do céu, **6d10 elétrico**. Você ganha 1 Carga. | 35 PM |
+| 13 | Anjo do Olimpo | **Feito.** Uma criatura a até 18 m que te veja testa Car (DC de magia); na falha, se rende: não pode atacar por 3 turnos, ou até sofrer dano de você ou dos seus aliados. | 40 PM |
+| 13 | Tela de Eletricidade **[C]** | **Feito** (concentração, 3 turnos). Um campo elétrico de 5 m de raio se move com você: cada inimigo que comece o turno dentro dele ou entre nele sofre **2d6 elétrico** (1× por turno). | 35 PM |
+| 20 | Tornado **[C]** | **Feito** (concentração, 3 turnos). Raio de 15 m ao seu redor: no início de cada turno seu, inimigos na área sofrem **7d6 contundente**, Resist. For (metade; na falha, também são arrastados 3 m e ficam **Caídos**). | 90 PM |
+| 20 | Convocação de Tempestades **[C]** | **Feito** (concentração, 3 turnos), 1× por semana. Uma tempestade de raios cobre 30 m de raio: no início de cada turno seu, inimigos na área sofrem **10d6 elétrico**, Resist. Des (metade; na falha, também ficam **Caídos**). Fora de combate, destrói estruturas leves. | 50% dos PM atuais |
+| 20 | Trono do Céu | **Feito** (ativação), 1× por dia. Por 5 turnos: você voa, tem **+5 em todos os atributos** e seus ataques causam **+2d8 elétrico**. Não acumula com Força dos Ventos. | 70 PM |
 
 ### Truques
 
 | Nv | Nome | Efeito |
 |---|---|---|
-| 1 | Voz Régia | Quando você fala, comanda atenção: tudo na sala silencia por 3 segundos. Cosmético — sem teste. |
-| 1 | Olhar do Olimpo | Pelo olhar, sabe se NPC mente abertamente (≠ mente por omissão). 1× por NPC por sessão. |
-| 1 | Toque na Nuvem | Manipula formato de nuvens próximas (raio 1 km): cria coração, animal, ou letras. Cosmético, sem efeito mecânico. |
-| 20 | Selo Régio | Pode "marcar" um lugar como seu domínio. Semideuses sentem que é território de filho de Zeus. |
+| 1 | Voz Régia | 1× por cena: quando você fala em tom de comando, todos os presentes param e escutam até você terminar a frase. Ninguém é obrigado a obedecer. |
+| 1 | Olhar do Olimpo | 1× por NPC por sessão: você sabe se ele está mentindo abertamente (omissão não conta). |
+| 1 | Ler o Céu | Você sabe como vai estar o tempo nas próximas 24 horas onde está, e percebe se uma tempestade é natural ou provocada por magia. |
+| 20 | Selo Régio | Você pode marcar um lugar como seu: semideuses e espíritos sentem que é território de um filho de Zeus, e monstros comuns hesitam antes de entrar (Car contra a sua DC de magia). |
 
 ### Recuperação temática
-- A céu aberto: no alto de uma elevação, exposto ao vento e ao céu — melhor ainda sob uma tempestade. O domínio do trovão reenergiza quem está sob ele.
+- A céu aberto, num lugar alto, exposto ao vento, e melhor ainda durante uma tempestade.
 
 ---
 
 ## Poseidon
 > 3d8 PV · +2 For, +1 Des · PM = For × nível · Resist: For · Mares, terremotos, cavalos · **Três Grandes: origem rara (Jogador 4.1)**
 
-*Você tirou a sorte grande — e o alvo nas costas que vem junto. Filhos do Mar não passam despercebidos: o oceano escuta vocês, cavalos confiam em vocês, e os Três Grandes já juraram sobre ter filhos como você (o juramento não pegou bem). Sua força vem como a maré: instintiva, teimosa, difícil de segurar. Em terra firme você é durão; com água até os joelhos, um problema sério; no fundo do mar, praticamente um deus de fim de semana.*
+*Os Três Grandes juraram não ter mais filhos semideuses, e mesmo assim aqui está você. O oceano te escuta, os cavalos confiam em você e qualquer monstro num raio de quilômetros sente o seu cheiro. Longe da água você já é forte. Com os pés molhados fica difícil de derrubar, e no fundo do mar quase ninguém consegue te acompanhar.*
+
+### Traço de Sangue — Maré
+
+O seu poder cresce com a água por perto. A **Maré** diz quanta água você tem à mão; confira no início de cada turno seu (o Mestre arbitra os casos duvidosos).
+
+| Maré | Situação | Efeito (cada nível inclui os anteriores) |
+|---|---|---|
+| **1 · Molhado** | encharcado, na chuva, ou com pelo menos 1 litro de água a até 3 m (garrafa, pia, fonte) | Seus **poderes de água** custam **2 PM a menos** (mínimo 1). |
+| **2 · Pés na água** | água pelo menos até os tornozelos, ou numa poça ou área criada por um poder seu | **+1 AC**, e no início de cada turno seu você **recupera PV igual ao seu BDP**. |
+| **3 · Submerso** | dentro de um rio, lago ou do mar | **Vantagem** em ataques e testes de For; ninguém consegue te derrubar nem te empurrar contra a sua vontade. |
+
+*Poderes de água* são os de Poseidon e Netuno que criam, movem ou usam água (Controle Parcial da Água, Lança de Coral, Maré Crescente e afins).
 
 ### Heranças
 
 | Nv | Nome | Efeito |
 |---|---|---|
-| 1 | Adaptação Aquática | Respira embaixo d'água; opta por se molhar ou não em contato com água. |
-| 3 | Falar com o Mar | Conversa com criaturas marinhas e cavalos (qualquer espécie). |
-| 5 | Cura das Águas | Submerso em água, cura **5d6 PV a cada 5 minutos**. |
-| 7 | Sentido da Água | Detecta presença, quantidade e pureza de água em raio de **500 m**. |
-| 10 | Nadador Excepcional | Na água, **+5 Des** (até 24). |
-| 13 | Orientação Marítima | Em qualquer corpo d'água, sabe coordenadas exatas e sente correntes/marés. |
-| 20 | Força da Água | Com água pelo menos até os joelhos: **+5 For (até 26), +3 AC**. |
+| 1 | Adaptação Aquática | Respira debaixo d'água, não sofre com a pressão nem com o frio do fundo e sai da água seco se quiser. |
+| 3 | Falar com o Mar | Conversa com criaturas marinhas e com cavalos de qualquer espécie, incluindo pégasos e hipocampos. Montado num deles, tem vantagem em testes de Condução. |
+| 5 | Vontade da Água | **Gesto**, 1× por turno: você puxa a água de uma fonte a até 18 m (cano, hidrante, rio, caixa d'água) e forma uma poça de 3 m de raio ao seu redor ou num ponto a até 9 m. A poça dura até o fim do combate e conta como Maré 2 para você. O mesmo jato apaga um incêndio pequeno. |
+| 7 | Sentido da Água | Sente a presença, a quantidade e a pureza da água num raio de 500 m. Em qualquer corpo d'água, sabe a profundidade, as correntes e a sua posição exata. |
+| 10 | Nadador Excepcional | Na água, nada com o dobro do Deslocamento e tem **+5 Des** (até 24). |
+| 13 | Fúria do Mar | **Feito**, 1× por descanso longo, em Maré 2 ou 3: a água explode ao seu redor num raio de 6 m. Criaturas à sua escolha sofrem **6d8 contundente**, Resist. For (metade; na falha, também são empurradas 6 m e ficam **Caídas**). |
+| 20 | Força da Água | Em Maré 2 ou 3: **+5 For (até 26) e +3 AC**. |
 
 ### Escolhas
 
 | Nv mín | Nome | Efeito | Custo |
 |---|---|---|---|
-| 1 | Gole Revigorante | **Feito.** Bebe água: cura 2d8 PV e remove a condição **Envenenado**. | 5 PM |
-| 1 | Sentido das Marés | Sempre sabe correntes e marés próximas; prevê próxima 1h de mar. | passivo |
-| 3 | Perícia com Tridentes/Lanças | Em ataques com tridente ou lança, **BDP soma no dano**. | passivo |
-| 3 | Pisada Sísmica | **Feito.** Você bate o pé e a terra treme num raio de 3 m: Resist. Des (DC de magia) ou fica **Caído** + **1d6 dano**. | 10 PM |
-| 7 | Andar sobre a Água | Caminha/corre sobre líquidos sem afundar. Dura enquanto se move. | passivo |
-| 7 | Invocar Hipocampo | **Feito.** Invoca cavalo-marinho por 1h. Veloz, carrega 2. 1× por descanso longo. | 15 PM |
-| 10 | Impulso das Marés | **Feito.** Salto poderoso sobre/dentro da água: o próximo ataque deste turno tem **+3 no acerto** e dano **mdf+5**. | 20 PM |
-| 10 | Corrente Contrária | **Reflexo**, quando um inimigo a até 9 m se move: um jato de água o atinge — Resist. For (DC de magia) ou é empurrado 3 m e o Deslocamento dele acaba ali. | 12 PM |
-| 15 | Furacão Submerso | **Feito.** Redemoinho (raio 5 m): no início de cada turno seu, inimigos na área sofrem **3d8**, Resist. For (metade; na falha, são puxados para o centro). Dura 3 turnos. | 35 PM |
+| 1 | Gole Revigorante | **Feito**, em Maré 1 ou mais. Você bebe ou se joga na água: recupera **2d8 PV** e deixa de estar **Envenenado**. | 5 PM |
+| 1 | Sentido das Marés | Sabe as correntes e as marés próximas e prevê como o mar vai estar na próxima hora. Vantagem em Condução de barcos. | passivo |
+| 3 | Perícia com Tridentes/Lanças | Tridentes e lanças contam como armas dominadas e somam o **BDP também no dano**. | passivo |
+| 3 | Pisada Sísmica | **Feito.** Você bate o pé e a terra treme num raio de 3 m ao seu redor: cada criatura no chão testa Des (DC de magia) ou sofre **1d6 contundente** e fica **Caída**. | 10 PM |
+| 7 | Andar sobre a Água | Você anda e corre sobre água e outros líquidos como se fosse chão firme, e pode levar um aliado de mãos dadas. Em cima da água, você está em Maré 2. | passivo |
+| 7 | Invocar Hipocampo | **Feito**, 1× por descanso longo. Um hipocampo (bestiário) atende ao chamado em qualquer água funda o bastante e fica com você por 1 hora. Leva até 2 pessoas e luta se você mandar (conta como sua invocação). | 15 PM |
+| 10 | Impulso das Marés | **Gesto**, em Maré 1 ou mais. Um jato de água te lança até 9 m sem provocar Bote, e o próximo ataque corpo a corpo deste turno tem **+3 no acerto** e **+5 de dano**. | 20 PM |
+| 10 | Corrente Contrária | **Reflexo**, quando um inimigo a até 9 m se move: um jato de água o atinge, e ele testa For (DC de magia) ou é empurrado 3 m e o Deslocamento dele acaba ali. | 12 PM |
+| 15 | Furacão Submerso | **Feito** (dura 3 turnos). Um redemoinho de 5 m de raio num ponto a até 18 m: no início de cada turno seu, inimigos dentro sofrem **3d8 contundente**, Resist. For (metade; na falha, também são puxados para o centro). Para você, a área conta como Maré 3. | 35 PM |
 
 ### Magias
 
 | Nv | Nome | Efeito | Custo |
 |---|---|---|---|
-| 1 | Controle Parcial da Água | **Feito** (ataque) **ou Reflexo** (defesa). *Ataque mágico* (alcance 15 m): jato de água, **2d4 dano** e empurra o alvo **3 m**. *Defesa:* anula o dano de **1 ataque** contra você. | 8 PM |
-| 3 | Conjuração Aquática | **Feito.** Cria água: banheira, poça, pequeno rio. | 12 PM |
-| 3 | Falar com Águas *(ritual)* | **Feito.** Pelo toque em água, sente quem a tocou (passado, presente, futuro próximo de até 1h). | 10 PM |
-| 5 | Redemoinho Defensor **[C]** | **Feito** (concentração). Escudo de água (raio 1 m) que anula o dano de **1 ataque por rodada** contra você. Dura 5 min, +3 PM por min extra. | 18 PM |
-| 5 | Lança de Coral | **Feito.** Conjura tridente de coral por 1h: **2d8 dano** e, no acerto, o alvo testa For (DC de magia) ou fica **Envenenado** (1d4 PV/turno por 3 turnos). | 18 PM |
-| 8 | Controle Avançado da Água | **Feito, ataque mágico** (alcance 15 m): jato de água, **5d4**; no acerto, o alvo testa For (DC de magia) ou fica **Caído**. | 25 PM |
-| 8 | Tremor Localizado | **Feito.** Pequeno terremoto (raio 5 m, centrado num ponto a até 18 m): alvos testam Des (DC de magia) ou ficam **Caídos** + **2d6 dano**. | 25 PM |
-| 13 | Arma do Elemento | **Feito.** Cria arma corpo a corpo de água por 1h: **4d6 dano**. | 35 PM |
-| 13 | Cavalaria Marinha **[C]** | **Feito** (concentração). Invoca hipocampo guerreiro autônomo. Combate junto, 5 turnos. | 40 PM |
-| 13 | Invocar Leviatã Menor **[C]** | **Feito** (concentração). Invoca serpente marinha grande por 5 turnos (invocação maior, Jogador 7.6): **4d8 dano** por ataque. | 50 PM |
-| 13 | Maré Crescente **[C]** | **Feito** (concentração). Inunda área (raio 20 m): inimigos sem nadar testam For (DC de magia) ou começam a afogar (**1d8 dano/turno**). | 40 PM |
-| 20 | Tsunami | **Feito.** Uma onda de 15 m de altura varre uma faixa de 30 m de largura à sua frente: **10d6 dano**, Resist. For (metade; na falha, arrastado 9 m e **Caído**). | 90 PM |
-| 20 | Terremoto | **Feito.** Sacode a terra num raio de 50 m: alvos testam For (DC de magia) ou ficam **Caídos** + **4d6 dano**; estruturas se danificam. | 80 PM |
-| 20 | Profundezas Despertas **[C]** | **Feito** (concentração). Sob superfície aquática, desperta **1d6 criaturas marinhas hostis aos seus inimigos** (stats padrão de invocação — Jogador 7.6; ou do bestiário, se nomeadas). Agem por conta própria a cada rodada e contam como sua invocação. Dura o combate inteiro. 1× por dia. | 80 PM |
+| 1 | Controle Parcial da Água | **Feito** (ataque) **ou Reflexo** (defesa). *Ataque:* ataque mágico a até 15 m, um jato de água: **2d4 contundente**, e o alvo é empurrado **3 m**. *Defesa:* quando um ataque te acertar, uma parede de água desvia o golpe e você não sofre o dano dele. | 8 PM |
+| 3 | Conjuração Aquática | **Feito.** Cria até 500 litros de água num ponto a até 9 m: o bastante para encher uma banheira ou formar uma área de Maré 2 de 3 m de raio, que dura 1 hora. | 12 PM |
+| 3 | Falar com Águas *(ritual)* | Tocando água parada ou corrente, você vê quem a tocou ou passou por ela nas últimas 24 horas, e tem um vislumbre do que vai passar por ali na próxima hora. | 10 PM |
+| 5 | Redemoinho Defensor **[C]** | **Feito** (concentração, até 5 minutos). Um escudo de água ao seu redor anula o dano do **primeiro ataque que te acertar em cada rodada**. Enquanto durar, você está em Maré 1. | 18 PM |
+| 5 | Lança de Coral | **Feito.** Conjura um tridente de coral que dura 1 hora: arma conjurada (Jogador 7.8), **2d8 perfurante**, alcance +1,5 m; no acerto, o alvo testa For (DC de magia) ou fica **Envenenado** (1d4 por turno, 3 turnos). | 18 PM |
+| 8 | Controle Avançado da Água | **Feito, ataque mágico** (até 15 m): um jato pesado de água, **5d4 contundente**; no acerto, o alvo testa For (DC de magia) ou fica **Caído**. | 25 PM |
+| 8 | Tremor Localizado | **Feito.** Um pequeno terremoto num raio de 5 m, num ponto a até 18 m: criaturas no chão testam Des (DC de magia) ou sofrem **2d6 contundente** e ficam **Caídas**. | 25 PM |
+| 13 | Arma do Elemento | **Feito.** Conjura uma espada, lança ou tridente de água que dura 1 hora: arma conjurada, **4d6 contundente** (+1d6 em Maré 2 ou 3). | 35 PM |
+| 13 | Cavalaria Marinha **[C]** | **Feito** (concentração, 5 turnos). Um hipocampo de guerra surge numa água a até 18 m: invocação maior (Jogador 7.6), nada 18 m por turno e você pode montá-lo. | 40 PM |
+| 13 | Invocar Leviatã Menor **[C]** | **Feito** (concentração, 5 turnos). Uma serpente marinha grande surge numa água a até 18 m: invocação maior (Jogador 7.6) com **4d8 de dano** por ataque. | 50 PM |
+| 13 | Maré Crescente **[C]** | **Feito** (concentração, 5 turnos). A água sobe até a cintura num raio de 20 m ao seu redor: para você, a área é Maré 3; para os outros, é terreno difícil, e no início de cada turno seu os inimigos que não sabem nadar testam For (DC de magia) ou sofrem **1d8** (afogando). | 40 PM |
+| 20 | Tsunami | **Feito.** Uma onda de 15 m de altura varre uma faixa de 30 m de largura e 60 m de comprimento à sua frente: **10d6 contundente**, Resist. For (metade; na falha, também é arrastado 9 m e fica **Caído**). | 90 PM |
+| 20 | Terremoto | **Feito.** A terra treme num raio de 50 m: criaturas no chão testam Des (DC de magia) ou sofrem **4d6 contundente** e ficam **Caídas**; construções frágeis desabam. | 80 PM |
+| 20 | Profundezas Despertas **[C]** | **Feito** (concentração, até o fim do combate), 1× por dia, perto de uma grande massa de água. **1d6 criaturas marinhas** surgem e atacam os seus inimigos (stats padrão de invocação, Jogador 7.6, ou do bestiário). Agem por conta própria e contam juntas como uma invocação. | 80 PM |
 
 ### Truques
 
 | Nv | Nome | Efeito |
 |---|---|---|
-| 1 | Tom de Concha | Concha pressionada ao ouvido transmite informações fragmentadas sobre mares longínquos (rumores marítimos: naufrágios, tempestades, encontros). |
-| 1 | Espuma Dançante | Cria pequenas formas em qualquer espuma (do mar, banho, cerveja). Cosmético. |
-| 1 | Aroma do Sal | Sempre carrega brisa marítima leve ao redor. Identificável por filhos de Poseidon. |
-| 20 | Chamado do Mar | Sente quem está em perigo no mar em raio de 50 km. Permite resgate. |
+| 1 | Tom de Concha | Uma concha encostada no ouvido traz rumores do mar: naufrágios, tempestades e monstros vistos por marinheiros nos últimos dias. |
+| 1 | Roupa Seca | Você sai da água seco quando quiser, junto com o que carrega, e seca uma pessoa ou um objeto tocado em poucos segundos. |
+| 1 | Água Limpa | Tocando até 10 litros de água, você tira o sal, a sujeira e os venenos comuns dela. |
+| 20 | Chamado do Mar | Sente quem está em perigo no mar num raio de 50 km e sabe a direção para chegar lá. |
 
 ### Recuperação temática
-- Se recupera em qualquer ambiente aquático: lagos, rios, oceano.
+- Em qualquer ambiente aquático: lago, rio ou mar.
 
 ---
 
 ## Hades
 > 3d8 PV · +2 Des, +1 Int, −1 Car · PM = Int × nível · Resist: Int · Mundo inferior, mortos, sombras · **Três Grandes: origem rara (Jogador 4.1)**
 
-*Ninguém senta com você no almoço, e sinceramente? Você prefere assim. Filho do Submundo enxerga no escuro, anda com as sombras e sente os mortos como quem sente uma corrente de ar. Os outros chalés vão te olhar torto — meio-sangues têm preconceito com a morte que servem todo dia. Que olhem. Quando a coisa apertar, é a sua sombra que vai estar lá embaixo, calma, enquanto todo mundo grita.*
+*No acampamento, pouca gente senta perto de você no refeitório, e você já se acostumou. Filhos de Hades enxergam no escuro, viajam pelas sombras e sentem os mortos por perto do mesmo jeito que os outros sentem frio. Os outros chalés desconfiam de vocês, mas são eles que vêm te procurar quando alguém some ou quando a missão passa pelo Mundo Inferior.*
+
+### Traço de Sangue — Almas
+
+Os mortos se juntam ao seu redor durante uma luta, e você usa o que eles deixam.
+
+- **Ganhar:** você começa cada combate com **1 Alma** e ganha mais 1 sempre que uma criatura viva (não invocada) cai a 0 PV a até 18 m de você, inimiga ou aliada.
+- **Máximo:** igual ao seu BDP. As Almas somem no fim do combate.
+- **Gastar** (**Gesto**, no seu turno):
+  - **Colher** (1 Alma): você recupera **1d8 + mdi PV**.
+  - **Erguer** (1 Alma): um corpo a até 9 m se levanta como **zumbi guerreiro** (stats padrão de invocação, Jogador 7.6, com metade do PV) e luta por você até o fim do combate. Conta como sua invocação.
+  - **Presença da Morte** (2 Almas): inimigos a até 9 m que te vejam testam Car (DC de magia) ou ficam **Amedrontados** até o fim do próximo turno deles.
 
 ### Heranças
 
 | Nv | Nome | Efeito |
 |---|---|---|
-| 1 | Visão Noturna | Vê no escuro perfeitamente como se fosse dia. |
-| 3 | Respiração Subterrânea | Respira e enxerga sob terra; sente cavidades vazias. |
-| 5 | Sentir a Morte | Sabe quais criaturas num raio de 30 m estão **morrendo** (a 0 PV) ou com **PV ≤ 25%**, e reconhece mortos-vivos à vista. 1× por descanso longo, sente se uma pessoa que conhece bem ainda está viva. |
+| 1 | Visão Noturna | Enxerga no escuro total como se fosse dia, e debaixo da terra (túneis, soterramento) respira e enxerga normalmente. |
+| 3 | Passo de Sombra | **Gesto**, 1× por turno: gaste 1 Alma ou 5 PM e passe de uma sombra para outra que você veja, a até 9 m. Não provoca Bote. |
+| 5 | Sentir a Morte | Sabe quais criaturas a até 30 m estão **morrendo** (a 0 PV) ou com **PV ≤ 25%**, e reconhece mortos-vivos à vista. 1× por descanso longo, sente se uma pessoa que conhece bem ainda está viva. |
 | 7 | Coração Frio | **+5 em testes de resistência contra Carisma** (charme, persuasão hostil, intimidação). |
-| 10 | Filho das Sombras | Coberto por sombras: **+5 Des** (até 24). |
-| 13 | Comando dos Mortos | Sente qualquer cadáver em raio de 100 m; pode "ler" os últimos minutos de vida de um corpo tocado (1× por descanso longo). |
-| 20 | Força das Sombras | Coberto por sombras: **+5 For (até 26), +3 AC**. |
+| 10 | Filho das Sombras | Em sombra ou escuridão: **+5 Des** (até 24). O Passo de Sombra passa a alcançar 18 m. |
+| 13 | Comando dos Mortos | Sente qualquer cadáver a até 100 m e, tocando um, vê os últimos minutos de vida dele (1× por descanso longo). Em combate, 1× por combate, **Erguer** não custa Alma. |
+| 20 | Força das Sombras | Em sombra ou escuridão: **+5 For (até 26) e +3 AC**. |
 
 ### Escolhas
 
 | Nv mín | Nome | Efeito | Custo |
 |---|---|---|---|
-| 1 | Andar Furtivo | Em sombras, **vantagem em Espreita**; em escuro pleno, fica **Invisível** enquanto não atacar. | passivo |
-| 1 | Controle de Fantasmas | **Feito.** Conjura e dirige 1 fantasma menor por 10 min (espionar, distrair, intimidar). | 10 PM |
-| 3 | Ruptura da Terra | **Feito.** Bate no chão/grita: alvo testa Int (DC de magia) ou cai em fenda (**1d8 dano** e fica **Restrito** por 2 turnos). | 15 PM |
-| 3 | Toque Gélido | **Feito, ataque mágico** (toque): o frio do submundo, **2d8 necrótico**; no acerto, o alvo não recupera PV até o início do seu próximo turno. | 8 PM |
-| 7 | Perícia com Espadas | Em ataques com espadas, **BDP soma no dano**. | passivo |
-| 7 | Marca do Estígio | **Feito, ataque mágico** (toque): o alvo perde **2d6 de PV máximo** até banhar-se em água doce abençoada. | 25 PM |
-| 10 | Salto nas Sombras | **Feito.** Teleporta entre 2 sombras (até 30 m); o próximo ataque deste turno tem **+3 acerto** e dano **mdf+5**. Só em combate. | 20 PM |
-| 13 | Viagem pela Sombra | **Feito** (ativação; Médio e Longo só fora de combate). Entra em uma sombra e sai em outra que conhece. O alcance e o desgaste escalam com o nível (a sombra cobra o corpo, não o PM): **Curto** (até 1 km, nv 13+) — **25 PM**, perde 1d6 PV e fica **Atordoado** no próximo turno (perde o Feito). **Médio** (até 10 km, nv 16+) — **40 PM** + 1 nível de exaustão. **Longo** (até 100 km no nv 18; qualquer ponto do continente no nv 20): **60 PM** + 2 níveis de exaustão, **1× por descanso longo**. | ver efeito |
-| 15 | Caminho do Submundo | **Feito** (ativação). Abre passagem temporária a uma região do submundo (Erebus, Asphodel, etc) por 5 min. | 50 PM |
+| 1 | Andar Furtivo | Em sombra ou penumbra, vantagem em Espreita; na escuridão total, fica **Invisível** enquanto não atacar nem conjurar. | passivo |
+| 1 | Controle de Fantasmas | **Feito.** Chama 1 fantasma menor que obedece por 10 minutos: atravessa paredes, espia lugares a até 300 m de você, assusta mortais comuns (eles fogem) ou distrai um inimigo, que fica com desvantagem no próximo ataque. Não causa dano. | 10 PM |
+| 3 | Ruptura da Terra | **Feito.** O chão se abre sob uma criatura a até 18 m: ela testa Des (DC de magia) ou cai na fenda, sofre **1d8 contundente** e fica **Restrita** por 2 turnos (para sair, gasta 1 Feito e testa For contra a DC de magia). | 15 PM |
+| 3 | Toque Gélido | **Feito, ataque mágico** (toque): **2d8 necrótico**; no acerto, o alvo não recupera PV até o início do seu próximo turno. | 8 PM |
+| 7 | Perícia com Espadas | Todas as espadas contam como armas dominadas e somam o **BDP também no dano**. | passivo |
+| 7 | Marca do Estígio | **Feito, ataque mágico** (toque): o alvo perde **2d6 de PV máximo** até se banhar em água doce abençoada. Um mesmo alvo não pode ter mais de uma Marca ao mesmo tempo. | 25 PM |
+| 10 | Salto nas Sombras | **Feito.** Você some numa sombra e reaparece em outra a até 30 m, e faz 1 ataque com arma com **+3 no acerto** e **+5 de dano**. | 20 PM |
+| 13 | Viagem pela Sombra | **Feito** (ativação; Médio e Longo só fora de combate). Entra numa sombra e sai em outra que você conhece. A sombra cobra do corpo: **Curto** (até 1 km, nv 13+) — **25 PM**, perde 1d6 PV e fica **Atordoado** no próximo turno. **Médio** (até 10 km, nv 16+) — **40 PM** + 1 nível de exaustão. **Longo** (até 100 km no nv 18; qualquer ponto do continente no nv 20) — **60 PM** + 2 níveis de exaustão, **1× por descanso longo**. Pode levar 1 pessoa de mãos dadas (o custo em exaustão vale para os dois). | ver efeito |
+| 15 | Caminho do Submundo | **Feito** (ativação, fora de combate). Abre por 5 minutos uma passagem a uma região do Mundo Inferior que você conheça (Érebo, Campos de Asfódelos…). Quem passa, passa nos dois sentidos. | 50 PM |
 
 ### Magias
 
 | Nv | Nome | Efeito | Custo |
 |---|---|---|---|
-| 1 | Convocação de Lutador Zumbi | **Feito.** Invoca 1 zumbi guerreiro por 5 min. Obedece ordens simples. | 10 PM |
-| 3 | Lâmina e Toque do Estígio | **Feito.** Encanta sua arma ou mão: o próximo acerto causa **+7 dano** e o alvo testa Int (DC de magia) ou fica **Paralisado por 1d4 turnos**. | 18 PM |
-| 3 | Voz do Submundo *(ritual)* | **Feito.** Conversa com 1 espírito recente (até 1 ano após morte). 1× por descanso longo. | 15 PM |
-| 5 | Controle das Sombras | **Feito.** Sombras prendem as pernas do alvo, que fica **Restrito** por 2 turnos (preso; escapa gastando 1 Feito, Des (DC de magia)). | 18 PM |
-| 5 | Visão do Sepulcro *(ritual)* | **Feito.** Pelo toque em cadáver, vê eventos ao redor dele nas **24h ANTES da morte**. Investigação histórica. | 12 PM |
-| 8 | Escudo Sombrio **[C]** | **Feito** (concentração). Manto de sombras: você e os aliados a até 3 m ganham **+3 AC** por 5 turnos. | 20 PM |
-| 8 | Legião de Ossos **[C]** | **Feito** (concentração). O chão se abre e **1d4+1 esqueletos guerreiros** se erguem (stats padrão de invocação, Jogador 7.6; contam como 1 invocação). Duram 5 turnos. | 25 PM |
-| 13 | Chamar as Fúrias **[C]** | **Feito** (concentração). Uma **Fúria** (stats do bestiário) atende ao filho de Hades e caça o alvo que você apontar por 3 turnos. 1× por descanso longo. | 40 PM |
-| 13 | Espada de Sombra | **Feito.** Conjura espada de sombra por 1h: **4d6 dano**. | 35 PM |
-| 13 | Selo de Cérbero | **Feito.** Sela porta/passagem: inimigos testam For (DC de magia) para abrir ou Int (DC de magia) para dissolver magia. Dura 1h. | 30 PM |
-| 13 | Tornar Inóspito **[C]** | **Feito** (concentração). Drena vida de área (raio 10 m): plantas murcham, animais fogem, inimigos perdem **1 PV/turno**. Dura 5 turnos. | 35 PM |
-| 20 | Invocação de Exército de Zumbis **[C]** | **Feito** (concentração). Ergue uma **horda de 20 zumbis** que conta como **1 invocação**: PV = nível × 10, AC 12, **3 ataques por turno** (dano padrão de invocação) contra alvos a até 3 m dela. +1 ataque por turno a cada 20 PM extras (máx. 6). Dura 5 turnos. | 80 PM |
-| 20 | Onda de Morte | **Feito.** Raio 5 m: alvos com **PV ≤ 50%** testam Int (DC de magia) ou morrem. Alvos acima de 50%, ou que passem no teste, sofrem **8d8 dano**. | 90 PM |
-| 20 | Avatar do Submundo | **Feito** (ativação). Por 5 turnos: **imune a dano físico**, **+5 em todos os atributos**, toque drena **3d8 PV**. **Não acumula com Força das Sombras** — durante Avatar, ignora o bônus condicional da herança nv 20. 1× por semana. | 95 PM |
+| 1 | Convocação de Lutador Zumbi | **Feito.** Um zumbi guerreiro sai do chão a até 9 m (stats padrão de invocação) e obedece ordens simples por 5 minutos. | 10 PM |
+| 3 | Lâmina e Toque do Estígio | **Feito.** Encanta sua arma ou sua mão até o fim do turno: o próximo acerto causa **+7 de dano** e o alvo testa Int (DC de magia) ou fica **Paralisado por 1d4 turnos** (repete o teste no fim de cada turno dele). | 18 PM |
+| 3 | Voz do Submundo *(ritual)* | Conversa por 10 minutos com o espírito de alguém que morreu há menos de 1 ano, se o corpo ou um objeto pessoal estiver presente. 1× por descanso longo. | 15 PM |
+| 5 | Controle das Sombras | **Feito.** As sombras prendem as pernas de uma criatura a até 18 m: ela testa Des (DC de magia) ou fica **Restrita** por 2 turnos (para sair, 1 Feito e novo teste de Des). | 18 PM |
+| 5 | Visão do Sepulcro *(ritual)* | Tocando um cadáver, você vê o que aconteceu ao redor dele nas **24 horas antes da morte**. | 12 PM |
+| 8 | Escudo Sombrio **[C]** | **Feito** (concentração, 5 turnos). Um manto de sombras cobre você e os aliados a até 3 m: **+3 AC** (magia). | 20 PM |
+| 8 | Legião de Ossos **[C]** | **Feito** (concentração, 5 turnos). O chão se abre e **1d4+1 esqueletos guerreiros** se erguem a até 9 m (stats padrão de invocação, Jogador 7.6; contam juntos como 1 invocação). | 25 PM |
+| 13 | Chamar as Fúrias **[C]** | **Feito** (concentração, 3 turnos), 1× por descanso longo. Uma **Fúria** (bestiário) atende ao filho de Hades e caça o alvo que você apontar. | 40 PM |
+| 13 | Espada de Sombra | **Feito.** Conjura uma espada de sombra que dura 1 hora: arma conjurada, **4d6 necrótico**. | 35 PM |
+| 13 | Selo de Cérbero | **Feito.** Sela uma porta ou passagem por 1 hora: para abrir à força, é preciso For contra a sua DC de magia; para desfazer a magia, Int contra a sua DC de magia. | 30 PM |
+| 13 | Tornar Inóspito **[C]** | **Feito** (concentração, 5 turnos). Num raio de 10 m ao seu redor, plantas murcham e animais fogem; inimigos que comecem o turno na área sofrem **2d6 necrótico** e não recuperam PV. | 35 PM |
+| 20 | Invocação de Exército de Zumbis **[C]** | **Feito** (concentração, 5 turnos). Ergue uma **horda de 20 zumbis** que conta como **1 invocação**: PV = nível × 10, AC 12, **3 ataques por turno** (dano padrão de invocação) contra alvos a até 3 m dela. +1 ataque por turno a cada 20 PM extras (máx. 6). | 80 PM |
+| 20 | Onda de Morte | **Feito.** Raio de 5 m ao seu redor: criaturas com **PV ≤ 50%** testam Int (DC de magia) ou morrem. As que estão acima de 50%, ou que passam no teste, sofrem **8d8 necrótico**. | 90 PM |
+| 20 | Avatar do Submundo | **Feito** (ativação), 1× por semana. Por 5 turnos: **imune a dano físico**, **+5 em todos os atributos**, e o seu toque (ataque mágico) drena **3d8 PV**, que você recupera. Não acumula com Força das Sombras. | 95 PM |
 
 ### Truques
 
 | Nv | Nome | Efeito |
 |---|---|---|
-| 1 | Sentir Heranças | Tocando objeto, sabe quem o possuiu antes (últimos 3 donos). |
-| 1 | Ouvir os Mortos | Num lugar onde alguém morreu, ouve sussurros fragmentados dos últimos momentos (frases soltas, emoções). |
-| 1 | Aura Sepulcral | Mortos-vivos comuns se afastam de você instintivamente. Não funciona em poderosos. |
-| 20 | Salvo-conduto de Caronte | Caronte leva você e até 3 aliados pelo Estige sem cobrar, e os juízes do submundo te reconhecem como filho da casa. |
+| 1 | Sentir Heranças | Tocando um objeto, sabe quem foram os últimos 3 donos dele. |
+| 1 | Ouvir os Mortos | Num lugar onde alguém morreu, ouve pedaços dos últimos momentos (frases soltas, emoções). |
+| 1 | Aura Sepulcral | Mortos-vivos comuns evitam chegar perto de você, a menos que alguém os mande. Não funciona com os poderosos. |
+| 20 | Salvo-conduto de Caronte | Caronte leva você e até 3 aliados pelo Estige sem cobrar, e os juízes do Mundo Inferior te reconhecem como filho da casa. |
 
 ### Recuperação temática
-- Na escuridão e sob a terra: uma caverna, uma cripta, um cemitério à noite — qualquer lugar onde a fronteira com o mundo inferior é tênue.
+- Na escuridão e debaixo da terra: uma caverna, uma cripta, um cemitério à noite.
 
 ---
 
 ## Atena
 > 4d6 PV · +3 Int, +1 Des · PM = Int × nível · Resist: Int · Sabedoria, estratégia, tecelagem — filhos do pensamento
 
-*Você não entra numa sala — você lê a sala. Filhos de Atena nascem com o plano meio pronto na cabeça: o ponto fraco do inimigo, a saída dos fundos, o erro que o outro vai cometer daqui a três jogadas. Sabedoria nascida, não dada. Só não confunda "estar quase sempre certo" com "estar sempre certo" — foi isso que derrubou gente bem mais esperta que você.*
+*Você chega num lugar e já reparou nas saídas, em quem está armado e no que pode dar errado. Filhos de Atena pensam rápido, planejam tudo e costumam estar certos, o que irrita bastante gente. O defeito da família é o orgulho: quem acerta quase sempre esquece de se preparar para a vez em que vai errar.*
+
+### Traço de Sangue — Plano
+
+Você enxerga a luta como um tabuleiro e mexe as peças.
+
+- **Ganhar:** você começa cada combate com **1 Plano** e ganha mais 1 no início de cada turno seu.
+- **Máximo:** igual ao seu BDP. Os Planos somem no fim do combate.
+- **Gastar:**
+  - **Ordem** (1 Plano, **Gesto**): um aliado a até 18 m que te ouça se move agora até metade do Deslocamento dele, sem provocar Bote.
+  - **Brecha** (2 Planos, sem ação, quando um aliado a até 18 m vai atacar um inimigo que você vê, antes da rolagem): o ataque tem vantagem.
+  - **Antecipar** (1 Plano, **Reflexo**): quando um inimigo que você vê ataca você ou um aliado a até 9 m, o alvo ganha **+2 AC** contra esse ataque.
 
 ### Heranças
 
 | Nv | Nome | Efeito |
 |---|---|---|
 | 1 | Memória Estratégica | Lembra perfeitamente qualquer mapa, plano ou texto que viu/leu. |
-| 3 | Vantagem Tática | 1× por combate, declara um inimigo como alvo principal: vantagem no primeiro ataque contra ele. |
-| 5 | Tecelagem Mística | Em 1h de trabalho, tece tecido com pequeno encantamento de proteção (resistência a 1 tipo de dano escolhido na hora). |
+| 3 | Vantagem Tática | **Gesto**, 1× por combate: escolha um inimigo que você veja. Seu primeiro ataque contra ele tem vantagem, e você ganha 1 Plano. |
+| 5 | Tecelagem Mística | Em 1 hora de trabalho, você tece uma peça de roupa encantada: quem a veste sofre **metade do dano** de um tipo escolhido na hora (fogo, frio, elétrico, ácido ou veneno). Dura 24 horas; você mantém 1 peça encantada por vez. |
 | 7 | Olho da Coruja | Identifica detalhes ínfimos a 100 m; vantagem em testes de **Instinto** que dependam da visão. |
-| 10 | Plano de Batalha | Coordenando aliados em combate: **+3** em testes de aliados que sigam suas ordens explícitas. |
-| 13 | Predição | 1× por descanso longo, antes de uma cena: declara o que vai dar errado. Se acertar, time tem vantagem no 1º turno do combate seguinte. |
-| 20 | Mente Impecável | Imune a confusão, ilusões mágicas e charme. |
+| 10 | Plano de Batalha | Seu máximo de Planos sobe para **BDP + 2**, e quando você usa **Ordem**, o aliado também soma **+2** no próximo ataque ou teste dele até o fim do turno seguinte. |
+| 13 | Predição | 1× por descanso longo, antes de uma cena perigosa, você diz em voz alta o que vai dar errado nela. Se o Mestre achar que você acertou o essencial, o grupo tem vantagem em todos os d20 do primeiro turno do próximo combate dessa cena. |
+| 20 | Mente Impecável | Imune a **Confuso**, **Encantado** e **Fascinado**, e você enxerga ilusões mágicas como elas são. |
 
 ### Escolhas
 
 | Nv mín | Nome | Efeito | Custo |
 |---|---|---|---|
-| 1 | Estudo do Adversário | **Feito.** Observa um inimigo por 1 turno: descobre 1 fraqueza (resistência, vulnerabilidade, atributo baixo). | 5 PM |
+| 1 | Estudo do Adversário | **Feito.** Escolha um inimigo a até 18 m que você veja. O Mestre revela uma destas coisas, à sua escolha: uma resistência, uma vulnerabilidade ou o atributo mais baixo dele. Você ganha 1 Plano. | 5 PM |
 | 1 | Combate com Lança | Vantagem no primeiro ataque com lança de cada combate. | passivo |
-| 3 | Tecelagem Avançada | Em 2h de trabalho (fora de combate), tece tecido com encantamento maior (ex.: redução de fadiga, ocultação parcial). | 20 PM |
+| 3 | Tecelagem Avançada | Em 2 horas (fora de combate), tece uma peça com um destes encantamentos, que dura 1 semana: **Fôlego** (quem veste ignora 1 nível de exaustão), **Sombra** (vantagem em Espreita) ou **Abrigo** (não sofre com calor nem frio extremos). Uma peça por vez. | 20 PM |
 | 3 | Leitura de Combate | Sem armadura ou com armadura leve, você pode usar **mdi no lugar de mdd** na AC (respeitando o teto da armadura) — você lê o golpe antes de ele vir. | passivo |
 | 7 | Égide Menor | **Feito.** Escudo de Atena por 3 turnos: **+5 AC**; ao erguê-lo, inimigos a até 9 m que o vejam testam Car (DC de magia) ou ficam **Abalados** por 3 turnos. | 30 PM |
 | 7 | Memória Colaborativa | **Feito.** Compartilha memórias com aliado por toque (1 min de visualização). | 10 PM |
 | 10 | Vista da Coruja | **Reflexo**, quando um inimigo declara um ataque contra você ou um aliado a até 9 m (antes de rolar): você prevê o golpe e o alvo ganha **+4 AC** contra ele; se o ataque errar, o alvo pode se mover 1,5 m sem provocar Bote. | 15 PM |
 | 10 | Estratagema | **Gesto**, 1× por combate: troca de lugar na ordem de iniciativa com um aliado que aceite, **ou** dá a um aliado a até 9 m um Deslocamento imediato (sem provocar Bote). | — |
-| 15 | Conselho de Atena | Pergunta direta à deusa (1× por descanso longo, fora de combate): resposta sincera sobre 1 decisão. | 0 PM |
+| 15 | Conselho de Atena | 1× por descanso longo, fora de combate: você reza à sua mãe e pergunta sobre uma decisão. O Mestre responde com sinceridade, em uma ou duas frases. | 0 PM |
 
 ### Magias
 
@@ -269,16 +318,16 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 |---|---|---|---|
 | 1 | Análise da Batalha | **Feito** (1 turno de observação): descobre o **PV atual** de todos os inimigos visíveis **e** qual é o alvo mais valioso a derrubar e o aliado mais ameaçado. | 5 PM |
 | 3 | Manto de Atena *(ritual)* | Encanta tecido (1h de trabalho, fora de combate): portador ganha **vantagem em 1 teste de Inteligência** por 24h. | 15 PM |
-| 3 | Escudo de Reflexo | **Reflexo.** Ao ser atingido, conjura um escudo invisível que **anula o dano desse golpe e devolve metade ao atacante**. | 15 PM |
+| 3 | Escudo de Reflexo | **Reflexo**, 1× por combate, quando um ataque te acerta: um escudo invisível **anula o dano desse golpe**, e o atacante sofre metade do dano que teria causado. | 15 PM |
 | 5 | Coruja Mensageira *(ritual)* | **Feito.** Conjura coruja que entrega mensagem em até 100 km. | 12 PM |
 | 5 | Ponto Fraco | **Feito.** Marca 1 inimigo por 3 turnos: os ataques seus e dos aliados contra ele **ignoram 2 de AC** e causam **+1d6**. | 15 PM |
 | 8 | Formação de Atena **[C]** | **Feito** (concentração). Por 5 turnos, você e os aliados a até 6 m ganham **+1 AC e +1 no acerto** (circunstância). | 25 PM |
 | 8 | Vontade da Coruja | **Feito.** Aliado tocado (não você) ganha **1 Feito extra** no próximo turno. Cada aliado só recebe 1× por combate. | 25 PM |
 | 8 | Tear da Sorte *(ritual)* | Encanta tecido (fora de combate): portador ganha **+2 em 1 teste decisivo** em 24h. | 25 PM |
-| 13 | Égide Maior **[C]** | **Feito** (concentração). Escudo de Atena por 5 turnos: **+8 AC**, reflete 1d6 dano. Ao erguê-la, inimigos a até 9 m que a vejam testam Car (DC de magia) ou ficam **Amedrontados** por 3 turnos e **Atordoados** no primeiro (perdem o próximo Feito). | 40 PM |
+| 13 | Égide Maior **[C]** | **Feito** (concentração). Escudo de Atena por 5 turnos: **+8 AC**, e quem te acertar com um ataque corpo a corpo sofre **1d6**. Ao erguê-la, inimigos a até 9 m que a vejam testam Car (DC de magia) ou ficam **Amedrontados** por 3 turnos e **Atordoados** no primeiro (perdem o próximo Feito). | 40 PM |
 | 13 | Sabedoria Coletiva | **Feito.** Raio 10 m: aliados ganham **+2** em testes de Int por 1h. | 30 PM |
 | 13 | Companheira Coruja **[C]** | **Feito** (concentração). Invoca coruja sagrada de Atena como companheira por **5 turnos**: voa, espia, ataca (stats padrão de invocação + Int 16). | 35 PM |
-| 20 | Plano Perfeito | Antes do combate (fora de combate): aliados com vantagem em todos os testes do 1º turno; inimigos com desvantagem. 1× por descanso longo. | 80 PM |
+| 20 | Plano Perfeito | Fora de combate, 1× por descanso longo: 10 minutos de preparo antes de um combate que o grupo vai começar (emboscada, invasão, armadilha). No primeiro turno desse combate, aliados têm vantagem em todos os d20 e inimigos têm desvantagem, e você começa com o máximo de Planos. | 80 PM |
 | 20 | Espírito da Estratégia **[C]** | **Feito** (concentração). Invoca um avatar de Atena por 5 turnos (invocação maior, Jogador 7.6; Int 18). Enquanto ele existir, aliados a até 9 m dele ganham +1 no acerto. | 90 PM |
 
 ### Truques
@@ -298,7 +347,18 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 ## Apolo
 > 2d8 PV · +2 Des, +1 Int, +1 Car · PM = Car × nível · Resist: Des · Sol, música, cura, profecia, arco
 
-*Sol, música, flechas e uma autoestima do tamanho de um templo. Filhos de Apolo curam, acertam o alvo a 200 metros e improvisam um verso ruim para qualquer ocasião. Você ilumina o ambiente — às vezes literalmente. E cuidado com a língua: um filho de Apolo irritado **amaldiçoa** — tem gente que passa uma semana inteira falando só em versos rimados por causa disso.*
+*Sol, música, flechas e uma autoestima do tamanho de um templo. Filhos de Apolo curam ferimentos, acertam alvos a 200 metros e improvisam um verso ruim para qualquer ocasião. Cuidado ao irritar um deles: eles sabem amaldiçoar, e tem gente que já passou uma semana inteira falando só em rimas por causa disso.*
+
+### Traço de Sangue — Luz
+
+O sol do seu pai passa pelas suas flechas e pelas suas mãos.
+
+- **Ganhar:** você começa cada combate com **1 Luz** (2 sob sol direto). Ganha 1 quando acerta um ataque à distância e 1 quando cura alguém com um poder (no máximo 1 de cada forma por turno).
+- **Máximo:** igual ao seu BDP. A Luz some no fim do combate.
+- **Gastar** (sem custo de ação):
+  - **Raio de Sol** (1 Luz, quando você acerta um ataque): **+1d6 radiante**.
+  - **Calor que Cura** (1 Luz, quando você acerta um ataque ou cura alguém): um aliado a até 9 m de você recupera **1d6 PV**.
+  - **Ofuscar** (2 Luz, quando você acerta um ataque): o alvo tem **desvantagem no próximo ataque** que fizer.
 
 ### Heranças
 
@@ -309,21 +369,21 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 | 5 | Audição Aguçada | Ouve conversa a 200 m em ambiente calmo; vantagem em testes de **Instinto** que dependam da audição. |
 | 7 | Perícia com Arcos | Em ataques com arco, **BDP soma também no dano**, não só no acerto. |
 | 10 | Visão Aguçada | Identifica detalhes a 500 m; resistência total a cegueira temporária. |
-| 13 | Absorção Solar | Sob luz solar direta, cura **2d8 PV por turno**. Se PV cheio, acumula como "buffer" gasto antes do PV real. |
-| 20 | Cura Solar | Pelo toque, transfere o "buffer" de Absorção Solar para curar aliados (metade do buffer disponível). |
+| 13 | Absorção Solar | Sob sol direto, no início de cada turno seu, você recupera **1d8 PV**. Com o PV cheio, ganha esse valor como **PV temporários**, até um máximo igual ao dobro do seu nível. |
+| 20 | Cura Solar | **Gesto**, toque: você passa quantos PV temporários quiser da Absorção Solar para um aliado, que os recupera como PV. |
 
 ### Escolhas
 
 | Nv mín | Nome | Efeito | Custo |
 |---|---|---|---|
-| 1 | Palavras Cortantes | **Reflexo.** Quando o alvo faz uma rolagem, você o insulta: ele rola o d20, você rola 1d4 e **subtrai o d4 do resultado dele**. | 5 PM |
-| 1 | Inspiração Solar | **Feito.** Encoraja aliado: ele soma 1d6 no próximo d20. Dura 1h ou 1 uso. | 5 PM |
+| 1 | Palavras Cortantes | **Reflexo**, quando uma criatura a até 18 m que te ouça rola um d20 (depois de ver o resultado): você a insulta, e ela **subtrai 1d4** do resultado. | 5 PM |
+| 1 | Inspiração Solar | **Feito.** Um aliado a até 18 m que te ouça soma **1d6** no próximo d20 que rolar na próxima hora. Cada aliado só tem uma Inspiração por vez. | 5 PM |
 | 3 | Maldição em Versos | **Feito.** Um alvo que ouça e entenda você testa Car (DC de magia). Na falha, só consegue falar em **dísticos rimados**. **Em combate** (até o fim dele): sempre que tentar conjurar, dar uma ordem ou usar um poder de voz, testa Int (DC de magia) — falhando, gagueja atrás da rima e perde aquele Feito. **Fora de combate** (por 1 hora): desvantagem em testes de Carisma — e quem interpreta o alvo fala em rimas na mesa. Criaturas que não falam são imunes. 1× por alvo por dia. | 10 PM |
-| 3 | Canção Hipnótica | **Feito** (canta por 1 turno): alvo testa Int (DC de magia), falhando fica **Fascinado** por 5 turnos (não age, só observa; quebra com movimento brusco perto dele ou se sofrer dano). +1 alvo por 5 PM extras (máx. 4 alvos). | 15 PM |
+| 3 | Canção Hipnótica | **Feito** (canta). Uma criatura a até 18 m que te ouça testa Int (DC de magia); na falha, fica **Fascinada** por até 5 turnos (repete o teste no fim de cada turno dela; Fascinado também acaba com dano, Jogador 6.5). +1 alvo por 5 PM extras (máx. 4). Surdos são imunes. | 15 PM |
 | 7 | Curandeiro | **Feito.** Cura **2d6 + mdc PV** num aliado ao toque. 3× por descanso longo. Também permite o tratamento prolongado de ferimentos graves (Jogador 9.4.3). | — |
-| 7 | Defesa Solar | **Feito.** Imune a fogo por 3 turnos. | 20 PM |
+| 7 | Defesa Solar | **Gesto.** Você fica imune a dano de fogo e radiante por 3 turnos. | 20 PM |
 | 7 | Hino de Cura | Quando você cura alguém com uma magia, os aliados a até 3 m do alvo também recuperam **1d6 PV**. | passivo |
-| 10 | Flecha Veloz | **Feito.** No seu turno, dispara 3 flechas em sequência, todas com **+4 no acerto**. | 25 PM |
+| 10 | Flecha Veloz | **Feito**, com arco: faça **3 ataques com arco**, cada um com **+4 no acerto**, contra um ou mais alvos. Conta como "atacar mais de uma vez" (Jogador 8.2). | 25 PM |
 | 15 | Profecia Pessoal | Pergunta ao oráculo de Delfos (1× por descanso longo, fora de combate): resposta enigmática mas verdadeira. | 0 PM |
 
 ### Magias
@@ -334,14 +394,14 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 | 3 | Flecha Encantada | 1h de preparação. Encanta **1d10 flechas** com 1 efeito: Explosiva, Solar, Sônica, Fumaça, Teia, Rede, Transformadora, Sinalizadora, Hidra (cordas), Mágica (+1d10), Múltipla (1d4 cópias), ou Elemental (fogo/água/ar/terra, +2d8). Detalhes de cada tipo no **Apêndice A**. | 20 PM |
 | 3 | Canção de Inspiração *(ritual)* | 10 min de canto em ambiente social (festa, taverna, praça): **vantagem total em testes de Carisma sobre o grupo ouvinte** por 1h. | 10 PM |
 | 5 | Cura Crítica | **Feito.** Cura **4d8 + mdc PV** no alvo tocado. | 15 PM |
-| 5 | Verdade na Música **[C]** | **Feito** (concentração). Tocando: alvo testa Car (DC de magia), falhando responde com sinceridade absoluta por 3 turnos. | 15 PM |
+| 5 | Verdade na Música **[C]** | **Feito** (concentração, 3 turnos). Você toca para uma criatura a até 9 m que te ouça: ela testa Car (DC de magia); na falha, não consegue mentir enquanto durar (pode ficar calada). | 15 PM |
 | 8 | Canção de Ninar | **Feito** (canta). O inimigo de **menor PV** testa Int (DC de magia) ou fica **Inconsciente** (dorme) por 5 turnos (acorda ao sofrer dano ou ser sacudido). **Surdos são imunes** (é uma canção). Pode incluir +1 alvo por +10 PM, **máx 3 alvos**. **1× por descanso longo.** | 20 PM (+10/alvo) |
-| 8 | Canção do Sol **[C]** | **Feito** (concentração). Raio 10 m: aliados **+2 For/Des** por 3 turnos; inimigos −1 acerto. | 18 PM |
-| 8 | Lança de Luz Solar | **Feito, ataque mágico** (alcance 30 m): lança de luz, **3d8 dano radiante**, +1d8 vs criaturas das trevas. | 22 PM |
-| 13 | Arco Mágico *(ritual)* | Encanta arco (fora de combate) para resistência a água/impacto. Permanente (só funciona em arcos de filhos de Apolo). | 25 PM |
+| 8 | Canção do Sol **[C]** | **Feito** (concentração, 3 turnos). Aliados a até 10 m de você ganham **+1 no acerto e no dano**, e inimigos a até 10 m têm **−1 no acerto**. | 18 PM |
+| 8 | Lança de Luz Solar | **Feito, ataque mágico** (alcance 30 m): uma lança de luz, **3d8 radiante** (+1d8 contra mortos-vivos e criaturas do Mundo Inferior). | 22 PM |
+| 13 | Arco Mágico *(ritual)* | Encanta para sempre o arco de um filho de Apolo: ele não quebra por queda, água ou impacto, não perde a tensão e dá **+1 no acerto** nas mãos dele. | 25 PM |
 | 13 | Flecha de Doenças e Pragas | **Feito** (2 turnos de concentração para preparar). Impregna 1 flecha; no acerto, o alvo testa For (DC de magia). Escolha a virulência ao preparar: **Simples** (25 PM) — falha: **Envenenado** (1d4/turno) até tratamento; **Complexa** (40 PM) — falha: **Envenenado** (1d6/turno) e desvantagem, dura dias; **Mortal** (50 PM) — falha: perde **1d6 PV máximo por dia** até cura mágica; **Praga epidêmica** (60 PM) — contagiosa numa área, efeito narrativo (Mestre arbitra alcance e ritmo). | 25-60 PM |
-| 13 | Profecia Auxiliar | **Feito.** Aliado tocado recebe visão dos próximos 5 turnos: ganha vantagem para reagir antecipadamente. | 30 PM |
-| 20 | Cura Sagrada | **Feito.** Cura **6d8 + qualquer adicional de PM gasto** (1 PM = 1 PV extra). | 30+ PM |
+| 13 | Profecia Auxiliar | **Feito**, toque: o aliado vê os próximos instantes. Por 5 turnos, ele não pode ser surpreendido nem flanqueado, ataques contra ele não têm vantagem, e ele ganha **+2 AC**. | 30 PM |
+| 20 | Cura Sagrada | **Feito**, toque: o alvo recupera **6d8 PV**, mais **1 PV por PM extra** que você gastar. | 30+ PM |
 
 ### Truques
 
@@ -360,9 +420,9 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 ## Ares
 > 4d8 PV · +3 For, +1 Des, −2 Car · **Sem PM. Usa Ímpeto.** · Resist: For · **2 Estilos de Combate (Jogador 2.7)** · Guerra bruta, fúria, violência
 
-*Você sente uma briga antes de ela começar — o cheiro, a tensão, a vontade da porrada. Filhos de Ares são os mais durões do acampamento e fazem questão de lembrar todo mundo disso. Há uma fúria que vira força, e força que vira mais fúria. Ótimo num campo de batalha. Menos útil numa conversa difícil. Aprenda a desligar isso, e você é imparável.*
+*Você percebe uma briga antes de ela começar e, na maioria das vezes, não faz muita questão de evitar. Filhos de Ares são os mais durões do acampamento e gostam que todo mundo saiba disso. A raiva te deixa mais forte e, quanto mais você apanha, mais vontade tem de continuar. Isso resolve muita coisa num campo de batalha e quase nada numa conversa difícil.*
 
-> **Importante:** Filhos de Ares não conjuram magia tradicional. Eles canalizam fúria e aura divina via **Ímpeto** (ver Livro do Jogador, seção 2.4).
+> **Importante:** Filhos de Ares não conjuram magia tradicional. Eles canalizam fúria e aura divina via **Ímpeto** (ver Livro do Jogador, seção 2.4). O Ímpeto é o Traço de Sangue dos guerreiros: cresce quando você apanha e paga as Manifestações.
 
 ### Heranças
 
@@ -373,7 +433,7 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 | 5 | Sangue Aceso | A dor alimenta — ao receber dano em combate, ganha **+2 Ímpeto** (em vez de +1). |
 | 7 | Fortitude | Resistência heroica: **−3 em todo dano recebido**, resistência a venenos. |
 | 10 | Instinto de Batalha | Percebe golpes de qualquer direção: **imune a flanqueamento e ataques surpresa**. |
-| 13 | Instinto de Guerra | Enfrentando 5+ inimigos: **+5 em todos os atributos** enquanto a condição se mantém. |
+| 13 | Instinto de Guerra | Enquanto houver **5 ou mais inimigos** conscientes a até 18 m de você: **+5 em todos os atributos**. |
 | 20 | Potência | Em combate: **+5 For (até 26), +5 Des**. |
 
 ### Escolhas
@@ -384,8 +444,8 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 | 1 | Resistência Marcial | Imune a medo, intimidação e efeitos de pavor. | passivo |
 | 3 | Lança Selvagem | **Feito.** Arremesse uma arma de arremesso — ou qualquer objeto pesado à mão, que conta como arma de **1d8** — com **+1d8 de dano** além do dano normal da arma; no acerto, o alvo testa For (DC de magia) ou fica **Caído**. | 8 Ímpeto |
 | 7 | Grito de Guerra | **Feito.** Inimigos em raio 6 m testam Car (DC de magia) ou ficam **Abalados** por 2 turnos. Aliados no raio: **+2 no acerto e no dano** por 2 turnos. | 10 Ímpeto |
-| 7 | Berserker | Em fúria ativa, ignora 1ª incapacidade (atordoamento, paralisia) por combate. | passivo |
-| 10 | Sede de Sangue | Cada inimigo derrubado por você cura **1d10 PV** instantaneamente. | passivo |
+| 7 | Berserker | Com a Fúria ativa, 1× por combate, você ignora uma condição **Atordoado** ou **Paralisado** assim que ela te atinge. | passivo |
+| 10 | Sede de Sangue | Quando um ataque seu leva um inimigo a 0 PV, você recupera **1d10 PV**. | passivo |
 | 10 | Sem Recuar | A primeira vez, a cada descanso longo, que você cairia a 0 PV, fica com **1 PV** em vez disso. | passivo |
 | 15 | Olhar Aterrorizante | **Feito.** Olhos pegam fogo: alvo testa Car (DC de magia) ou é forçado a **fugir por 1 turno** (gasta o Deslocamento se afastando); **−3 em rolagens** enquanto puder te encarar. | 15 Ímpeto |
 | 20 | Coroa Vermelha | **Feito** (ativação). Aura vermelha total: **imune a dano** e **+3d10 dano** por 5 turnos. 1× por dia. | 40 Ímpeto |
@@ -398,11 +458,11 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 | 1 | Marca de Guerra | **Feito.** Faça um ataque com arma; no acerto, marca o inimigo: ataques seguintes contra ele (seus OU de qualquer aliado) causam **+1d6 dano por 3 turnos**. | 5 Ímpeto |
 | 1 | Sede de Briga | **Gesto.** Desafia 1 inimigo a até 9 m que possa te ver ou ouvir: ele testa Car (DC de magia) ou, no próximo turno dele, tem **desvantagem** em ataques contra qualquer alvo que não seja você. | 2 Ímpeto |
 | 3 | Lâmina de Sangue | **Feito.** Seu próximo ataque neste turno causa +1d6 dano e drena 1d4 PV do alvo para você. | 8 Ímpeto |
-| 5 | Sangue do Campo | **Feito.** Em terreno de batalha (lugar onde houve violência recente), regenera **2d6 PV/turno** por 3 turnos. | 12 Ímpeto |
+| 5 | Sangue do Campo | **Feito**, num lugar onde houve combate de verdade nas últimas 24 horas (o combate atual conta depois que alguém caiu a 0 PV): você recupera **2d6 PV** no início de cada turno seu, por 3 turnos. | 12 Ímpeto |
 | 5 | Golpe Esmagador | **Feito.** Ataque com arma: no acerto, **+2d6** de dano e a armadura do alvo sofre **1 avaria** (Jogador 8.5.7; em monstro de couraça natural, −1 AC até o fim do combate). | 10 Ímpeto |
 | 8 | Fúria Contagiosa | **Gesto.** Seus aliados a até 6 m ganham **+1d4 de dano** nos ataques por 3 turnos. | 12 Ímpeto |
-| 8 | Marca do Conflito | **Feito.** Faça um ataque com arma; no acerto, marca o inimigo: você sempre sabe onde ele está, e ele fica com **−3 AC** contra seus ataques. Permanente até a morte do alvo. | 20 Ímpeto |
-| 13 | Frenesi de Combate | **Feito** (ativação). Por 5 turnos: ataca **2× por turno**, mas sofre +2 dano em ataques recebidos. | 25 Ímpeto |
+| 8 | Marca do Conflito | **Feito.** Faça um ataque com arma; no acerto, marca o inimigo: ele fica com **−3 AC** contra seus ataques até o fim do combate, e você sabe onde ele está pelas próximas 24 horas. | 20 Ímpeto |
+| 13 | Frenesi de Combate | **Feito** (ativação). Por 5 turnos, cada Feito de ataque seu faz **2 ataques**, mas você sofre **+2 de dano** de cada ataque que te acerta. | 25 Ímpeto |
 | 13 | Pavor do Exército | **Feito.** Inimigos em raio 15 m testam Car (DC de magia), falhando ficam **Atordoados por 2 turnos** (perdem o Feito a cada turno, tomados de terror). | 30 Ímpeto |
 | 20 | Furor Divino | **Feito** (ativação). Por 3 turnos: regenera **1d8 PV/turno**; seus ataques causam dor adicional (alvo testa For (DC de magia) ou fica **Atordoado** no próximo turno, perde o Feito). Foco em desgaste prolongado. **Não acumula com Coroa Vermelha** (escolha nv 20). 1× por dia. | 50 Ímpeto |
 
@@ -413,7 +473,7 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 | 1 | Sentido de Conflito | Cheira violência atual/recente em raio 1 km. Sabe o tipo (briga, batalha, assassinato). |
 | 1 | Cicatriz Honrosa | Suas cicatrizes de combate viram "marcas": outros guerreiros respeitam. Vantagem em RP com militares. |
 | 1 | Bebida do Guerreiro | Qualquer bebida que você toca vira hidromel forte. Beber recupera 1 Ímpeto (1× por descanso longo). |
-| 20 | Filho da Guerra | Antes de combate, sabe o resultado provável (vitória/derrota/empate) — pode escolher fugir. |
+| 20 | Filho da Guerra | Antes de um combate começar, o Mestre te diz se, do jeito que as coisas estão, o grupo provavelmente vence, perde ou empata. |
 
 ### Recuperação temática
 - *Sem recuperação temática. O Ímpeto de um filho de Ares já se renova no calor da luta (ver **Sangue Aceso**) — a guerra não dá trégua para descansar.*
@@ -423,18 +483,30 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 ## Afrodite
 > 3d6 PV · +3 Car · PM = Car × nível · Resist: Car · Amor, beleza, charme, sedução
 
-*Todo mundo te subestima — bem até a hora em que você decide que não. Filhos de Afrodite leem corações como gibi, transformam um sorriso em arma e descobrem o que o inimigo mais teme só de olhar. A beleza é a fachada; por baixo, vocês são os manipuladores mais perigosos da mesa. Amor, afinal, já moveu guerras.*
+*Os outros chalés acham que filho de Afrodite só pensa em espelho e fofoca, e você pode usar isso a seu favor. Vocês percebem o que as pessoas sentem antes delas mesmas, convencem com meia frase e sabem exatamente onde dói. A Guerra de Troia começou por causa da sua mãe, então ninguém deveria subestimar a família.*
+
+### Traço de Sangue — Afeto
+
+Você conquista as pessoas aos poucos, até no meio de uma luta.
+
+- **Ganhar:** **Gesto**, 1× por turno: você fala com uma criatura a até 18 m que te ouça e entenda palavras, e ela ganha **1 Afeto** (sem teste). Uma criatura também ganha 1 Afeto quando falha num teste de resistência contra um poder seu.
+- **Máximo:** 3 por criatura. Os Afetos somem no fim do combate, e uma criatura perde 1 Afeto sempre que você lhe causa dano.
+- **Efeito:** cada Afeto dá **−1** nos ataques dessa criatura contra você e **−1** nos testes de resistência dela contra os seus poderes.
+- **Gastar:**
+  - **Desviar** (1 Afeto, **Reflexo**): quando essa criatura te ataca, ela precisa escolher outro alvo ao alcance; se não houver, perde o ataque.
+  - **Pedido** (3 Afetos, **Gesto**): ela testa Car (DC de magia); na falha, fica **Encantada** por você até o fim do próximo turno dela.
+- Criaturas sem mente, ou que não entendem nenhuma língua, não ganham Afeto.
 
 ### Heranças
 
 | Nv | Nome | Efeito |
 |---|---|---|
 | 1 | Língua do Amor | Fala francês (no cânone clássico, "a língua do amor"). Vantagem em testes de Carisma com alvos românticos. |
-| 3 | Beleza Inescapável | Vantagem em primeira impressão. Animais inteligentes (aves, gatos, cervos) o seguem instintivamente. |
+| 3 | Beleza Inescapável | Vantagem no primeiro teste de Carisma com quem acabou de te conhecer. Animais comuns (aves, gatos, cervos) se aproximam de você sem medo. |
 | 5 | Chamado das Aves | Invoca uma pomba (a ave de Afrodite) — entrega mensagens, distrai, espia até **10 km**. 1× por descanso curto. |
 | 7 | Coração Impenetrável | **+5 em testes de resistência contra Carisma** (charme, sedução, intimidação). |
-| 10 | Olhos Hipnóticos | **Feito.** 1× por encontro: encara um alvo, ele testa Int (DC de magia), falhando fica **Encantado** e perde o próximo Feito. |
-| 13 | Aura Encantadora | Raio 10 m: alvo hostil testa Int (DC de magia) antes de atacar você — falhando, ataca com desvantagem. |
+| 10 | Olhos Hipnóticos | **Feito**, 1× por combate: uma criatura a até 9 m que te olhe testa Int (DC de magia); na falha, fica **Encantada** por você e perde o próximo Feito. |
+| 13 | Aura Encantadora | Na primeira vez em cada turno que um inimigo a até 10 m vai te atacar, ele testa Int (DC de magia) antes; na falha, o ataque tem desvantagem. |
 | 20 | Verdade do Amor | Pelo toque, invoca a verdade do coração de um alvo: ele responde uma pergunta sinceramente. 1× por descanso longo. |
 
 ### Escolhas
@@ -442,8 +514,8 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 | Nv mín | Nome | Efeito | Custo |
 |---|---|---|---|
 | 1 | Voz Encantada (Charmspeak) | Suas magias e efeitos de **charme, medo ou comando** podem ser lançados **pela voz** — bastam o alvo **ouvir e entender** você (dispensam toque e linha de visão; alcance = até onde sua voz chega). *Não* torna efeitos de toque/beijo (ex.: Beijo que Cura) em ataques à distância, nem concede vantagem por si só (isso é papel de outras habilidades). | passivo |
-| 1 | Olhar Fatal | **Feito.** Alvo encara seus olhos: testa Car (DC de magia). Falhando, no próximo turno é forçado a atacar a si mesmo ou o aliado mais próximo (como **Confuso** por 1 turno). 1× por inimigo por combate. | 5 PM |
-| 3 | Chicote de Espinhos | **Feito.** Conjura chicote de espinhos (dura 5 turnos): **3d6 dano**, com propriedade de bronze celestial. | 15 PM |
+| 1 | Olhar Fatal | **Feito**, 1× por inimigo por combate. Uma criatura a até 9 m que te olhe testa Car (DC de magia); na falha, no próximo turno dela, gasta o Feito atacando a criatura mais próxima dela que não seja você (se não houver, perde o Feito). | 5 PM |
+| 3 | Chicote de Espinhos | **Feito.** Conjura um chicote de espinhos que dura 5 turnos: arma conjurada (Jogador 7.8), **3d6 cortante**, alcance 3 m. Fere monstros como bronze celestial. | 15 PM |
 | 3 | Desarmar com um Sorriso | **Reflexo**, quando um inimigo que te vê declara um ataque contra você: ele testa Car (DC de magia) ou escolhe outro alvo (se não houver, perde o ataque). | 8 PM |
 | 7 | Domínio das Rosas **[C]** | **Feito** (concentração). Cria área de roseiras (raio até 5 m): no início de cada turno seu, inimigos na área sofrem **2d10**, Resist. Des (metade; na falha, também ficam **Confusos** até o seu próximo turno). Dura 3 turnos (1 minuto em florestas). | 25 PM |
 | 7 | Leitura de Coração | **Feito.** Pelo toque, sente paixões/medos/desejos. Vantagem em Carisma contra esse alvo por 1h. | 10 PM |
@@ -455,17 +527,17 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 
 | Nv | Nome | Efeito | Custo |
 |---|---|---|---|
-| 1 | Criar Simpatia | **Feito.** Aumenta a afinidade do alvo por você: vantagem em 1 teste de Carisma contra ele. | 5 PM |
-| 1 | Ciúmes Doentio | **Feito.** Alvo testa Car (DC de magia), falhando fica **Atordoado por 1 turno** (perde o Feito, tomado de ciúmes). | 8 PM |
-| 3 | Palavra Charmosa | **Feito.** Alvo testa Int (DC de magia) ou obedece 1 ordem simples (gasta o próximo Feito cumprindo-a). | 12 PM |
+| 1 | Criar Simpatia | **Feito.** Uma criatura a até 9 m que te ouça passa a gostar de você: vantagem no próximo teste de Carisma contra ela nesta cena. | 5 PM |
+| 1 | Ciúmes Doentio | **Feito.** Uma criatura a até 18 m que te veja testa Car (DC de magia); na falha, fica **Atordoada** por 1 turno (perde o próximo Feito, tomada de ciúmes). | 8 PM |
+| 3 | Palavra Charmosa | **Feito.** Uma criatura a até 9 m que te ouça testa Int (DC de magia); na falha, cumpre no próximo turno dela uma ordem de até três palavras ("larga a arma", "corre", "fica parado"), gastando o Feito nisso. Ordens para se ferir não funcionam. | 12 PM |
 | 3 | Visão da Alma *(ritual)* | **Feito.** Vê a verdadeira aparência do alvo (idade real, gênero, identidade). Útil contra disfarces e Mistéricos. | 12 PM |
 | 5 | Beijo que Cura | **Feito.** O alvo tocado recupera **2d8 + mdc PV**, mais **1 PV por PM extra** gasto; funciona em quem está a 0 PV (levanta na hora). Romântico ou platônico. | 10+ PM |
-| 8 | Toque Ardente **[C]** | **Feito** (concentração). Mãos/arma envoltas em "queimadura amorosa" (sem fogo real): +2d4 dano em ataques por 3 turnos. | 15 PM |
+| 8 | Toque Ardente **[C]** | **Feito** (concentração, 3 turnos). Suas mãos ou sua arma ardem de paixão (sem fogo de verdade): seus ataques causam **+2d4 psíquico**. | 15 PM |
 | 8 | Manto Perolado **[C]** | **Feito** (concentração). Camada de madrepérola por 5 turnos: **+5 AC**. | 25 PM |
-| 13 | Troca de Coração | **Feito.** Faz 2 inimigos se apaixonarem um pelo outro por 1d6 turnos (ficam **Encantados** um pelo outro; testes Int (DC de magia) para resistir). | 35 PM |
-| 13 | Acolher | **Feito.** Salva alguém a 0 PV: cura 20% do PV máx + 20% PM máx do alvo. 1× por dia. | 25 PM |
+| 13 | Troca de Coração | **Feito.** Escolha dois inimigos a até 18 m. Cada um testa Int (DC de magia); quem falhar fica **Encantado** pelo outro por 1d6 turnos (não o ataca e o defende se puder). | 35 PM |
+| 13 | Acolher | **Feito**, toque, 1× por dia: uma criatura a 0 PV se levanta e recupera 20% do PV máximo e 20% do PM máximo dela. | 25 PM |
 | 13 | Beleza Devastadora **[C]** | **Feito** (concentração). Por 3 turnos, sua aparência tira o fôlego: cada inimigo que for te atacar testa Car (DC de magia) antes: na falha, **o ataque erra** (se distrai no meio do golpe) e ele sofre **1d6 psíquico**. | 30 PM |
-| 20 | Aura de Eros **[C]** | **Feito** (concentração). Raio 15 m: inimigos testam Int (DC de magia) ou ficam **Encantados** (impedidos de atacá-lo) por 3 turnos. | 70 PM |
+| 20 | Aura de Eros **[C]** | **Feito** (concentração, 3 turnos). Inimigos a até 15 m testam Int (DC de magia) ou ficam **Encantados** por você (não podem te atacar); repetem o teste no fim de cada turno deles. | 70 PM |
 
 ### Truques
 
@@ -484,7 +556,18 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 ## Hefesto
 > 3d6 PV · +2 Int, +1 For · PM = Int × nível · Resist: For · Forja, fogo controlado, invenção, máquinas
 
-*Suas mãos fazem o que sua boca não sabe explicar. Filhos de Hefesto constroem, consertam e entendem máquina como quem entende um amigo antigo. Fogo não te assusta; ele te obedece. Os outros chalés vão te procurar quando algo quebrar — e algo sempre quebra. Você nunca é o mais falado da festa. Você é o que construiu a festa.*
+*Você desmonta, conserta e melhora qualquer coisa que tenha engrenagem, e às vezes até o que não tem. Filhos de Hefesto se entendem melhor com máquinas do que com gente, passam horas na forja e raramente se queimam. Quando algo quebra no acampamento, é para o seu chalé que mandam, e sempre tem alguma coisa quebrada.*
+
+### Traço de Sangue — Sucata
+
+Você nunca está de mãos vazias: sempre tem um parafuso, um arame ou uma engrenagem no bolso.
+
+- **Ganhar:** você começa cada combate com **Peças = BDP**. **Gesto**, 1× por turno: revira o ambiente (carros, móveis, entulho, armas caídas) e ganha **1 Peça**; num lugar vazio de objetos (campo aberto, água), isso não funciona. Também ganha 1 Peça sempre que uma arma, armadura, máquina ou construto a até 9 m é destruído.
+- **Máximo:** o dobro do seu BDP. As Peças somem no fim do combate.
+- **Gastar** (**Gesto**, 1 montagem por turno):
+  - **Gambiarra** (1 Peça): você ou um aliado adjacente recupera **1 avaria** da armadura ou da arma (Jogador 8.5.7), ou ganha **+1 AC** até o fim do combate (no máximo +1 por criatura dessa forma).
+  - **Petardo** (1 ou mais Peças): arremessa uma bomba improvisada num ponto a até 9 m: criaturas num raio de 1,5 m sofrem **1d6 fogo por Peça gasta** (no máximo BDP Peças), Resist. Des (metade).
+  - **Armadilha** (2 Peças): arma uma armadilha num espaço a até 3 m. A primeira criatura inimiga que entrar nele testa Des (DC de magia) ou fica **Restrita** (para sair, 1 Feito e teste de For contra a DC de magia).
 
 ### Heranças
 
@@ -502,7 +585,7 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 
 | Nv mín | Nome | Efeito | Custo |
 |---|---|---|---|
-| 1 | Perícia com Martelos/Machados | BDP soma no dano dessas armas. | passivo |
+| 1 | Perícia com Martelos/Machados | Martelos e machados contam como armas dominadas e somam o **BDP também no dano**. | passivo |
 | 1 | Diagnóstico Rápido | Em 1 min de inspeção, identifica TODOS os problemas de um item ou máquina: status atual, peças faltantes, vida útil, encantamento residual. Funciona em itens mágicos. | passivo |
 | 3 | Lâmina Ardente | **Feito.** Encanta sua arma corpo a corpo com fogo por 5 turnos: **+1d6 dano de fogo** por ataque. | 12 PM |
 | 3 | Arsenal de Bolso | Sacar ou trocar de arma é **Gesto**. Com 1 Feito, transforma um objeto de metal ao alcance numa arma improvisada de bronze celestial (**1d8**, 1 mão) que dura até o fim do combate. | passivo |
@@ -529,12 +612,12 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 
 | Nv | Nome | Efeito | Custo |
 |---|---|---|---|
-| 1 | Conjurar Faísca *(ritual)* | **Feito** (à vontade). Cria chama controlada (vela, tocha, ignição). | 0 PM |
+| 1 | Conjurar Faísca *(ritual)* | Acende uma chama pequena e controlada (vela, tocha, fogão) num ponto a até 3 m. | 0 PM |
 | 1 | Detectar Mecanismos *(ritual)* | **Feito.** Detecta armadilhas, máquinas, mecanismos ocultos em raio 10 m. | 5 PM |
 | 1 | Rebite Incandescente | **Feito, ataque mágico** (alcance 18 m): dispara um rebite em brasa, **1d10 fogo** (+1d4 se o alvo vestir armadura de metal). | 3 PM |
 | 3 | Explosão Direcionada | **Feito.** Bola de fogo grego num ponto a até 30 m: **3d8 fogo** em raio 2 m, Resist. Des (metade). | 15 PM |
 | 3 | Forjar Algema | **Feito.** Algemas de bronze celestial num alvo a até 9 m: ele testa Des (DC de magia) ou fica **Restrito** até rompê-las (gasta 1 Feito e testa For contra a DC de magia). | 15 PM |
-| 5 | Forjar Arma Provisória *(ritual)* | Em 5 min de trabalho, forja arma simples de bronze celestial (1 batalha de durabilidade). | 18 PM |
+| 5 | Forjar Arma Provisória *(ritual)* | Em 5 minutos de trabalho, forja uma arma simples de bronze celestial que dura até o fim do próximo combate (ou 24 horas). | 18 PM |
 | 5 | Soldar Brecha | **Feito.** Repara sua armadura em batalha, restaurando até **1d8 de AC avariada** (ver Jogador 8.5.7). Também remove reduções temporárias de AC do metal (ex.: efeito de Aquecer Metal). | 18 PM |
 | 5 | Barricada de Sucata | **Feito.** Ergue uma barricada de metal e engrenagens (até 6 m de comprimento × 1,5 m de altura) a até 9 m: dá **cobertura** (+5 AC) a quem estiver atrás e bloqueia a passagem. Dura 1 minuto ou até sofrer 30 de dano. | 15 PM |
 | 8 | Aquecer Metal **[C]** | **Feito** (concentração). Aquece o metal num raio de 3 m a 500°C: quem segura metal aquecido sofre **2d6 dano de fogo/turno** e larga o item (ou testa For (DC de magia) para segurar); quem veste armadura de metal fica com **−2 AC** enquanto durar. | 20 PM |
@@ -562,7 +645,18 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 ## Hermes
 > 2d8 PV · +3 Des, +1 Int · PM = Des × nível · Resist: Des · Mensageiro, viagem, comércio, ladroagem
 
-*Rápido de pé, rápido de mão, rápido de lábia. Filhos de Hermes abrem qualquer porta — fechadura, conversa, ou aquela que devia estar trancada. Vocês entregam mensagens, surrupiam o que precisar e somem antes do "ei!". É o chalé mais cheio do acampamento (Hermes não é exatamente seletivo), o que ensina cedo a se virar sozinho. Use a velocidade. E talvez devolva o que pegou. Talvez.*
+*Rápido de pé, rápido de mão e rápido de conversa. Filhos de Hermes abrem fechaduras, entregam recados, pegam o que precisam e somem antes que alguém grite "ei!". O chalé de vocês é o mais lotado do acampamento, porque também recebe quem ainda não foi reconhecido, e isso ensina cedo a cuidar das próprias coisas. E das dos outros, se ninguém estiver olhando.*
+
+### Traço de Sangue — Embalo
+
+Parado você é só um adolescente magrelo. Correndo, ninguém te pega.
+
+- **Ganhar:** no fim de cada turno seu, se você terminou a pelo menos **6 m** de onde começou, ganha **1 Embalo** (2 se terminou a 12 m ou mais).
+- **Máximo:** igual ao seu BDP. O Embalo some no fim do combate.
+- **Gastar:**
+  - **Passada** (1 Embalo, sem ação, no seu turno): neste turno, seu Deslocamento aumenta **3 m** e você não provoca Bote.
+  - **Escapada** (1 Embalo, **Reflexo**): quando um ataque te atingiria, você ganha **+2 AC** contra ele.
+  - **Mão Leve** (2 Embalos, **Gesto**): você tenta pegar um objeto que uma criatura adjacente carrega à vista (não armadura vestida). Ela testa Des (DC de magia); na falha, o objeto é seu.
 
 ### Heranças
 
@@ -570,7 +664,7 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 |---|---|---|
 | 1 | Mãos Leves | Vantagem em testes de Destreza para roubar, esconder e manipular pequenos objetos. |
 | 3 | Pés Rápidos | Velocidade de deslocamento **+50%** (todos os modos: andar, correr, escalar, nadar). |
-| 5 | Afinidade com Trancas | Abre qualquer fechadura comum em 1 turno; mecânicas mágicas exigem teste Int (DC variável). |
+| 5 | Afinidade com Trancas | Abre qualquer fechadura comum com 1 Feito, sem teste. Fechaduras mágicas pedem Int contra DC 15 (as mais fortes, DC 20). |
 | 7 | Mensageiro | Envia mensagem curta (até 25 palavras) a qualquer pessoa que conhece, em qualquer lugar — chega em 1h. 1× por descanso curto. |
 | 10 | Caminho Curto | Sempre sabe o caminho mais rápido a um destino conhecido; não se perde em estradas, ruas ou trilhas. |
 | 13 | Esconderijo Fácil | Em ambiente urbano ou de viagem, encontra abrigo seguro em 10 min de busca. |
@@ -588,7 +682,7 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 | 7 | Mensagem Iridescente | **Feito.** Envia visão de si por arco-íris. Comunicação em qualquer distância. 1× por descanso curto. | 10 PM |
 | 7 | Bolso Espacial | Sacola pequena ganha capacidade de mochila grande (30 itens). Itens pesam metade. | passivo |
 | 7 | Lâmina Envenenada | **Gesto.** Unta sua arma com veneno de víbora pelo resto do combate: o primeiro acerto de cada turno obriga o alvo a testar For (DC de magia) ou ficar **Envenenado** (1d6 por turno, por 3 turnos). | 10 PM |
-| 10 | Teleporte Curto | **Feito.** Teleporta-se até 30 m, contornando obstáculos. | 25 PM |
+| 10 | Teleporte Curto | **Feito.** Você se teleporta até 30 m, para um lugar que veja. Não provoca Bote. | 25 PM |
 | 15 | Ladrão Divino | **Feito.** Rouba 1 objeto não-encantado de qualquer alvo em alcance corpo a corpo, sem ser notado. 1× por dia. | 30 PM |
 
 ### Magias
@@ -596,12 +690,12 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 | Nv | Nome | Efeito | Custo |
 |---|---|---|---|
 | 1 | Olhar do Mensageiro *(ritual)* | **Feito.** Vê os próximos **10 km da rota** que vai usar: identifica perigos, NPCs no caminho, condições do solo. Foco em previsão de viagem. | 5 PM |
-| 1 | Voz Triplicada | **Feito.** Sua voz aparece simultaneamente em 3 pontos ao seu redor (raio 30 m): inimigos confundem sua posição e ataques contra você têm **desvantagem** por 1 turno. | 5 PM |
+| 1 | Voz Triplicada | **Feito.** Sua voz sai ao mesmo tempo de 3 pontos a até 30 m: até o início do seu próximo turno, ataques contra você têm **desvantagem**. | 5 PM |
 | 1 | Passo do Mensageiro | **Reflexo**, quando for alvo de um ataque: antes da rolagem, desloque-se até 3 m sem provocar Bote. Se o atacante deixar de te alcançar, o ataque se perde. | 5 PM |
 | 3 | Mensagem Iridescente Estendida *(ritual)* | **Feito.** Sua mensagem íris alcança qualquer pessoa em qualquer plano (incluindo submundo). | 15 PM |
-| 3 | Sapatos Alados | **Feito.** Por 5 min, voa em alta velocidade (60 m/turno). | 18 PM |
-| 5 | Ladroagem Sutil | **Feito.** Inimigo testa Des (DC de magia) ou perde 1 item pequeno (você escolhe qual) ao toque. | 12 PM |
-| 5 | Mão Espiritual | **Feito.** Pega/manipula objetos em até 30 m, como se a mão estivesse lá. | 12 PM |
+| 3 | Sapatos Alados | **Feito.** Asas brotam dos seus tênis: por 5 minutos, você voa com Deslocamento de 18 m. | 18 PM |
+| 5 | Ladroagem Sutil | **Feito.** Uma criatura adjacente testa Des (DC de magia); na falha, você pega um item pequeno que ela carrega (não armadura vestida nem o que ela segura com as duas mãos). | 12 PM |
+| 5 | Mão Espiritual | **Feito.** Por 1 minuto, uma mão invisível pega e manipula objetos de até 5 kg a até 30 m; cada movimento dela é um Gesto. Ela não ataca. | 12 PM |
 | 5 | Estrada Torta **[C]** | **Feito** (concentração). Hermes é o deus dos caminhos — e dos desvios. Numa área de raio 6 m a até 30 m, por 3 turnos, os caminhos se embaralham: inimigos que entram ou começam o turno nela testam Int (DC de magia) ou têm o Deslocamento reduzido à metade e andam 3 m numa direção à sua escolha. | 18 PM |
 | 8 | Andar Espiritual | **Feito** (ativação). Por 3 turnos, atravessa paredes/objetos sólidos como névoa. Não pode atacar nesse estado. | 25 PM |
 | 8 | Trocar de Lugar | **Feito.** Troca de posição com alvo (aliado ou inimigo, até 30 m). Inimigos testam Car (DC de magia) para resistir. | 20 PM |
@@ -628,68 +722,88 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 ## Dionísio
 > 3d6 PV · +2 Car, +1 Int · PM = Car × nível · Resist: Int · Vinho, festa, loucura, teatro
 
-*Festa, teatro e uma linha tênue com a loucura. Filhos de Dionísio enchem o ambiente de alegria — ou de delírio, dependendo do humor. Vocês embaralham a cabeça do inimigo, transformam o caos em arma e levam pouquíssima coisa a sério (de propósito). Cuidado com a linha, porém: a mesma loucura que você solta nos outros tem o costume de bater na sua porta.*
+*Seu pai dirige o Acampamento Meio-Sangue de má vontade e de camisa havaiana, cumprindo um castigo de Zeus que inclui a proibição de beber vinho. Os filhos dele costumam ser bem mais simpáticos. Vocês animam qualquer festa, fazem videiras brotarem do nada e, quando precisam, deixam um inimigo tão confuso que ele esquece de que lado está. A loucura faz parte do domínio do seu pai, e de vez em quando ela também confunde você.*
+
+### Traço de Sangue — Delírio
+
+A loucura do seu pai passa para quem você toca ou enfeitiça, um pouco de cada vez.
+
+- **Ganhar:** uma criatura ganha **1 Delírio** quando falha num teste de resistência contra um poder seu, ou quando você a acerta com o **Tirso** (e com outros poderes que digam isso).
+- **Máximo:** 3 por criatura. Ao chegar em 3, ela fica **Confusa** até o fim do próximo turno dela, e os Delírios voltam a 0.
+- **Gastar:** **Gesto**, 1× por turno: escolha uma criatura com Delírio a até 18 m. Ela sofre **1d6 psíquico por Delírio**, e os Delírios dela voltam a 0.
+- Criaturas imunes a Confuso não acumulam Delírio. Os Delírios somem no fim do combate.
 
 ### Heranças
 
 | Nv | Nome | Efeito |
 |---|---|---|
-| 1 | Sangue de Vinha | Imune a álcool e a **venenos**; vantagem em testes de resistência contra **confusão** e loucura. |
-| 3 | Charme Festeiro | Vantagem em Carisma em ambientes de festa, taberna ou celebração. |
-| 5 | Toque do Pâmpano | Pelo toque, causa leve confusão em alvo (desvantagem no próximo teste dele). Sem custo, 1× por encontro. |
-| 7 | Invocação de Vinhas | **Feito.** Vinhas brotam em raio de 3 m ao seu redor: inimigos testam For (DC de magia) ou ficam **Restritos** (escapam gastando 1 Feito e repetindo o teste). 1× por combate. |
-| 10 | Loucura Passageira | **Feito.** Induz alucinações em um alvo: testa Int (DC de magia) ou fica **Confuso** por 2 turnos. 1× por descanso longo. |
-| 13 | Frenesi Báquico | **Gesto**, 1× por combate (todo combate conta como caos; numa festa, também funciona fora dele): aliados a até 9 m ganham **+2 de dano e −1 AC** por 1d6 turnos. |
-| 20 | Loucura em Massa | **Feito.** Raio 10 m: inimigos testam Int (DC de magia), falhando ficam **Confusos** por 3 turnos (não distinguem aliados de inimigos). 1× por descanso longo. |
+| 1 | Sangue de Vinha | Imune a álcool e a **venenos**; vantagem em testes de resistência contra **Confuso** e loucura. |
+| 3 | Charme Festeiro | Vantagem em testes de Carisma em festas, bares e celebrações. |
+| 5 | Toque do Pâmpano | **Gesto**, 1× por combate: você toca uma criatura adjacente. Ela tem **desvantagem no próximo d20** e ganha **1 Delírio**. |
+| 7 | Invocação de Vinhas | **Feito**, 1× por combate. Vinhas brotam num raio de 3 m ao seu redor: cada inimigo na área testa For (DC de magia) ou fica **Restrito** (para sair, gasta 1 Feito e repete o teste). |
+| 10 | Loucura Passageira | **Feito**, 1× por combate. Uma criatura a até 18 m testa Int (DC de magia) ou fica **Confusa** por 2 turnos (repete o teste no fim de cada turno dela; o sucesso encerra). |
+| 13 | Frenesi Báquico | **Gesto**, 1× por combate (ou 1× por festa, fora de combate): aliados a até 9 m ganham **+2 de dano e −1 AC** por 1d6 turnos. |
+| 20 | Loucura em Massa | **Feito**, 1× por descanso longo. Inimigos a até 10 m testam Int (DC de magia) ou ficam **Confusos** por 3 turnos (repetem o teste no fim de cada turno deles). |
 
 ### Escolhas
 
 | Nv mín | Nome | Efeito | Custo |
 |---|---|---|---|
-| 1 | Sentido do Vinho | Identifica composição de qualquer bebida (álcool, drogas, veneno) pelo cheiro/toque. | passivo |
-| 1 | Conjurar Vinho | **Feito.** Cria 1 garrafa de vinho. Beber cura 1d6 PV e remove fadiga simples. | 5 PM |
-| 3 | Transformar em Golfinho | **Feito.** Pelo toque, transforma humano/semideus em golfinho por 1h. Alvo testa Car (DC de magia) para resistir. | 20 PM |
-| 3 | Tirso | **Gesto.** Conjura o tirso — o bastão de pinha de Dionísio — até o fim do combate: arma conjurada (Jogador 7.8), **1d8**; 1× por turno, no acerto, o alvo testa Int (DC de magia) ou fica **Confuso** por 1 turno. | 8 PM |
+| 1 | Sentido do Vinho | Pelo cheiro ou pelo toque, sabe o que tem numa bebida: álcool, drogas, venenos. | passivo |
+| 1 | Conjurar Vinho | **Feito.** Cria 1 garrafa de vinho (ou de suco de uva) que dura 1 hora. Quem beber (1 Feito) recupera **1d8 + mdc PV**. Cada pessoa só se cura com ela 1× por descanso curto. | 5 PM |
+| 3 | Tirso | **Gesto.** Conjura o tirso, o bastão com uma pinha na ponta, até o fim do combate: arma conjurada (Jogador 7.8), **1d8 contundente**. Cada acerto dá **1 Delírio** ao alvo. | 8 PM |
+| 7 | Transformar em Golfinho | **Feito**, pelo toque, só em humanos e semideuses: o alvo testa Car (DC de magia) ou vira golfinho, como os piratas que tentaram sequestrar Dionísio. Enquanto durar, não ataca, não conjura e não fala; fora d'água fica **Caído**, mas não sufoca. Repete o teste no fim de cada turno dele e volta ao normal no sucesso. Dura no máximo 1 minuto (ou 1 hora fora de combate). | 20 PM |
 | 7 | Videira Protetora | **Reflexo**, quando um aliado a até 9 m é alvo de um ataque: vinhas se erguem na frente dele, **+4 AC** contra esse ataque. | 10 PM |
-| 7 | Lança-Vinhas | **Feito.** Vinha à distância (até 15 m): 1 alvo fica **Restrito** (For (DC de magia) para soltar). Dura 3 turnos. | 18 PM |
-| 7 | Falar com Plantas | Conversa com videiras, vinhas e plantas cultivadas. | passivo |
-| 10 | Embriaguez em Massa | **Feito.** Raio 5 m: alvos testam For (DC de magia), falhando ficam bêbados (**desvantagem em tudo**) por 2 turnos. | 25 PM |
-| 15 | Loucura Profunda | **Feito.** Alvo testa Int (DC de magia); falhando, fica **Confuso** pelos próximos 5 turnos. | 40 PM |
+| 7 | Lança-Vinhas | **Feito.** Uma vinha agarra uma criatura a até 15 m: ela testa For (DC de magia) ou fica **Restrita** por 3 turnos (para sair, gasta 1 Feito e repete o teste). | 18 PM |
+| 7 | Falar com Plantas | Conversa com videiras, trepadeiras e plantas cultivadas. Elas lembram do que aconteceu perto delas no último dia. | passivo |
+| 10 | Embriaguez em Massa | **Feito.** Criaturas num raio de 5 m, num ponto a até 18 m, testam For (DC de magia). Na falha, ficam bêbadas por 2 turnos: **desvantagem em ataques e testes** e Deslocamento pela metade. | 25 PM |
+| 15 | Loucura Profunda | **Feito.** Uma criatura a até 18 m testa Int (DC de magia) ou fica **Confusa** por 5 turnos. A partir do fim do segundo turno dela, repete o teste no fim de cada turno; o sucesso encerra. | 40 PM |
 
 ### Magias
 
 | Nv | Nome | Efeito | Custo |
 |---|---|---|---|
-| 1 | Banquete Báquico Menor *(ritual)* | **Feito.** Cria **comida** (sem álcool) para 5 pessoas. | 8 PM |
-| 1 | Espelho do Caos | **Feito.** Um alvo a até 18 m: inverte 1 atributo dele por 1 turno (ex.: For ↔ Car). Alvo testa Int (DC de magia) para resistir. | 10 PM |
-| 3 | Roda da Bacante | **Feito.** Força um inimigo a dançar: testa Car (DC de magia), falhando fica **Atordoado** (perde o próximo Feito, dançando). | 15 PM |
-| 5 | Pâmpano Total | **Feito.** Raio 5 m: alvos testam Int (DC de magia) ou ficam **Confusos** por 2 turnos. | 20 PM |
+| 1 | Banquete Báquico Menor *(ritual)* | Cria **comida** (sem álcool) para 5 pessoas, o bastante para um dia. | 8 PM |
+| 1 | Espelho do Caos | **Feito.** Uma criatura a até 18 m testa Int (DC de magia). Na falha, até o fim do próximo turno dela, dois atributos dela trocam de lugar à sua escolha (ex.: For ↔ Car): ela usa um no lugar do outro em ataques, dano, testes e resistências. | 10 PM |
+| 3 | Roda da Bacante | **Feito.** Uma criatura a até 9 m que te ouça testa Car (DC de magia). Na falha, ela começa a dançar até o fim do próximo turno dela: **perde o Feito e o Reflexo** e só pode se mover 1,5 m. Depois que a dança acaba, ela fica imune à Roda da Bacante até o fim do combate. Criaturas surdas ou sem mente são imunes. | 15 PM |
+| 5 | Pâmpano Total | **Feito**, 1× por combate. Criaturas num raio de 3 m, num ponto a até 18 m, testam Int (DC de magia) ou ficam **Confusas** até o fim do próximo turno delas. | 20 PM |
 | 5 | Vinhas Andantes | **Feito.** Conjura 3 vinhas vivas que contam como **1 invocação** (stats padrão de invocação, Jogador 7.6, com o PV dividido entre elas): atacam, agarram (Jogador 6.3.1) e exploram num raio de 30 m. Duram 10 minutos. | 18 PM |
-| 8 | Possessão Báquica | **Feito.** Pelo toque, o alvo testa Int (DC de magia) ou fica **Confuso** por 2 turnos (frenesi: ataca o aliado mais próximo). | 25 PM |
-| 8 | Cortejo Báquico **[C]** | **Feito** (concentração). Invoca **2 mênades** em êxtase por 5 turnos (stats padrão de invocação, Jogador 7.6; contam como 1 invocação); no acerto delas, o alvo testa Int (DC de magia) ou fica **Confuso** por 1 turno. | 25 PM |
-| 13 | Loucura Sagrada | **Feito.** Raio 10 m: inimigos testam Int (DC de magia), falhando ficam **Atordoados por 3 turnos** (perdem o Feito a cada turno, presos a visões do que mais temem). | 35 PM |
-| 13 | Banquete Báquico | **Feito.** Cria festa mágica: aliados em raio 10 m curam **3d8 PV** e ganham +1 atributo por 1h. | 30 PM |
-| 13 | Festa Eterna **[C]** | **Feito** (concentração). Zona de festa (raio 20 m): aliados regeneram **1d4 PV/turno**; a cada turno, inimigos na zona testam Car (DC de magia) ou ficam **Atordoados** naquele turno (perdem o Feito, festejando). Dura 5 turnos. | 35 PM |
-| 20 | Loucura Divina | **Feito.** Ondas de loucura em raio 30 m (inclusive aliados!): testam Int (DC de magia) ou ficam **Confusos por 1d6 turnos**. 1× por descanso longo. | 80 PM |
+| 8 | Possessão Báquica | **Feito**, toque. O alvo testa Int (DC de magia) ou entra em frenesi por 2 turnos: no turno dele, gasta o Feito atacando a criatura mais próxima (aliada ou inimiga), sem escolher. Repete o teste no fim de cada turno; o sucesso encerra. | 25 PM |
+| 8 | Cortejo Báquico **[C]** | **Feito** (concentração, 5 turnos). Invoca **2 mênades** em êxtase (stats padrão de invocação, Jogador 7.6; contam como 1 invocação). Cada acerto delas dá **1 Delírio** ao alvo. | 25 PM |
+| 13 | Loucura Sagrada | **Feito.** Inimigos a até 10 m testam Int (DC de magia). Na falha, ficam **Atordoados por até 3 turnos** (perdem o Feito a cada turno, presos a visões do que mais temem). Cada um repete o teste no fim de cada turno dele; o sucesso encerra o efeito. | 35 PM |
+| 13 | Banquete Báquico | **Feito.** Uma mesa farta aparece: você e os aliados a até 10 m que comerem (1 Feito) recuperam **3d8 PV** e ganham **+1 em testes de resistência** por 1 hora. | 30 PM |
+| 13 | Festa Eterna **[C]** | **Feito** (concentração, 5 turnos). Uma festa toma um raio de 20 m ao seu redor (a área não se move). Aliados na área recuperam **1d4 PV** no início de cada turno deles. Inimigos na área testam Car (DC de magia) no início de cada turno deles: na falha, passam o turno dançando e **perdem o Feito**; no sucesso, ficam imunes até o fim da magia. | 35 PM |
+| 20 | Loucura Divina | **Feito**, 1× por descanso longo. Todas as criaturas a até 30 m, menos você (aliados inclusive), testam Int (DC de magia) ou ficam **Confusas** por 1d6 turnos (repetem o teste no fim de cada turno delas). | 80 PM |
 
 ### Truques
 
 | Nv | Nome | Efeito |
 |---|---|---|
-| 1 | Vinho Personalizado | Bebida que você toca vira o vinho favorito do bebedor (cura 1d4 PV). |
-| 1 | Aroma de Uva | Videiras pequenas crescem espontaneamente onde você fica parado por 10 min. |
-| 1 | Olhar da Bebedeira | Sabe imediatamente se NPC está embriagado e quanto. |
-| 20 | Máscara do Teatro | Quando atua/performa, NPCs depois não conseguem lembrar bem dos seus detalhes. |
+| 1 | Vinho Personalizado | Uma bebida que você serve vira a favorita de quem vai beber. Quem bebe fica à vontade com você: vantagem no próximo teste de Carisma contra essa pessoa na mesma cena. |
+| 1 | Videira Rápida | Você faz uma semente ou muda de videira crescer até uma planta adulta, com uvas maduras, em 1 minuto. |
+| 1 | Olhar da Bebedeira | Sabe na hora se alguém está bêbado ou drogado, e quanto. |
+| 20 | Máscara do Teatro | Quando você atua ou se apresenta, quem assistiu não consegue lembrar direito do seu rosto nem da sua voz depois. |
 
 ### Recuperação temática
-- Em meio às suas videiras.
+- Entre videiras ou numa festa de verdade, com música e dança.
 
 ---
 
 ## Demeter
 > 3d6 PV · +2 Int, +1 Des · PM = Int × nível · Resist: For · Colheita, plantas, fertilidade, ciclos
 
-*Onde você pisa, alguma coisa cresce. Filhos de Demeter falam com plantas, fazem a terra dar fruto e curam com um punhado de trigo. Parece pacífico — até um campo inteiro de espinhos brotar entre você e quem te ameaçou. A natureza é paciente, e a paciência dela é assustadora. Subestime por sua conta e risco.*
+*As plantas crescem mais rápido perto de você, e você sempre sabe quando vai chover. Filhos de Deméter falam com o que é verde, fazem a terra dar fruto e curam com ervas e trigo. Têm fama de pacíficos, e a fama dura até alguém ver um campo de espinhos brotar no meio de uma briga. Sua mãe também tem fama de insistir que todo mundo coma cereal no café da manhã, e essa é merecida.*
+
+### Traço de Sangue — Mudas
+
+Basta você querer, e alguma coisa verde rompe o chão, até no asfalto.
+
+- **Ganhar:** **Gesto**, 1× por turno: uma **Muda** nasce num espaço de 1,5 m a até 9 m de você.
+- **Máximo:** BDP Mudas ao mesmo tempo. Elas somem no fim do combate.
+- **Efeito:** o espaço de uma Muda é **terreno difícil para inimigos** e conta como **terreno com vegetação** para os seus poderes.
+- **Gastar** (a Muda murcha depois de usada):
+  - **Fruto:** um aliado adjacente a uma Muda pode usar o próprio **Gesto** para comer o fruto e recuperar **1d6 + mdi PV**.
+  - **Espinhos** (sem ação, 1× por turno, quando um inimigo entra num espaço adjacente a uma Muda ou começa o turno ali): ele testa For (DC de magia) ou fica **Restrito** até o fim do próximo turno dele.
 
 ### Heranças
 
@@ -710,12 +824,12 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 | 1 | Sopro Verde | **Feito.** Pelo sopro, faz mudas crescerem em qualquer terra (em 1 turno, terra ganha grama/plantinhas pequenas comestíveis). Foco em transformar terreno. | 3 PM |
 | 1 | Toque Curativo | **Feito.** Pelo toque, cura **1d6 + mdi PV**. 3× por descanso longo. | — |
 | 3 | Casca de Árvore | **Feito.** Sua pele endurece como casca por 1h: **+2 AC** (magia) e metade do dano contundente. | 10 PM |
-| 3 | Vinhas de Cipó | **Feito.** Vinhas no chão em raio 3 m: alvos testam For (DC de magia) ou ficam **Restritos** por 2 turnos. | 10 PM |
-| 7 | Invocar Karpoi de Tempestade | **Feito.** Invoca Karpoi de tempestade (espíritos de grãos em fúria — ver bestiário): num raio de 5 m: no início de cada turno seu, inimigos na área sofrem **2d6**, Resist. Des (metade). Dura 3 turnos. | 25 PM |
+| 3 | Vinhas de Cipó | **Feito.** Vinhas brotam num raio de 3 m, num ponto a até 18 m: criaturas na área testam For (DC de magia) ou ficam **Restritas** por 2 turnos (para sair, 1 Feito e novo teste). | 10 PM |
+| 7 | Invocar Karpoi de Tempestade | **Feito.** Karpoi de tempestade (espíritos de grãos em fúria, bestiário) giram num raio de 5 m, num ponto a até 18 m: no início de cada turno seu, inimigos na área sofrem **2d6 cortante**, Resist. Des (metade). Dura 3 turnos. | 25 PM |
 | 7 | Cura Profunda | **Feito.** Cura **4d8 + mdi PV** num alvo tocado. | 15 PM |
 | 10 | Floresta Defensiva | **Feito.** Em terreno com vegetação, plantas atacam todos os inimigos num raio de 10 m: **2d10** cada, Resist. Des (metade). 1× por descanso longo. | 35 PM |
 | 7 | Seiva Revigorante | Suas curas (Toque Curativo, Cura de Trigo, Cura Profunda, frutos mágicos) curam **+mdi** a mais em cada alvo. | passivo |
-| 15 | Santuário Vivo | **Feito.** Área de natureza protetora (raio 10 m): cura **1d6 PV/turno** em aliados, dano **1d6** em inimigos. Dura 5 turnos. | 50 PM |
+| 15 | Santuário Vivo | **Feito.** Por 5 turnos, num raio de 10 m ao seu redor (a área não se move): aliados recuperam **1d6 PV** e inimigos sofrem **1d6 perfurante** no início de cada turno deles. | 50 PM |
 
 > **Vínculo — Karpos Leal** *(pego como Aprimoramento, Jogador 5.3)*. Um **karpos** — espírito do grão ligado a uma planta que você escolhe (trigo, pêssego, cevada…) — se apega a você, e é sempre o mesmo. O Mestre ajuda a trazer o encontro para a história. **Feito, 15 PM:** você o chama e ele luta ao seu lado por **10 minutos** como invocação (stats padrão de invocação, Jogador 7.6, com +2 AC; conta no limite de invocações). No acerto dele, o alvo testa For (DC de magia) ou fica **Restrito** por raízes até o fim do próximo turno dele. Se cair a 0 PV, volta à terra e só atende de novo após um descanso longo.
 
@@ -723,18 +837,18 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 
 | Nv | Nome | Efeito | Custo |
 |---|---|---|---|
-| 1 | Conjurar Frutos Mágicos | **Feito.** Cria fruto que cura 1d8 PV ao ser comido. Até 3 frutos por uso. | 8 PM |
+| 1 | Conjurar Frutos Mágicos | **Feito.** Cria até 3 frutos que duram 24 horas. Comer um custa 1 Feito e cura **1d8 PV**. | 8 PM |
 | 1 | Sentir Solo *(ritual)* | **Feito.** Detecta minerais, água subterrânea, plantas valiosas em raio 30 m. | 5 PM |
 | 1 | Espinheiro | **Feito, ataque mágico** (alcance 18 m): espinhos brotam do chão sob o alvo, **1d10 perfurante**; no acerto, o chão ao redor dele vira terreno difícil até o fim do próximo turno dele. | 3 PM |
-| 3 | Vinha Ataque | **Feito, ataque mágico** (alcance 5 m): a vinha rasteja até o inimigo, **2d6 dano**; no acerto, ele testa For (DC de magia) ou fica **Restrito** por 1 turno. | 12 PM |
+| 3 | Vinha Ataque | **Feito, ataque mágico** (alcance 5 m): a vinha rasteja até o inimigo, **2d6 contundente**; no acerto, ele testa For (DC de magia) ou fica **Restrito** por 1 turno. | 12 PM |
 | 3 | Conversar com Animais *(ritual)* | **Feito.** Por 1h, conversa com qualquer animal selvagem (não monstruoso). | 15 PM |
-| 5 | Cura de Trigo | **Feito.** Pasta de trigo curativa (aplicada em 1 turno): cura **3d8 PV**. | 18 PM |
-| 5 | Pólen Sufocante | **Feito.** Nuvem de pólen num cone de 5 m: Resist. For ou fica **Abalado** (tossindo) por 2 turnos. | 15 PM |
+| 5 | Cura de Trigo | **Feito**, toque: você aplica uma pasta de trigo e o alvo recupera **3d8 PV**. | 18 PM |
+| 5 | Pólen Sufocante | **Feito.** Nuvem de pólen num cone de 5 m: criaturas testam For (DC de magia) ou ficam **Abaladas** (tossindo) por 2 turnos. | 15 PM |
 | 8 | Prisão de Raízes **[C]** | **Feito** (concentração). Raízes agarram um alvo a até 18 m: Resist. For ou fica **Restrito**; enquanto preso, sofre **2d6** no início de cada turno dele e repete o teste no fim de cada turno (o sucesso o solta). Dura até 5 turnos. | 22 PM |
 | 8 | Tempestade de Folhas | **Feito.** Folhas afiadas num raio de 10 m ao seu redor (só inimigos): **3d6 cortante**, Resist. Des (metade). | 20 PM |
 | 13 | Ceifa | **Feito.** Uma foice de trigo e vento varre um arco de 6 m à sua frente: **6d8 cortante**, Resist. Des (metade). | 35 PM |
 | 13 | Invocação de Karpoi Maior **[C]** | **Feito** (concentração). Invoca **2d4 Karpoi grandes** (Karpoi do bestiário com a variante Alfa; contam como 1 invocação): combatem por 5 turnos. | 35 PM |
-| 13 | Estação Acelerada *(ritual)* | **Feito.** Acelera ciclo: planta cresce instantaneamente, frutos ganham veneno/antídoto, etc. | 30 PM |
+| 13 | Estação Acelerada *(ritual)* | Uma planta ou plantação de até 30 m de raio completa um ciclo inteiro em 1 minuto. Você pode deixar os frutos venenosos (quem come testa For (DC de magia) ou fica **Envenenado** por 1 hora) ou fazer deles antídotos (curam venenos comuns). | 30 PM |
 | 13 | Ressurreição Vegetal *(ritual)* | **Feito.** Pelo toque, ressuscita planta morta (pode dar frutos curativos por 1 dia). Funciona até em árvore queimada. | 30 PM |
 | 20 | Inverno Eterno **[C]** | **Feito** (concentração). Raio 50 m: terreno congela, plantas murcham, no início de cada turno seu, inimigos na área sofrem **4d6** de frio, Resist. For (metade; na falha, Deslocamento cai à metade). Dura 5 turnos. | 90 PM |
 
@@ -757,7 +871,7 @@ O número à esquerda de cada habilidade, magia ou truque é sempre o **nível m
 ## Hera — Marca da Rainha
 > Bênção · Pacote fixo · Não dá linhagem
 
-*Você não é filho de Hera — ninguém é. Você foi escolhido. A Rainha do Olimpo marca pouquíssimos heróis para um desígnio dela, e essa marca abre portas: outros meio-sangues sentem a sua autoridade, líderes te ouvem. O preço? Zeus odeia tudo que carrega a marca da esposa traída. Use a coroa de Hera — e carregue também a antipatia do raio.*
+*Hera não tem filhos semideuses e faz questão de lembrar disso. Mesmo assim, de tempos em tempos ela escolhe um herói para cumprir um plano dela, e esse herói passa a ser ouvido com mais atenção pelos outros meio-sangues. O problema é que Zeus reconhece a marca da esposa e não gosta nem um pouco dela.*
 
 ### Pré-requisitos
 - Personagem (mortal ou semideus), de qualquer gênero e linhagem — Hera já marcou vários heróis (no cânone, Jason e Percy, entre os Sete).
@@ -782,7 +896,7 @@ Pacote some imediatamente. Semideus volta a ser semideus normal (mantém linhage
 ## Hestia — Chama do Lar
 > Bênção · Pacote fixo · Não dá linhagem
 
-*A deusa mais gentil do Olimpo escolheu você — e isso vem com uma regra: você não começa brigas. Abençoado por Hestia, você cura perto do fogo, ignora as chamas e sempre encontra o caminho seguro para casa. É bênção de protetor, não de conquistador. No mundo que tenta matar todo mundo, ser o lar para onde os outros voltam é um poder silencioso e raríssimo.*
+*Hestia é a deusa mais discreta do Olimpo. Costuma aparecer como uma menina cuidando de uma fogueira, e quase ninguém repara nela. Quando abençoa alguém, a regra é simples: você não começa brigas. Em troca, o fogo te cura, as chamas te machucam menos e você sempre acha o caminho de volta para casa.*
 
 ### Pré-requisitos
 - Personagem (mortal ou semideus). Sem restrições adicionais.
@@ -791,7 +905,7 @@ Pacote some imediatamente. Semideus volta a ser semideus normal (mantém linhage
 Nunca iniciar combate. O abençoado só pode atacar para defender, contra-atacar ou proteger alguém. Quebrar o termo (sacar arma em primeiro lugar com intenção ofensiva) dissolve a Bênção.
 
 ### Pacote
-- **Passivo:** cura **1d4 PV/turno** enquanto está a 3 metros de fogo controlado (lareira, fogueira, vela acesa).
+- **Passivo:** no início de cada turno seu, a até 3 m de um fogo controlado (lareira, fogueira, vela acesa), recupera **1d4 PV**. Fora de combate, 10 minutos perto do fogo contam como descanso curto.
 - **Passivo:** resistência a fogo — todo dano de fogo é cortado pela metade.
 - **Ativo (1× por descanso longo):** invoca uma chama-guia pequena que aponta o caminho mais seguro (não necessariamente o mais curto). Dura 1 hora ou até apagar voluntariamente.
 
@@ -806,7 +920,7 @@ Pacote some imediatamente. Semideus volta a ser semideus normal; mortal volta a 
 ## Ártemis — Caçadoras
 > Bênção via filiação · Pacote híbrido (básico + evolução por nível) · Ver Livro do Jogador 3.3 para entrada
 
-*Você jurou. Celibato eterno, lealdade à deusa, e em troca: o tempo para de te tocar, a prata responde à sua mão e a caça nunca mais escapa. As Caçadoras de Ártemis são uma irmandade antiga de garotas que escolheram a liberdade da matilha acima de qualquer outra coisa. É para sempre — de verdade. Quebrar o voto não te mata, mas tira tudo. Pense bem antes de erguer a mão.*
+*As Caçadoras viajam com Ártemis pelo mundo atrás de monstros e não envelhecem enquanto mantêm o voto. Para entrar, você jura abrir mão do romance para sempre e seguir a deusa. Em troca, ganha um arco de prata, irmãs de caça e uma vida bem mais longa que a de qualquer semideus. Quem quebra o juramento não morre, mas perde tudo o que a deusa deu.*
 
 ### Pré-requisitos
 - **Personagem feminino, incluindo mulheres trans.**
@@ -819,7 +933,7 @@ Pacote some imediatamente. Semideus volta a ser semideus normal; mortal volta a 
 
 ### Pacote básico (recebido ao virar Caçadora)
 - **Passivo:** imortalidade etária — não envelhece. Pode morrer em combate, por veneno ou magia direta.
-- **Item:** arco prateado mítico, dano normal de arco longo + **1d8 contra criaturas das trevas e mortos-vivos**.
+- **Item:** arco prateado mítico, dano normal de arco longo + **1d8 contra mortos-vivos e criaturas do Mundo Inferior**.
 - **Atributos:** +3 Des, +2 Int (somados acima do limite normal de criação — sujeito ao teto absoluto de 26).
 - **PM da Caçadora:** Int × nível, em reserva **separada** do PM da linhagem original (se houver). Usada exclusivamente para as magias de Ártemis abaixo.
 
@@ -852,7 +966,7 @@ Tudo desta seção some imediatamente. Semideus mantém ancestralidade e nível,
 > Stats idênticos a Zeus (3d8 PV · +1 em todos · PM = Car × nível) · Resist: Car
 > **Conceito:** ordem cósmica, justiça suprema, julgamento, presença formal — deus que dita lei.
 
-*Onde Zeus é tempestade, você é a lei que vem depois dela. Filhos de Júpiter carregam autoridade como uma toga: pesada, formal, impossível de ignorar. Você não pede obediência — você a pressupõe. Roma não foi construída por gente que duvidava de si mesma, e nem você.*
+*Os filhos de Júpiter crescem no Acampamento Júpiter ouvindo que precisam dar o exemplo, e geralmente dão. Têm o mesmo poder sobre o céu que os filhos de Zeus, mas a face romana do deus valoriza a lei, o juramento e o julgamento. Por isso um filho de Júpiter costuma acabar liderando, mesmo quando não pediu o cargo.*
 
 ### Variantes (o resto da ficha é idêntico a Zeus)
 
@@ -872,7 +986,7 @@ Tudo desta seção some imediatamente. Semideus mantém ancestralidade e nível,
 > Stats idênticos a Poseidon (3d8 PV · +2 For, +1 Des · PM = For × nível) · Resist: For
 > **Conceito:** navegação organizada, frota, tropas navais, mar como **caminho** controlado. Em Roma, porém, Netuno é **mau agouro**: os romanos temiam o mar, tropas navais eram raras, e a legião desconfia dos filhos dele (desvantagem na primeira impressão com legionários, até provar seu valor).
 
-*O mar do grego é selvagem; o seu é uma estrada. Filhos de Netuno comandam frotas, leem cartas náuticas no escuro e tratam o oceano como território a ser organizado, não temido. Onde Percy improvisa, você planeja a rota. O problema é que Roma nunca amou o mar: no Acampamento Júpiter, filho de Netuno chega com fama de azar. Prove que estão errados.*
+*Os romanos nunca confiaram no mar, e o Acampamento Júpiter herdou essa desconfiança: filho de Netuno chega à legião com fama de azar e precisa provar que não vai afundar ninguém. Os poderes são parecidos com os de Poseidon, com um jeito mais de marinheiro: navios, rotas e frotas obedecem a você.*
 
 ### Variantes (o resto da ficha é idêntico a Poseidon)
 
@@ -881,7 +995,7 @@ Tudo desta seção some imediatamente. Semideus mantém ancestralidade e nível,
 | Herança nv 3 | **Comando dos Navios** | Falar com o Mar | Comanda navios sem tripulação: timão, velas e rumo respondem à sua voz. |
 | Escolha nv 7 | **Invocar Galera** (15 PM) | Invocar Hipocampo | **Feito.** Invoca um pequeno navio fantasma tripulado por 4 espíritos marinheiros por **1 hora**. 1× por descanso longo. |
 | Magia nv 3 | **Rota Segura** *(ritual)* (10 PM) | Falar com Águas | Marca uma rota marítima até 100 km por 1 dia: navios na rota **não sofrem encontros aleatórios** de tempestade ou monstros. |
-| Truque nv 1 | **Leitura de Carta Náutica** | Espuma Dançante | Pelo toque numa carta/mapa marítimo, sabe se está atualizado, de que época é e quem o fez. |
+| Truque nv 1 | **Leitura de Carta Náutica** | Roupa Seca | Pelo toque numa carta/mapa marítimo, sabe se está atualizado, de que época é e quem o fez. |
 
 ### Recuperação temática
 - Em porto comercial, doca movimentada, ou a bordo de navio em viagem.
@@ -892,7 +1006,7 @@ Tudo desta seção some imediatamente. Semideus mantém ancestralidade e nível,
 > Stats idênticos a Hades (3d8 PV · +2 Des, +1 Int, −1 Car · PM = Int × nível) · Resist: Int
 > **Conceito:** riqueza material, joias, ouro corrente, poder econômico, mortos como mão-de-obra.
 
-*A morte, para você, também é negócio. Filhos de Plutão sentem o ouro sob a terra, avaliam o valor de tudo num olhar e sabem que até os mortos têm sua utilidade. Onde Hades carrega luto, você carrega um livro-caixa. Frio? Talvez. Mas ninguém quebra um filho de Plutão.*
+*Plutão é o senhor do Mundo Inferior e de tudo o que está enterrado, inclusive ouro e pedras preciosas. Os filhos dele sentem metal precioso debaixo da terra e às vezes o fazem subir sem querer, o que é menos bom do que parece: riqueza tirada do chão por um filho de Plutão costuma vir amaldiçoada. Que o diga Hazel Levesque.*
 
 ### Variantes (o resto da ficha é idêntico a Hades)
 
@@ -915,7 +1029,7 @@ Tudo desta seção some imediatamente. Semideus mantém ancestralidade e nível,
 > Stats idênticos a Ares (4d8 PV · +3 For, +1 Des, −2 Car · **Sem PM. Usa Ímpeto.**) · Resist: For · **2 Estilos de Combate (Jogador 2.7)**
 > **Conceito:** disciplina militar, formação em grupo, comando tático, ordem na batalha — legionário, não gladiador.
 
-*Ares grita; você ordena. Filhos de Marte não são gladiadores furiosos — são legionários: escudo travado no do vizinho, avanço em linha, ninguém deixado para trás. A sua fúria tem patente. Disciplina é a sua arma mais afiada, e ela corta mais fundo que qualquer espada.*
+*Na legião romana, a guerra tem regra, hierarquia e formação. Filhos de Marte são tão fortes quanto os de Ares, mas aprendem a lutar em grupo: escudo colado ao do vizinho, avanço em linha e ninguém fica para trás. Costumam subir rápido na legião, e a coorte confia neles quando a coisa aperta.*
 
 ### Variantes (o resto da ficha é idêntico a Ares — guerreiro de Ímpeto)
 
@@ -925,7 +1039,7 @@ Tudo desta seção some imediatamente. Semideus mantém ancestralidade e nível,
 | Escolha nv 1 | **Formação Romana** (5 Ímpeto) | Investida do Javali | **Feito.** Em grupo com 1+ aliados a 3 m: **+2 AC para você e para os aliados** enquanto continuarem a até 3 m uns dos outros (até o fim do combate). |
 | Escolha nv 7 | **Comando do Centurião** (10 Ímpeto) | Berserker | **Reflexo.** Dá ordem a 1 aliado adjacente — ele ganha **1 Feito extra** no próximo turno. 1× por combate. |
 | Escolha nv 15 | **Postura Imperial** (10 Ímpeto) | Olhar Aterrorizante | **Feito.** Alvo testa Car (DC de magia) ou se ajoelha (fica **Atordoado por 1 turno**, rendição forçada). Não afeta criaturas sem inteligência. |
-| Manifestação nv 3 | **Lâmina da Pátria** (8 Ímpeto) | Lâmina de Sangue | **Feito.** Ataque com arma: **+1d8 dano** contra inimigos declarados "ameaça à pátria" (Mestre valida). |
+| Manifestação nv 3 | **Lâmina da Pátria** (8 Ímpeto) | Lâmina de Sangue | **Feito.** Ataque com arma: **+1d8 dano**, ou **+2d8** se o alvo já feriu um aliado seu neste combate. |
 | Manifestação nv 5 | **Águia Romana [C]** (12 Ímpeto) | Sangue do Campo | **Feito** (concentração). Invoca a águia da legião por 3 turnos: aliados em raio 10 m ganham **+2 acerto**. |
 | Manifestação nv 13 | **Disciplina dos Mortos [C]** (30 Ímpeto) | Pavor do Exército | **Feito** (concentração). Em ambiente militar, invoca 3 fantasmas-legionários por 3 turnos (stats padrão de invocação). |
 | Truque nv 1 | **Marca da Legião** | Cicatriz Honrosa | Emblema militar discreto na pele; descendentes de Marte e legionários (vivos ou mortos) reconhecem. |
@@ -940,7 +1054,7 @@ Tudo desta seção some imediatamente. Semideus mantém ancestralidade e nível,
 > Stats idênticos a Afrodite (3d6 PV · +3 Car · PM = Car × nível) · Resist: Car
 > **Conceito:** sedução estratégica com peso militar/político, beleza como arma, foco em lança e estandarte — deusa progenitora dos romanos (via Eneias).
 
-*Afrodite é paixão; você é estratégia. Filhos de Vênus seduzem com propósito — uma aliança aqui, uma rivalidade plantada ali — porque a beleza, em Roma, sempre serviu ao poder. Você é a deusa que pariu um império (pergunte a Eneias). Subestimar o seu charme já foi a ruína de gente importante.*
+*Os romanos se consideravam descendentes de Vênus, por meio de Eneias, e a deusa nunca deixou ninguém esquecer isso. Os filhos dela usam o charme com objetivo: uma aliança aqui, uma rivalidade plantada ali, sempre de olho em quem tem poder. Em Roma, beleza e política andaram juntas desde o começo.*
 
 ### Variantes (o resto da ficha é idêntico a Afrodite)
 
@@ -962,7 +1076,7 @@ Tudo desta seção some imediatamente. Semideus mantém ancestralidade e nível,
 > Stats idênticos a Hefesto (3d6 PV · +2 Int, +1 For · PM = Int × nível) · Resist: For
 > **Conceito:** forjeiro romano, produção em massa industrial, ferraria para legiões, fogo destrutivo controlado.
 
-*Hefesto faz a obra-prima; você faz mil cópias dela, todas afiadas. Filhos de Vulcano pensam em escala: ferrarias para legiões inteiras, fogo industrial, máquina em série. Você não é o artista solitário da forja — é a indústria que arma um exército. E exércitos vencem guerras.*
+*Vulcano forjava para as legiões de Roma, e os filhos dele herdaram o gosto pela produção em série: armas iguais, peças padronizadas, fornalhas que não apagam. Constroem tão bem quanto os filhos de Hefesto, só que pensando em quantidade e em quem vai usar aquilo no campo de batalha.*
 
 ### Variantes (o resto da ficha é idêntico a Hefesto)
 
@@ -970,7 +1084,7 @@ Tudo desta seção some imediatamente. Semideus mantém ancestralidade e nível,
 |---|---|---|---|
 | Herança nv 5 | **Forja Industrial** | Forja Móvel | Em 1h + materiais brutos, forja **5 peças iguais** (produção em massa, 1 semana de durabilidade). |
 | Escolha nv 3 | **Aço Vulcaniano** (12 PM) | Lâmina Ardente | **Feito.** Encanta a arma com calor industrial: **+1d6 dano e perfura 3 AC** por 5 turnos. |
-| Escolha nv 10 | **Escudo Vulcaniano** (40 PM) | Autômato Pequeno | **Feito** (constrói). Escudo de bronze que gira em torno do portador: **+3 AC** e **anula o dano de 1 ataque por rodada** (automático — o escudo é autônomo). Dura 1 semana. |
+| Escolha nv 10 | **Escudo Vulcaniano** (40 PM) | Autômato Pequeno | Em 1 hora, constrói um escudo de bronze que flutua ao redor do portador por 1 semana: **+2 AC**, e 1× por combate anula o dano de um ataque que acertaria o portador (sem ação). Só 1 por vez. |
 | Magia nv 1 | **Forja Pessoal** *(ritual)* (0 PM) | Conjurar Faísca | Cria um baú-forja portátil (cabe na mochila) que dura 24h — forja em viagem (fora de combate). |
 | Magia nv 8 | **Erupção Industrial** (28 PM) | Gêiser de Lava | **Feito.** Coluna de lava maior num ponto a até 30 m (raio 5 m): **5d6 fogo**, Resist. Des (metade; na falha, também queima 1d6 por turno por 3 turnos). |
 | Truque nv 1 | **Marca da Oficina** | Olhar de Forja | Sabe se um item foi feito em **escala industrial ou artesanal**, e em qual oficina. |
@@ -985,7 +1099,7 @@ Tudo desta seção some imediatamente. Semideus mantém ancestralidade e nível,
 > Stats idênticos a Hermes (2d8 PV · +3 Des, +1 Int · PM = Des × nível) · Resist: Des
 > **Conceito:** mensageiro romano, comércio organizado, viagem comercial, carteira de letras de crédito, transação como arte.
 
-*Hermes rouba; você fatura. Filhos de Mercúrio transformam viagem em comércio e comércio em arte: letras de crédito, rotas seguras, o preço justo na ponta da língua. Você ainda some rápido — só que deixando um recibo. Em Roma, dinheiro também é um deus, e ele atende pelo seu nome.*
+*Mercúrio é o deus romano do comércio, das estradas e dos mensageiros. Os filhos dele viajam muito, sabem o preço de tudo e fecham negócio com qualquer um. São rápidos e escorregadios como os filhos de Hermes, mas preferem que a mercadoria mude de mão com recibo.*
 
 ### Variantes (o resto da ficha é idêntico a Hermes)
 
@@ -1008,18 +1122,18 @@ Tudo desta seção some imediatamente. Semideus mantém ancestralidade e nível,
 > Stats idênticos a Dionísio (3d6 PV · +2 Car, +1 Int · PM = Car × nível) · Resist: Int
 > **Conceito:** vinho/festa romana, mistérios e cultos secretos (Bacanais), iniciação ritualística, transformação cerimoniosa.
 
-*Dionísio é a festa; você é o mistério por trás dela. Filhos de Baco conduzem rituais, guardam segredos de culto e transformam a embriaguez em êxtase sagrado. Há poder no que se faz à meia-luz, longe dos olhos comuns. Você sabe disso melhor que ninguém — e nunca conta tudo.*
+*Os romanos levavam os cultos de Baco tão a sério que o Senado chegou a proibi-los, e os ritos continuaram em segredo. Filhos de Baco conhecem esse lado do deus: cerimônias de iniciação, máscaras, procissões à luz de tochas. A festa continua lá, mas para vocês ela tem regras que não se contam a quem está de fora.*
 
 ### Variantes (o resto da ficha é idêntico a Dionísio)
 
 | Camada | Variante | Substitui | Efeito |
 |---|---|---|---|
-| Herança nv 3 | **Cultivo Báquico** | Charme Festeiro | Vantagem em Carisma em rituais, mistérios e cultos (em vez de festas/tabernas). |
-| Escolha nv 3 | **Transformar em Pantera** (20 PM) | Transformar em Golfinho | **Feito.** Pelo toque, transforma humano/semideus em pantera (animal de Baco) por 1h. Alvo testa Car (DC de magia) para resistir. |
+| Herança nv 3 | **Iniciado dos Mistérios** | Charme Festeiro | Vantagem em Carisma em rituais, mistérios e cultos (em vez de festas e tabernas). |
+| Escolha nv 7 | **Transformar em Pantera** (20 PM) | Transformar em Golfinho | Como Transformar em Golfinho, mas o alvo vira uma pantera mansa (o animal de Baco): anda normalmente, não ataca, não conjura e não fala. |
 | Escolha nv 10 | **Bacanal** (25 PM) | Embriaguez em Massa | **Feito.** Raio 5 m: alvos testam Car (DC de magia) ou ficam **Fascinados por 2 turnos** (êxtase). |
 | Magia nv 1 | **Máscara de Baco** (10 PM) | Espelho do Caos | **Feito.** Um alvo a até 18 m testa Int (DC de magia) ou vê uma visão religiosa e fica **Atordoado por 1 turno** (imóvel, perde o Feito). |
-| Magia nv 1 | **Hera Sagrada** *(ritual)* (8 PM) | Banquete Báquico Menor | Invoca hera sagrada que cobre paredes/superfícies (raio 30 m): aliados escalam sem testes no terreno coberto. |
-| Truque nv 1 | **Aroma de Mirra** | Aroma de Uva | O ambiente ganha aroma de incenso ritual. Cosmético. |
+| Magia nv 1 | **Trepadeira Sagrada** *(ritual)* (8 PM) | Banquete Báquico Menor | Faz brotar hera, a planta sagrada de Baco, cobrindo paredes e superfícies num raio de 30 m: aliados escalam sem teste no terreno coberto. |
+| Truque nv 1 | **Aroma de Mirra** | Videira Rápida | Você enche um cômodo com cheiro de incenso por 10 minutos. Pessoas comuns ali dentro ficam calmas e respeitosas, e quem estava a ponto de brigar desiste, a menos que seja atacado. |
 | Truque nv 20 | **Hierofante** | Máscara do Teatro | NPCs que te virem em ritual público lembram de você como figura sagrada/divina. |
 
 ### Recuperação temática
@@ -1031,7 +1145,7 @@ Tudo desta seção some imediatamente. Semideus mantém ancestralidade e nível,
 > Stats idênticos a Demeter (3d6 PV · +2 Int, +1 Des · PM = Int × nível) · Resist: For
 > **Conceito:** colheita romana, agricultura estatal, plebe romana (festa Cerealia), prosperidade da cidade, comida pública.
 
-*Demeter alimenta uma família; você alimenta uma cidade. Filhos de Ceres entendem que pão é poder: celeiros cheios mantêm a plebe calma e impérios de pé. Sua magia é colheita em escala estatal — generosa, sim, mas também política. Quem controla a comida controla mais do que parece.*
+*Em Roma, comida era assunto de Estado: o trigo distribuído ao povo mantinha a cidade calma. Ceres é a deusa dessa colheita pública, e os filhos dela pensam em celeiros, mercados e feiras, além das hortas. Curam, alimentam e fazem crescer como os filhos de Deméter, em escala maior.*
 
 ### Variantes (o resto da ficha é idêntico a Demeter)
 
@@ -1054,7 +1168,7 @@ Tudo desta seção some imediatamente. Semideus mantém ancestralidade e nível,
 > 4d8 PV · +2 For, +1 Des · **Sem PM. Usa Ímpeto.** · Resist: For · **2 Estilos de Combate (Jogador 2.7)**
 > **Conceito:** guerra defensiva, perseverança, comando de campo em situações desesperadas. Filhos de Belona **aguentam** a guerra. Mãe de Reyna (cânone Heróis do Olimpo).
 
-*Você é a guerra que não desiste. Filha de Belona aguenta o cerco, segura a linha quando ela cede e carrega o time nos ombros quando tudo desaba. Não é a fúria de Ares nem a tática de Marte — é a teimosia de quem se recusa a cair. Reyna é a prova: lideranças assim não brilham, elas resistem. E resistência ganha guerras longas.*
+*Belona é a deusa romana da guerra que se aguenta: cerco, defesa, linha que não pode ceder. A filha mais conhecida dela é Reyna, pretora do Acampamento Júpiter. Filhos de Belona seguram a posição quando todo mundo quer recuar, protegem os feridos no meio da luta e costumam ser os últimos a sair do campo.*
 
 **Como se distingue:**
 - **Marte** = comando tático/disciplina formal
@@ -1069,8 +1183,8 @@ Tudo desta seção some imediatamente. Semideus mantém ancestralidade e nível,
 | 3 | Arma Treinada | Escolhe 1 arma: BDP soma no dano dessa arma. |
 | 5 | Sangue Aceso | Ao receber dano em combate, ganha **+2 Ímpeto**. |
 | 7 | Defesa Heroica | −3 em dano físico, **+5 contra magia psíquica/mental** (foco em mente, não veneno). |
-| 10 | Instinto de Comando | Percebe ameaças a aliados em raio 10 m: 1×/turno pode anunciar e dar **+3 AC a 1 aliado por 1 turno**. |
-| 13 | Espírito da Resistência | Em terreno onde houve batalha histórica: **+3 em todos os atributos** enquanto ali estiver. |
+| 10 | Instinto de Comando | Sente ameaças contra aliados a até 10 m. **Gesto**, 1× por turno: um aliado a até 10 m ganha **+3 AC** até o início do seu próximo turno. |
+| 13 | Espírito da Resistência | Num lugar onde já se travou uma batalha (campo de batalha antigo, ruína de forte, o acampamento depois de um ataque; o Mestre confirma): **+3 em todos os atributos** enquanto estiver ali. |
 | 20 | Bastião | Em combate: **PV máximo +25, +5 For, +5 Des**. |
 
 ### Escolhas
@@ -1083,7 +1197,7 @@ Tudo desta seção some imediatamente. Semideus mantém ancestralidade e nível,
 | 7 | Brado de Resistência | **Feito.** Aliados em raio 6 m **ignoram 5 de dano** por 2 turnos. | 12 Ímpeto |
 | 7 | Veterana | 1× por combate, ignora 1 efeito de status (atordoamento, paralisia, medo). | passivo |
 | 10 | Última Trincheira | Quando PV ≤ 25%, ataques recebidos têm **desvantagem por 3 turnos**. 1× por combate. | passivo |
-| **10** | **Doação da Pretora** | **Feito.** Escolhe 1 atributo seu (For/Des/Int/Car). Por 5 turnos: **todos os aliados em raio 10 m recebem o modificador desse atributo** somado em testes do mesmo. Você perde **1 ponto** desse atributo durante a duração. **1× por encontro.** | 15 Ímpeto |
+| **10** | **Doação da Pretora** | **Feito.** Escolhe 1 atributo seu (For/Des/Int/Car). Por 5 turnos: **todos os aliados em raio 10 m recebem o modificador desse atributo** somado em testes do mesmo. Você perde **1 ponto** desse atributo durante a duração. **1× por combate.** | 15 Ímpeto |
 | 15 | Comando de Reserva | **Feito.** Convoca o espírito de um centurião veterano que faz **2 ataques** imediatos (com o seu bônus e a sua arma) e vai embora. | 20 Ímpeto |
 | 20 | Aço de Belona | **Feito** (ativação). Pele e armadura ficam mais grossas: **+5 AC** enquanto durar o combate. | 25 Ímpeto |
 
@@ -1094,7 +1208,7 @@ Tudo desta seção some imediatamente. Semideus mantém ancestralidade e nível,
 | 1 | Olhar Inflexível | **Feito.** Inimigo testa Car (DC de magia), falhando fica **Abalado** (desvantagem em ataques). | 5 Ímpeto |
 | 1 | Escudo do Companheiro | **Reflexo**, quando um aliado adjacente é atingido: você se põe na frente e **recebe o golpe no lugar dele** (dano e efeitos passam para você). | 3 Ímpeto |
 | 3 | Lâmina Resistente | **Feito.** Seu próximo ataque neste turno causa **+1d6 dano** e a arma não pode ser quebrada por 1 combate. | 8 Ímpeto |
-| 5 | Sangue da Trincheira | **Feito.** Em terreno de batalha defensiva, regenera **3d6 PV/turno** por 3 turnos. | 12 Ímpeto |
+| 5 | Sangue da Trincheira | **Feito.** Por 3 turnos, no início de cada turno seu, se você não se moveu no turno anterior, recupera **3d6 PV**. | 12 Ímpeto |
 | 8 | Marca da Aliança **[C]** | **Feito** (concentração). Marca aliado: por 5 turnos, ambos **compartilham metade do dano recebido**. | 20 Ímpeto |
 | 8 | Ordem de Retirada | **Feito.** Até 3 aliados a até 9 m se movem metade do Deslocamento deles agora, sem provocar Bote. | 10 Ímpeto |
 | 13 | Frenesi Compartilhado **[C]** | **Feito** (concentração). Por 3 turnos, **até 2 aliados** em raio 10 m (não você) atacam **2× por Feito de ataque**. | 30 Ímpeto |
@@ -1131,7 +1245,7 @@ Ver ficha das **Caçadoras de Ártemis** em Parte II do Livro dos Poderes para r
 ## Juno — Marca da Matriarca
 > Bênção · Pacote fixo · Não dá linhagem · Versão romana de Hera
 
-*A face romana de Hera — só que sem o ciúmes. Juno marca heróis para unir, proteger e cumprir o destino de Roma. A bênção te dá autoridade entre meio-sangues e um talento especial para escudar mães, crianças e os mais fracos. Júpiter ainda implica (é genético), mas Juno joga limpo. Ela não te escolheu por capricho — escolheu porque tem um plano. Sempre tem.*
+*Juno é a face romana de Hera, mais política e mais ligada ao destino de Roma. Foi ela quem trocou Percy e Jason de acampamento e apagou a memória dos dois para unir gregos e romanos, então dá para ter uma ideia de como ela trabalha. Quem recebe a marca dela vira peça de um plano que só ela conhece inteiro.*
 
 ### Pré-requisitos
 - Personagem (mortal ou semideus).
@@ -1157,7 +1271,7 @@ Pacote some imediatamente. Semideus volta ao normal; mortal vira mortal comum.
 ## Vesta — Chama Cívica
 > Bênção · Pacote fixo · Não dá linhagem · Versão romana de Hestia
 
-*Hestia, de toga. Abençoado por Vesta, você guarda a chama que mantém a cidade viva — e ela te cura mais forte sob templos, fóruns e tudo que é público e romano. A regra é a mesma: nunca inicie a briga. O seu poder é manter as coisas de pé enquanto o mundo tenta derrubá-las. Roma caía toda vez que a chama de Vesta se apagava. Não deixe a sua apagar.*
+*Em Roma, as vestais mantinham acesa a chama de Vesta, e acreditava-se que a cidade corria perigo se ela apagasse. Quem é abençoado por Vesta carrega um pouco dessa chama: se cura perto do fogo, aguenta as chamas e não começa brigas.*
 
 ### Pré-requisitos
 - Personagem (mortal ou semideus). Sem restrições adicionais.
@@ -1182,7 +1296,7 @@ Pacote some imediatamente. Semideus volta ao normal; mortal vira mortal comum.
 ## Minerva — Marca da Estrategista
 > Bênção · Pacote fixo · Não dá linhagem
 
-*Atena dá filhos; Minerva, romana e virgem, dá bênçãos — e só aos leais. Marcado por Minerva, você lê um campo de batalha como um mapa, prevê o próximo lance do inimigo e domina a arte da fortificação e da tática. É a mente militar feita dom. O preço é a lealdade absoluta — à causa que você jurou. Trair a estrategista é o último erro tático que se comete.*
+*Para os romanos, Minerva era virgem e não tinha filhos, e a face romana de Atena segue essa regra: não gera semideuses, só abençoa. A marca dela dá olho para mapas, fortificações e táticas. Em troca, ela exige lealdade absoluta à causa que o herói jurou defender.*
 
 ### Pré-requisitos
 - Mortal ou semideus.
@@ -1212,7 +1326,19 @@ Pacote some. Semideus volta ao normal; mortal vira mortal comum.
 > 2d6 PV · +2 Int, +1 Car · PM = Int × nível · Resist: Int
 > **Conceito:** magia pura, encruzilhadas, neblina, fantasmas, alquimia/poções, lua. Deusa arcana clássica.
 
-*Você vive nas encruzilhadas — as literais e as outras. Filhos de Hécate manejam magia pura, enxergam através da Névoa e conversam com o que se esconde no escuro. Onde os outros têm um truque ou dois, você tem o livro inteiro. Poder de verdade, do tipo antigo. Só lembre: encruzilhada também é onde se fazem as escolhas que não dá para desfazer.*
+*Hécate é a deusa da magia, da Névoa e das encruzilhadas. Os filhos dela aprendem feitiços que os outros semideuses nem sabem que existem, preparam poções e fazem um mortal ver o que quiserem. São frágeis de corpo e perigosos de longe. Na guerra contra Cronos, muitos deles lutaram do lado dos Titãs, e o chalé ainda carrega essa desconfiança.*
+
+### Traço de Sangue — Sintonia
+
+Cada feitiço que você solta deixa a Névoa mais fácil de dobrar.
+
+- **Ganhar:** você ganha **1 Sintonia** sempre que conjura uma magia que custa PM (no máximo 1 por turno).
+- **Máximo:** igual ao seu BDP. A Sintonia some no fim do combate.
+- **Gastar** (sem custo de ação, ao conjurar uma magia; uma opção por magia):
+  - **Ampliar** (1): se a magia causa dano, ela causa **+1 dado** do mesmo tipo.
+  - **Estender** (1): o alcance da magia dobra, ou a área dela aumenta 1,5 m de raio.
+  - **Apertar** (2): a DC de magia dessa magia aumenta em **2**.
+  - **Economizar** (2): a magia custa **metade do PM** (arredonde para cima).
 
 ### Heranças
 
@@ -1224,7 +1350,7 @@ Pacote some. Semideus volta ao normal; mortal vira mortal comum.
 | 7 | Visão na Neblina | Não é afetado por neblina, fumaça ou ilusões visuais. |
 | 10 | Comando dos Cães Infernais | Cães infernais não atacam você e podem entender ordens simples. |
 | 13 | Encruzilhada | 1× por descanso longo, em qualquer encruzilhada física, pode invocar visão de **3 futuros possíveis** (3 escolhas de caminho). |
-| 20 | Avatar de Hécate | Em ambiente místico ou à noite: **+5 em todos atributos**, dobra alcance de suas magias. |
+| 20 | Avatar de Hécate | À noite ou num lugar de magia forte (o Mestre confirma): **+5 em todos os atributos** e o alcance das suas magias dobra. |
 
 ### Escolhas
 
@@ -1233,9 +1359,9 @@ Pacote some. Semideus volta ao normal; mortal vira mortal comum.
 | 1 | Sentido Místico | Vantagem em testes para detectar magia, ilusão, encantamento. | passivo |
 | 1 | Afinidade Elemental | Escolha 1 elemento: **Fogo** (acende pequenas chamas; resistência a fogo), **Água** (cria pequenas quantidades; resistência a frio), **Terra** (move pedras pequenas; resistência a contundente) ou **Ar** (cria ventos; resistência a elétrico). Resistência = metade do dano. Pode ser escolhida de novo para outro elemento. | passivo |
 | 3 | Manipular a Névoa | Vantagem nos testes de **Domínio da Névoa** (Jogador 2.6), e você consegue disfarçar coisas grandes: até 3 pessoas ou um veículo parecem algo mundano para mortais por 1h. | passivo |
-| 3 | Criação de Amuletos | Em algumas horas, encanta item com 1 efeito aleatório: +5 em rolagens / resistência mágica / resistência elemental / +2 em atributo. Pode checar com Identificar Magia. | 30 PM |
-| 7 | Sobrecarga Arcana | **Gesto**, 1× por combate: a próxima magia sua neste turno causa **+1 dado** de dano e tem **DC de magia +2**. | — |
-| 7 | Cajado da Bruxa | Conjura cajado pessoal permanente: **+1d6 dano + reduz custo de magia em 2 PM** enquanto segurado. Único por personagem. | 40 PM (criação) |
+| 3 | Criação de Amuletos | Em 4 horas (fora de combate), encanta um amuleto que dura 1 mês. Role 1d4: **1** +1 em testes de resistência; **2** vantagem em 1 teste por dia; **3** metade do dano de um elemento (fogo, frio, elétrico ou ácido); **4** +1 AC. Cada pessoa só se beneficia de 1 amuleto. | 30 PM |
+| 7 | Sobrecarga Arcana | **Gesto**, 1× por combate: você ganha **2 Sintonias** (pode passar do máximo até o fim do turno). | — |
+| 7 | Cajado da Bruxa | Conjura um cajado pessoal permanente. Enquanto você o segura, suas magias de dano causam **+1d6** e custam **2 PM a menos** (mínimo 1). Só um por personagem; se for destruído, conjurar outro custa de novo. | 40 PM (criação) |
 | 10 | Contramagia | **Reflexo**, quando uma criatura a até 18 m conjura uma magia: ela testa Int contra a sua DC de magia; na falha, a magia se desfaz (o PM dela é gasto). | 20 PM |
 | 15 | Magia Bifurcada | **Gesto**, 1× por combate: a próxima magia de alvo único que você conjurar neste turno atinge **2 alvos** — a encruzilhada abre dois caminhos. | — |
 | 15 | Domínio Elemental Avançado | **Feito, ataque mágico** do elemento já dominado (**4d6 dano**, alcance 15 m) e fica **imune a esse elemento por 3 turnos**. | 25 PM/uso |
@@ -1248,7 +1374,7 @@ Pacote some. Semideus volta ao normal; mortal vira mortal comum.
 | 1 | Poção Curativa *(ritual)* | Em 1h (fora de combate), prepara 1 poção: ao beber cura **3d8 PV**. | 15 PM |
 | 1 | Dardo Arcano | **Feito, ataque mágico** (alcance 18 m): um dardo de magia pura, **1d10 de energia**. Sobe para 2d10 no nv 5, 3d10 no nv 10 e 4d10 no nv 15. | 3 PM |
 | 3 | Bola de Fogo | **Feito.** Explosão num ponto a até 30 m: **3d6 fogo** em raio 3 m, Resist. Des (metade). | 12 PM |
-| 3 | Conjurar Neblina **[C]** | **Feito** (concentração). Neblina densa em raio 10 m: inimigos com desvantagem em ataques visuais. Dura 5 turnos. | 18 PM |
+| 3 | Conjurar Neblina **[C]** | **Feito** (concentração, 5 turnos). Neblina densa num raio de 10 m, num ponto a até 18 m: ataques feitos de dentro dela ou através dela têm desvantagem (menos os seus). | 18 PM |
 | 5 | Toque do Cão | **Feito.** Pelo toque, o alvo testa Int (DC de magia), falhando fica **Atordoado por 2 turnos** (perde o Feito, tomado por visões assustadoras). | 18 PM |
 | 5 | Poção Curativa Maior *(ritual)* | Em 2h (fora de combate), prepara 1 poção: cura **5d8 PV** + remove 1 efeito (veneno, paralisia, charme). | 30 PM |
 | 8 | Conjurar Cão Infernal **[C]** | **Feito** (concentração). Invoca cão infernal por 5 turnos (stats do bestiário). 1× por descanso longo. | 35 PM |
@@ -1276,9 +1402,19 @@ Pacote some. Semideus volta ao normal; mortal vira mortal comum.
 > 2d6 PV · +2 Int, +1 Car · PM = Int × nível · Resist: Int
 > **Conceito:** sono, sonhos, encontros oníricos, hipnose, fadiga, esquecimento.
 
-*Por que lutar, se você pode fazer o inimigo cochilar? Filhos de Hipnos desligam adversários, andam pelos sonhos alheios e descansam de pé no meio do caos. É a magia mais preguiçosa — e uma das mais cruéis. Um inimigo dormindo não revida. Só não pegue no sono na sua própria vez.*
+*O chalé de Hipnos é o mais silencioso do acampamento, e quase sempre tem alguém cochilando lá dentro. Filhos de Hipnos fazem inimigos dormirem, entram nos sonhos dos outros e conhecem o caminho até o rio Lete. Dá vontade de subestimar um deles, até o dia em que você acorda amarrado.*
 > **Regra especial do sono:** quem dorme por um poder de Hipnos acorda ao **sofrer dano** (exceto o do Pesadelo) ou ao ser **sacudido por um aliado** (1 Feito). Cada poder de sono pode ser usado **1× por combate**, salvo indicação.
 > **Regra especial da exaustão:** os níveis de exaustão impostos por poderes de Hipnos somem no **fim do combate** e nunca passam de **3** por essa via.
+
+### Traço de Sangue — Areia do Sono
+
+Você carrega a areia que pesa nos olhos de quem devia estar dormindo.
+
+- **Ganhar:** você começa cada combate com **Areia = BDP** e ganha 1 sempre que um inimigo ganha um nível de exaustão ou dorme por um poder seu.
+- **Máximo:** o dobro do seu BDP. A Areia some no fim do combate.
+- **Gastar** (**Gesto**, 1× por turno):
+  - **Pitada** (1): uma criatura a até 9 m testa For (DC de magia); na falha, perde o Reflexo e tem **−2 AC** até o início do próximo turno dela.
+  - **Pálpebras** (2): uma criatura a até 9 m que já tenha pelo menos 1 nível de exaustão testa Int (DC de magia); na falha, fica **Inconsciente** (dorme) até o fim do próximo turno dela. Segue a regra especial do sono, mas não conta no limite de 1× por combate dos outros poderes de sono.
 
 ### Heranças
 
@@ -1297,7 +1433,7 @@ Pacote some. Semideus volta ao normal; mortal vira mortal comum.
 | Nv mín | Nome | Efeito | Custo |
 |---|---|---|---|
 | 1 | Voz Sonolenta | Vantagem em Carisma para convencer alguém a dormir, descansar ou esquecer. | passivo |
-| 1 | Toque Sonolento | **Feito.** Pelo toque, alvo testa Int (DC de magia), falhando fica sonolento (**desvantagem em ataques e testes por 1 turno**). 1× por encontro. | 5 PM |
+| 1 | Toque Sonolento | **Feito**, toque, 1× por combate: o alvo testa Int (DC de magia); na falha, tem **desvantagem em ataques e testes** até o fim do próximo turno dele. | 5 PM |
 | 3 | Peso do Cansaço | **Feito.** Um alvo a até 18 m testa For (DC de magia) ou ganha **1 nível de exaustão** (Jogador 6.5.1; ver a regra especial acima). | 12 PM |
 | 7 | Voz do Esquecimento | **Feito.** Alvo testa Int (DC de magia): falhando, esquece os últimos 5 min. 1× por descanso longo. | 25 PM |
 | 7 | Ouvido nos Sonhos | **Feito.** Pode ouvir conversas que acontecem em sonhos próximos (raio 30 m, 1× por turno). | 10 PM |
@@ -1316,7 +1452,7 @@ Pacote some. Semideus volta ao normal; mortal vira mortal comum.
 | 5 | Sono Curto | **Feito.** Alvo único testa Int (DC de magia), falhando fica **Inconsciente** (dorme) por **1d4+1 turnos**. **1× por combate.** | 20 PM |
 | 5 | Caminho dos Sonhos *(ritual)* | **Feito** (fora de combate). Entra em sonho de alguém que está dormindo (pode conversar, ver, mas não interagir fisicamente). 1× por descanso longo. | 25 PM |
 | 8 | Pesadelo | **Feito.** Alvo dormindo: testa Int (DC de magia); falhando, sofre **2d6 por turno** por até 3 turnos enquanto dormir (esse dano **não o acorda**) e, se estiver descansando, não recupera nada. | 22 PM |
-| 8 | Sono Profundo | **Feito.** Aliado tocado ganha sono profundo, cura **3d8 PV** em 1 turno (rápido descanso curto). 1× por encontro. | 25 PM |
+| 8 | Sono Profundo | **Feito**, toque, 1× por combate: o aliado cochila por um instante e recupera **3d8 PV**. | 25 PM |
 | 8 | Fadiga Profunda | **Feito.** Um alvo a até 18 m testa For (DC de magia): falhando, ganha **2 níveis de exaustão**; passando, 1. | 25 PM |
 | 13 | Sono em Massa **[C]** | **Feito** (concentração). Raio 10 m: alvos testam Int (DC de magia), falhando ficam **Inconscientes** (dormem) por **1d4 turnos**. **1× por combate.** | 50 PM |
 | 13 | Pesadelo Desperto | **Feito.** Um alvo acordado a até 18 m vê o próprio pior sonho de olhos abertos: testa Int (DC de magia) ou fica **Amedrontado** por 3 turnos e sofre **2d8 psíquico** no início de cada turno dele (um novo teste no fim de cada turno dele encerra o efeito). | 35 PM |
@@ -1342,7 +1478,17 @@ Pacote some. Semideus volta ao normal; mortal vira mortal comum.
 > 2d8 PV · +2 Car, +1 Int · PM = Car × nível · Resist: Car
 > **Conceito:** mensagens, cores e luz, ponte entre mundos — e guardiã dos juramentos: na mitologia, é Íris quem busca a água do Estige quando um deus precisa jurar.
 
-*Você é a ponte. Filhos de Íris falam com qualquer um, em qualquer lugar, atravessando arco-íris como quem atravessa a rua. Cor é a sua linguagem — e ela diz mais do que palavras. Numa guerra entre deuses que mal se falam, o mensageiro que todos escutam vale mais que um exército.*
+*Toda vez que um semideus joga uma dracma num arco-íris para mandar uma mensagem, é a sua mãe que atende. Íris é a mensageira dos deuses e tenta ficar neutra nas brigas entre eles. Os filhos dela falam qualquer língua, mexem com luz e cor e, como a mãe, acabam levando os recados que ninguém mais quer levar.*
+
+### Traço de Sangue — Espectro
+
+Sua luz muda de cor, e cada cor faz uma coisa.
+
+- No início de cada turno seu, escolha uma cor. Ela vale até o início do seu próximo turno:
+  - **Vermelho:** o primeiro ataque ou poder seu que causar dano neste turno causa **+1d6 radiante**.
+  - **Azul:** quando você cura um aliado ou lhe dá um bônus, ele também ganha **+1 AC** até o início do seu próximo turno.
+  - **Violeta:** o primeiro teste de resistência que você impuser neste turno tem **DC +1**.
+- **Arco-íris:** se você usar as três cores em três turnos seguidos, no turno seguinte pode ter as três ao mesmo tempo. Depois disso, a contagem recomeça.
 
 ### Heranças
 
@@ -1351,7 +1497,7 @@ Pacote some. Semideus volta ao normal; mortal vira mortal comum.
 | 1 | Falar Línguas | Entende e fala qualquer língua usada por humanos, semideuses e divindades menores. |
 | 3 | Mensageira | Faz **mensagem-íris sem dracma**, à vontade, onde houver luz e um pouco de água ou névoa (um borrifador basta). |
 | 5 | Olhos de Prisma | Imune a ficar **Cego** por luz ou clarão e enxerga através de ilusões de luz e cor. Ataques à distância contra você em luz forte têm −2. |
-| 7 | Visão Cromática | Vê em todas as cores (incluindo magia, calor, frio). Detecta níveis emocionais por cor da aura. |
+| 7 | Visão Cromática | Você vê calor, frio e magia como cores, e a cor da aura das pessoas: vantagem em testes para perceber o humor e as intenções de quem você vê. |
 | 10 | Ponte de Cores | Atravessa entre 2 arco-íris (precisa de um invocado): viaja instantaneamente até 10 km. 1× por descanso longo. |
 | 13 | Falar com Tudo | Por 1h, fala com qualquer ser (plantas, animais, deuses, espíritos, objetos animados). 1× por descanso longo. |
 | 20 | Avatar de Íris | **Feito** (ativação), 1× por dia. Por 5 turnos, cria **2 projeções de luz** suas a até 30 m. Você pode falar e conjurar a partir de qualquer uma delas (a magia sai de lá), e ataques contra você têm desvantagem — ninguém sabe qual é a verdadeira. Uma projeção atingida se desfaz. |
@@ -1403,67 +1549,83 @@ Pacote some. Semideus volta ao normal; mortal vira mortal comum.
 ### Recuperação temática
 - Sob um arco-íris — natural ou um que você mesmo invoque (Mensagem Iridescente / Conjurar Arco-Íris). A luz fragmentada em cores a reenergiza.
 
+---
+
 ## Tique
 > 3d6 PV · +2 Car, +1 Des · PM = Car × nível · Resist: Des
 > **Conceito:** sorte, fortuna, acaso imprevisível, encontros casuais que mudam vidas
 
-*A sorte não acontece com você — ela obedece você. Filhos de Tique refazem a jogada ruim, roubam o lance de sorte alheio e aparecem no lugar certo na hora exata por puro acaso (que de acaso não tem nada). É um poder imprevisível, embriagante e meio injusto. Aposte. A casa, dessa vez, é você.*
-> **Mecânica única:** combinação de reroll + adicionar + trocar dados. Tique não conjura efeitos, ela **modifica resultados**.
-> **Reflexo da sorte (exceção):** os poderes de Tique que **reagem a uma rolagem** (Reroll Suplicado, Crítico Forçado, Trocar Sortes, Esquiva Imprevisível e os rerolls das heranças) usam o **Reflexo**, mas **não gastam o seu Reflexo normal da rodada** — a sorte é um reflexo à parte. Ainda vale **1 por rodada** (você não encadeia dois na mesma reação) e respeita o limite de uso e o custo de cada poder.
+*Coisas improváveis acontecem perto de você: a moeda cai do lado certo, o ônibus atrasa justo no dia em que você também se atrasou, o golpe do monstro escorrega no último segundo. Tique é a deusa da sorte, e os filhos dela mexem no acaso sem precisar de feitiço. O problema é que a sorte de um costuma ser o azar de outro, e as pessoas percebem.*
+
+> **Como joga:** filho de Tique causa pouco dano. A força dele está em mexer nos dados dos outros: salva o aliado que errou, estraga o golpe do monstro, transforma a falha em acerto. Quanto mais d20 rolam perto dele, mais ele pode fazer.
+
+### Traço de Sangue — Fichas de Sorte
+
+A sorte se acumula perto de você, e você sabe gastá-la.
+
+- **Ganhar:** você começa cada combate com **Fichas = BDP** e ganha **1 Ficha** sempre que alguém a até 18 m (inclusive você) tira **1 ou 20 natural** num d20. Fora de combate, ganha 1 Ficha no início de cada cena, se não tiver nenhuma.
+- **Máximo:** o dobro do seu BDP. As Fichas que sobrarem no fim do combate somem (fica no máximo 1).
+- **Gastar** (sem custo de ação, mesmo fora do seu turno, depois de ver o d20 e antes de o Mestre dizer se deu certo):
+  - **Refazer** (1 Ficha): um d20 que você vê a até 18 m é rolado de novo, e vale o novo resultado. Serve para o seu dado, o de um aliado ou o de um inimigo.
+  - **Empurrar** (2 Fichas): some ou subtraia **1d6** de um d20 que você vê a até 18 m.
+- Cada rolagem só pode ser alterada por Fichas **uma vez**, venham de quem vierem.
+
+> **Reflexo da sorte:** Crítico Forçado, Trocar Sortes e Esquiva Imprevisível usam o **Reflexo**, mas não gastam o seu Reflexo normal da rodada. Você pode usar 1 deles por rodada, respeitando o custo e o limite de cada um.
 
 ### Heranças
 
 | Nv | Nome | Efeito |
 |---|---|---|
-| 1 | Sentido de Sorte | Sabe quando um golpe de sorte/azar está prestes a vir (Mestre avisa). |
-| 3 | Toque da Fortuna | 1× por descanso curto, **força reroll de 1 dado próprio**. Sem custo. |
-| 5 | Encontro Casual | Encontra o NPC certo na hora certa (Mestre arbitra). 1× por sessão. |
-| 7 | Sorte de Mestre | Se rolar 1, 2 ou 3 no d20, pode rolar de novo. 1× por encontro. |
-| 10 | Olhar do Destino | Vê o que provavelmente vai acontecer nos próximos 30 segundos para 1 alvo. 1× por descanso curto. |
-| 13 | Mudança de Sorte | Quando alguém em raio 10 m rola 1 natural, **força reroll**. 1× por combate. |
-| 20 | Avatar de Tique | Por 5 turnos, **TODA rolagem em raio 30 m pode ser refeita 1 vez** (Tique escolhe quando). 1× por dia. |
+| 1 | Sentido de Sorte | 1× por sessão, o Mestre te avisa quando algo muito bom ou muito ruim está para acontecer na cena (sem dizer o quê). |
+| 3 | Mão do Acaso | 1× por turno, quando um ataque contra você erra, você ganha 1 Ficha. |
+| 5 | Encontro Casual | 1× por sessão, você topa com alguém útil por acaso: um conhecido, um mortal que viu alguma coisa, um sátiro de passagem. O Mestre decide quem é, mas a pessoa existe e pode ajudar de algum jeito. |
+| 7 | Sorte de Mestre | 1× por turno, quando você tira **1 natural** num d20, pode rolar de novo sem gastar Ficha (a rolagem ainda pode ser alterada por Fichas depois). |
+| 10 | Olhar do Destino | **Gesto**, 1× por descanso curto: escolha uma criatura que você veja. O Mestre diz o que ela pretende fazer no próximo turno dela. |
+| 13 | Golpe de Sorte | Quando você faz um inimigo **Refazer** um ataque ou teste e o novo resultado falha, ele sofre **2d6** de dano (um tropeço, um galho, uma telha que cai). |
+| 20 | Avatar de Tique | **Gesto** (ativação), 1× por dia. Por 5 turnos, **Refazer** não custa Fichas (cada rolagem ainda só pode ser alterada uma vez). |
 
 ### Escolhas
 
 | Nv mín | Nome | Efeito | Custo |
 |---|---|---|---|
-| 1 | Dedos da Sorte | Vantagem em jogos de azar, sorteios, "achar coisas perdidas". | passivo |
-| 1 | Esquiva Imprevisível | **Reflexo.** 1× por encontro, anula 1 ataque que iria acertá-lo (sorte cega). | passivo |
-| 3 | Lança Dado | **Feito.** Arremessa um dado da sorte no alvo (**acerto automático**, sem rolagem de ataque). Role 1d20: **dano = valor do d20 + seu nível**. **20 natural (jackpot):** o dano dobra e o alvo fica **Caído**. **1 natural (azar):** o dado quica — você sofre 1d6 e não causa dano. 1× por descanso longo. | 15 PM |
-| 3 | Moeda ao Ar | **Gesto**, 1× por turno: jogue uma moeda. **Cara:** +2 no seu próximo ataque. **Coroa:** −2 no próximo ataque de um inimigo a até 9 m que você escolher. | 3 PM |
-| 7 | Boa Sorte para Aliado | **Feito.** Toque: aliado ganha **vantagem na próxima rolagem importante** (até 1h). | 12 PM |
-| 7 | Roleta da Fortuna | **Feito.** Aliado e inimigo tocados rolam d20: vencedor ganha vantagem na próxima ação; perdedor desvantagem. | 18 PM |
-| 10 | Sorte Compartilhada | **Feito.** Em raio 5 m, aliados ganham **+1 em todas rolagens** por 3 turnos. | 25 PM |
+| 1 | Dedos da Sorte | Vantagem em jogos de azar, sorteios e testes para achar algo perdido. | passivo |
+| 1 | Esquiva Imprevisível | **Reflexo da sorte**, 1× por combate: quando um ataque te acertaria, ele erra. Não funciona contra efeitos de área. | — |
+| 3 | Lança Dado | **Feito**, 1× por combate. Você arremessa um dado da sorte numa criatura a até 18 m: **acerto automático**. Role 1d20: **dano = resultado + seu nível**. **20 natural:** o dano dobra e o alvo fica **Caído**. **1 natural:** o dado volta em você, que sofre 1d6, e o alvo não sofre nada. Este d20 pode ser alterado por Fichas. | 15 PM |
+| 3 | Moeda ao Ar | **Gesto**, 1× por turno: jogue uma moeda. **Cara:** +2 no seu próximo ataque neste combate. **Coroa:** −2 no próximo ataque de um inimigo a até 9 m que você escolher. | 3 PM |
+| 7 | Boa Sorte para Aliado | **Feito**, toque: o aliado recebe **1 Ficha** própria que dura 1 hora. Ele pode gastá-la como você (Refazer), em qualquer d20 que veja a até 18 m. Cada aliado só pode ter 1 Ficha dessas. | 12 PM |
+| 7 | Roleta da Fortuna | **Feito.** Escolha um aliado e um inimigo a até 9 m; os dois rolam 1d20. Quem tirar mais tem vantagem no próximo d20; quem tirar menos, desvantagem no próximo d20. Empate: nada acontece. | 18 PM |
+| 10 | Sorte Compartilhada | **Feito.** Por 3 turnos, você e os aliados a até 9 m somam **+1d4** em todo d20. | 25 PM |
 | 10 | Azarado | **Feito**, 1× por combate. Um inimigo a até 18 m testa Car (DC de magia): na falha, por 3 turnos ele rola **2d20 e fica com o menor** em todo d20. | 20 PM |
-| 15 | Trocar Sortes | **Reflexo.** Pega o resultado de 1 rolagem visível e troca pelo de outra rolagem. Inimigos testam Car (DC de magia) para resistir. | 30 PM |
+| 15 | Trocar Sortes | **Reflexo da sorte.** Quando uma criatura a até 18 m rola um d20, troque o resultado dela pelo de outro d20 rolado nesta rodada a até 18 m. Se algum dos dois resultados for de um inimigo, ele testa Car (DC de magia) e, se passar, a troca não acontece. | 30 PM |
 
 ### Magias
 
 | Nv | Nome | Efeito | Custo |
 |---|---|---|---|
-| 1 | Reroll Suplicado | **Reflexo.** Após 1 rolagem ruim sua, força reroll. Resultado novo é definitivo. | 8 PM |
-| 1 | Sopro da Sorte | **Feito.** Aliado tocado: próxima rolagem dele recebe **+1d4**. | 5 PM |
-| 3 | Crítico Forçado | **Reflexo.** Transforma 1 rolagem sua em **crítico se for 18+** (não 20 natural). 1× por combate. | 15 PM |
-| 5 | Desfortúnio | **Feito.** Alvo testa Car (DC de magia), falhando próxima rolagem dele tem **desvantagem**. | 12 PM |
-| 5 | Visão do Acaso *(ritual)* | **Feito** (fora de combate). Vê 3 possíveis resultados (3 cenários) de 1 decisão. 1× por descanso longo. | 25 PM |
-| 8 | Roleta Mortal | **Feito.** Inimigo testa Car (DC de magia): falhando, em 1d6 turnos sofre **5d8 dano** por "acaso desafortunado" (queda, golpe acidental). | 30 PM |
-| 8 | Giro do Acaso **[C]** | **Feito** (concentração). Por 3 turnos, no início de cada turno seu, role 1d6: **1-2**, um inimigo a até 18 m sofre **3d8** (um acidente infeliz); **3-4**, um aliado a até 9 m recupera **2d8 PV**; **5-6**, você e os aliados a até 9 m ganham **+1** no próximo d20. | 25 PM |
-| 8 | Subtrair Sorte | **Feito.** O alvo testa Car (DC de magia); na falha, você drena **1d10 PM** dele (azar puro) — ele perde, você ganha. Contra quem não tem PM (monstros), ele fica com desvantagem no próximo ataque e você ganha os PM mesmo assim. 1× por encontro. | 18 PM |
-| 13 | Trocar Vidas **[C]** | **Feito** (concentração). Troca o resultado de TODAS rolagens em raio 5 m entre 2 alvos por 3 turnos. Inimigos testam Car (DC de magia) para resistir. | 40 PM |
-| 13 | Caminho do Improvável | **Feito** (ativação). Por 5 turnos, suas rolagens de d20 podem ser lidas como **oposto** (1=20, 20=1) — você decide a cada uma se aplica. | 35 PM |
-| 20 | Caos Cósmico **[C]** | **Feito** (ativação; concentração). Por 3 turnos, **TODAS rolagens em raio 30 m sofrem reroll obrigatório** (uma vez). Caos total. 1× por dia. | 80 PM |
+| 1 | Súplica ao Acaso | **Gesto**, até 2× por turno: você ganha **1 Ficha**. | 6 PM |
+| 1 | Acidente | **Feito.** Uma criatura a até 18 m testa Des (DC de magia) ou sofre **1d10 contundente**: um vaso cai, ela escorrega, um galho a acerta. Sobe para 2d10 no nv 5, 3d10 no nv 10 e 4d10 no nv 15. | 3 PM |
+| 1 | Sopro da Sorte | **Gesto.** Um aliado a até 9 m soma **+1d4** no próximo d20 que rolar até o fim do próximo turno dele. | 5 PM |
+| 3 | Crítico Forçado | **Reflexo da sorte**, 1× por combate: quando um ataque seu tira **18 ou 19 natural** e acerta, ele vira acerto crítico. | 15 PM |
+| 5 | Desfortúnio | **Feito.** Uma criatura a até 18 m testa Car (DC de magia): na falha, tem **desvantagem em todos os d20** até o fim do próximo turno dela. | 12 PM |
+| 5 | Visão do Acaso *(ritual)* | Fora de combate, 1× por descanso longo: diante de uma decisão do grupo, o Mestre descreve 3 desfechos possíveis dela (um bom, um ruim e um inesperado). Um deles vai acontecer, mas você não sabe qual. | 25 PM |
+| 8 | Roleta Mortal | **Feito.** Uma criatura a até 18 m testa Car (DC de magia). Na falha, o Mestre rola 1d4 em segredo: no início do turno dela daqui a esse número de rodadas, ela sofre **5d8 contundente** num acidente. Se você cair a 0 PV antes disso, o efeito se desfaz. | 30 PM |
+| 8 | Giro do Acaso **[C]** | **Feito** (concentração). Por 3 turnos, no início de cada turno seu, role 1d6: **1-2**, um inimigo a até 18 m sofre **3d8** (um acidente); **3-4**, um aliado a até 9 m recupera **2d8 PV**; **5-6**, você ganha **2 Fichas**. | 25 PM |
+| 8 | Subtrair Sorte | **Feito**, 1× por combate. Uma criatura a até 18 m testa Car (DC de magia): na falha, ela tem **desvantagem no próximo d20** e você ganha **2 Fichas**. Se ela for filha de Tique ou Fortuna, perde 2 Fichas. | 18 PM |
+| 13 | Trocar Vidas **[C]** | **Feito** (concentração). Escolha duas criaturas a até 18 m (um inimigo testa Car (DC de magia) para resistir). Por 3 turnos, sempre que as duas rolarem d20 na mesma rodada, você pode trocar os resultados entre elas, 1× por rodada, sem gastar o Reflexo da sorte. | 40 PM |
+| 13 | Caminho do Improvável | **Feito** (ativação), 1× por combate. Por 3 turnos, depois de rolar um d20 você pode trocar o resultado pelo oposto (1 vira 20, 2 vira 19, e assim por diante). O valor invertido não conta como natural: um 1 que vira 20 não é crítico. | 35 PM |
+| 20 | Caos Cósmico **[C]** | **Feito** (ativação; concentração), 1× por dia. Por 3 turnos, a sorte pende para o seu lado num raio de 30 m: ataques de aliados que tirarem **18, 19 ou 20** no d20 são acertos críticos, e qualquer d20 de inimigo que sair **1, 2 ou 3** conta como **1 natural** (erro crítico, Livro do Mestre 6.1). | 80 PM |
 
 ### Truques
 
 | Nv | Nome | Efeito |
 |---|---|---|
-| 1 | Olhar de Sorte | Sabe imediatamente se loteria/jogo está manipulado. |
-| 1 | Trocado Mágico | Bolso sempre tem 1d10 moedas (regenera a cada descanso longo). |
-| 1 | Achado Casual | Em qualquer ambiente, sabe se há algo de valor (raio 50 m). |
-| 20 | Fortuna Eterna | Sua presença atrai pequenas sortes — NPCs próximos sempre têm pequenos acasos felizes. Cosmético/narrativo. |
+| 1 | Olhar de Sorte | Olhando um jogo, sorteio ou aposta, você sabe se ele está manipulado. |
+| 1 | Trocado Mágico | Seu bolso sempre tem 1d10 moedinhas de dinheiro mortal, nunca dracmas (repõe a cada descanso longo). |
+| 1 | Achado Casual | Ao chegar num lugar, você sabe se há algo de valor escondido ou perdido a até 50 m (não sabe onde nem o quê). |
+| 20 | Fortuna Eterna | 1× por sessão, uma pequena sorte acontece a seu favor: um táxi vazio passa, uma porta está destrancada, o guarda se distrai por alguns segundos. O Mestre narra o acaso. |
 
 ### Recuperação temática
-- *Sem recuperação temática. A sorte não é um lugar onde se descansa — Tique modifica resultados, não restaura energia.*
+- *Sem recuperação temática. Não existe um lugar onde a sorte se recarregue.*
 
 ---
 
@@ -1471,7 +1633,7 @@ Pacote some. Semideus volta ao normal; mortal vira mortal comum.
 > Stats idênticos a Tique · Resist: Des
 > **Conceito:** sorte com retribuição, riqueza, mudança cíclica, fortuna por mérito ou esforço. Carrega a **Roda da Fortuna** (Rota Fortunae).
 
-*A Roda gira, e você decide para que lado. Filha de Fortuna sente a maré da sorte mudar antes de todos — a fortuna que vem por mérito, a riqueza que premia o esforço, o azar que cobra o excesso. Diferente de Tique, a sua sorte tem contabilidade. Roma aprendeu a temer e a venerar essa roda. Faça por merecer.*
+*Fortuna era cultuada em Roma com uma roda: quem está em cima um dia desce, quem está embaixo um dia sobe. Os filhos dela sentem a roda girar antes dos outros e gostam da sorte que vem do esforço, do comércio e do mérito. No resto, mexem no acaso do mesmo jeito que os filhos de Tique.*
 
 ### Variantes (sutis — quase toda a ficha é igual a Tique)
 
@@ -1480,18 +1642,29 @@ Pacote some. Semideus volta ao normal; mortal vira mortal comum.
 | **Herança nv 1** | **Roda da Fortuna** | Sentido de Sorte | Sabe quando uma situação está prestes a **"girar"** — mudança de fortuna iminente (Mestre avisa). Foco em mudança cíclica em vez de sorte aleatória. |
 | **Escolha nv 1** | **Mãos da Fortuna** | Dedos da Sorte | Vantagem em testes de **comércio, negociação, riqueza, ganhar dinheiro**. Foco em prosperidade material. |
 | **Magia nv 5** | **Visão da Roda** *(ritual)* | Visão do Acaso | Vê 3 cenários, todos sobre **resultado econômico/de prosperidade** (foco financeiro). 1× por descanso longo. 25 PM. |
-| **Truque nv 1** | **Moedas da Fortuna** | Trocado Mágico | Bolso tem 1d10 moedas **+ 1 moeda especial usável como amuleto de sorte** (vantagem em 1 teste à escolha do portador). |
+| **Truque nv 1** | **Moedas da Fortuna** | Trocado Mágico | Como Trocado Mágico, mais **1 moeda especial** que serve de amuleto: quem a carrega ganha vantagem em 1 teste à escolha (a moeda se renova a cada descanso longo). |
 
 Todo o resto (heranças 3+, escolhas 3+, magias salvo nv 5, truques salvo Trocado Mágico) é **idêntico a Tique**.
 
 ### Recuperação temática
-- *Sem recuperação temática (como Tique). A Roda gira; ela não repousa.*
+- *Sem recuperação temática (como Tique).*
+
+---
 
 ## Eros (grego)
 > 2d8 PV · +2 Car, +1 Des · PM = Car × nível · Resist: Car
 > **Conceito:** desejo, amor lúdico, flechas que mudam emoções, malícia leve
 
-*Cupido é a versão cruel; você é o original travesso. Filhos de Eros disparam flechas que viram corações de cabeça para baixo, leem desejos como manchete e usam o afeto como arma e brincadeira. Amor é poder — e, nas suas mãos, também é uma piada bem armada. Cuidado onde mira: emoção é munição de verdade.*
+*Eros é o deus do desejo, das flechas que fazem alguém se apaixonar ou sentir repulsa num instante. Os filhos dele herdam a pontaria e o senso de humor: percebem o que as pessoas sentem e usam isso como arma ou como brincadeira. Quase sempre como brincadeira, até a luta começar.*
+
+### Traço de Sangue — Ponta de Ouro e Ponta de Chumbo
+
+As flechas de Eros fazem amar ou fazem fugir, e as suas também.
+
+- 1× por turno, quando você acerta um ataque com arco, escolha uma ponta. O alvo testa Car (DC de magia):
+  - **Ouro:** na falha, não pode te atacar até o fim do próximo turno dele.
+  - **Chumbo:** na falha, não pode se aproximar de você nem de um aliado que você escolher até o fim do próximo turno dele (se já estiver adjacente, se afasta no próximo Deslocamento).
+- Criaturas sem mente são imunes. Não custa PM.
 
 ### Heranças
 
@@ -1501,9 +1674,9 @@ Todo o resto (heranças 3+, escolhas 3+, magias salvo nv 5, truques salvo Trocad
 | 3 | Sentido do Coração | Sente quem em raio 30 m está apaixonado, com saudade ou ferido emocionalmente. |
 | 5 | Voo Alado | Invoca pequenas asas de querubim para **5 min de voo**. 1× por descanso curto. |
 | 7 | Perícia com Arco | BDP soma no dano de ataques com arco (não só acerto). |
-| 10 | Setas que Não Erram | Próximos **3 ataques de arco** desse turno sempre acertam. 1× por encontro. |
-| 13 | Tocar Corações | Pelo toque, alvo testa Car (DC de magia): falhando, sente emoção intensa (à sua escolha) por 5 turnos. |
-| 20 | Avatar de Eros | **Feito** (ativação). Por 5 turnos, todos em raio 30 m testam Car (DC de magia): falhando, ficam **Encantados** por você (perdem o Feito a cada turno, admirando). |
+| 10 | Setas que Não Erram | **Gesto**, 1× por combate: os próximos **3 ataques de arco** deste turno acertam sem rolar (sem chance de crítico). |
+| 13 | Tocar Corações | **Feito**, toque: o alvo testa Car (DC de magia). Na falha, por 5 turnos sente a emoção que você escolher: **medo** (fica **Amedrontado** por você), **afeto** (fica **Encantado** por você) ou **tristeza** (desvantagem em ataques). Repete o teste no fim de cada turno dele. |
+| 20 | Avatar de Eros | **Feito** (ativação), 1× por dia. Por 5 turnos, inimigos a até 30 m testam Car (DC de magia) no início de cada turno deles: falhando, ficam **Encantados** por você naquele turno (perdem o Feito, admirando). |
 
 ### Escolhas
 
@@ -1513,9 +1686,9 @@ Todo o resto (heranças 3+, escolhas 3+, magias salvo nv 5, truques salvo Trocad
 | 1 | Flecha Cômica | **Feito** (ataque de arco). 1d4 dano; no acerto, o alvo testa Car (DC de magia) ou fica **Atordoado** (perde o próximo Feito, por vergonha). | 5 PM |
 | 3 | Tiro de Confusão Amorosa | **Feito** (ataque de arco). Alvo testa Int (DC de magia), falhando fica **Confuso por 1 turno** (confunde aliado com inimigo). | 12 PM |
 | 3 | Flecha de Chumbo | **Feito** (ataque de arco). As flechas de chumbo de Eros causam repulsa: no acerto, o alvo testa Car (DC de magia) ou **não consegue se aproximar** de um alvo que você escolher (você ou um aliado) por 2 turnos. | 10 PM |
-| 7 | Flecha do Apaixonamento | **Feito** (ataque de arco). 2 alvos atingidos ficam **Encantados** um pelo outro por 1d6 turnos (Int (DC de magia) para resistir). | 20 PM |
-| 7 | Beijo Soprado | **Feito.** Manda beijo: alvo testa Car (DC de magia), falhando reduz a hostilidade contra você por 2 turnos. | 12 PM |
-| 10 | Flechas em Sequência | **Feito.** No seu turno, atira 3 flechas (cada uma pode ter efeito de Eros diferente). | 25 PM |
+| 7 | Flecha do Apaixonamento | **Feito**, com arco: faça um ataque contra cada um de 2 alvos. Se os dois forem acertados, cada um testa Int (DC de magia); quem falhar fica **Encantado** pelo outro por 1d6 turnos. | 20 PM |
+| 7 | Beijo Soprado | **Feito.** Uma criatura a até 18 m que te veja testa Car (DC de magia); na falha, não te ataca por 2 turnos (pode atacar outros). | 12 PM |
+| 10 | Flechas em Sequência | **Feito**, com arco: faça **3 ataques com arco**. Cada acerto pode usar uma ponta do Traço de Sangue, sem o limite de 1 por turno. Conta como "atacar mais de uma vez" (Jogador 8.2). | 25 PM |
 | 10 | Flecha de Ouro | **Feito** (ataque de arco). As flechas de ouro de Eros causam paixão: no acerto, o alvo testa Car (DC de magia) ou fica **Encantado** por você por 3 turnos. | 20 PM |
 | 15 | Ataque Sentimental | **Feito.** Inimigo testa Car (DC de magia): falhando, fica **Confuso por 3 turnos** (compulsão emocional intensa). | 30 PM |
 
@@ -1553,7 +1726,7 @@ Todo o resto (heranças 3+, escolhas 3+, magias salvo nv 5, truques salvo Trocad
 > Stats idênticos a Eros (2d8 PV · +2 Car, +1 Des · PM = Car × nível) · Resist: Car
 > **Conceito:** amor cruel, revelação dolorosa, força confissões, amor como ferimento real. No cânone de Heróis do Olimpo, Cupido aparece como uma figura assustadora que força Nico a confessar uma verdade dolorosa.
 
-*O amor, na sua mão, tem dente. Filhos de Cupido arrancam a verdade que dói, expõem o segredo guardado e forçam confissões que mudam vidas — para o bem ou para a ruína. No cânone, Cupido obrigou Nico a encarar o que ele mais temia dizer. Esse é o seu dom e o seu peso: a beleza que machuca, porque a verdade quase sempre machuca.*
+*Quem encontrou Cupido em A Casa de Hades não viu nenhum bebê de fralda. Nico di Angelo o enfrentou nas ruínas de Salona e foi obrigado a dizer em voz alta o que mais escondia. Os filhos de Cupido herdam esse lado do deus: o amor que arranca confissões e deixa a pessoa exposta.*
 
 ### Variantes (mais expressivas que outros pares, por causa da diferenciação narrativa)
 
@@ -1572,15 +1745,27 @@ Tudo o resto é igual à ficha de Eros.
 ### Recuperação temática
 - Igual a Eros: em jardim de flores, festa romântica, ou momento de afeto verdadeiro. (O sabor cruel de Cupido é RP; o que restaura é o mesmo afeto.)
 
+---
+
 ## Terminus (romano único — sem par grego)
 > 2d6 PV · +3 Int · PM = Int × nível · Resist: For
 > **Conceito:** limites, fronteiras, marcos territoriais, barreiras mágicas, contratos sagrados, formalidades, regras escritas.
 
-*Até aqui, e nem um passo além. Filhos de Terminus traçam limites que o mundo respeita: fronteiras, contratos, regras que viram parede. Você é teimoso como um marco de pedra — e tão imóvel quanto. Numa Roma obcecada por ordem, o deus que diz "esta é a linha" não é o mais poderoso. É o mais incontornável.*
+*Terminus é o deus das fronteiras e o guardião de Nova Roma: uma estátua sem braços que confere se ninguém entra armado na cidade e reclama de qualquer um que ande fora da linha. Os filhos dele herdam a teimosia e a mania de regras. Contratos se cumprem ao pé da letra, limites se respeitam e, quando eles riscam uma linha no chão, quase ninguém consegue passar.*
 > **No cânone Heróis do Olimpo:** aparece como estátua animada protegendo Nova Roma — meticuloso, formal, obcecado por regras.
 
 ### Compulsão divina (RP forçado)
 Todos os filhos de Terminus carregam **compulsão por regras formais**: contratos devem ser cumpridos ao pé da letra, limites territoriais respeitados, formalidades nunca ignoradas. Quebrar essa compulsão deliberadamente custa **2d6 PM por infração**.
+
+### Traço de Sangue — Marcos
+
+Onde você põe um marco, começa uma fronteira.
+
+- **Ganhar:** **Gesto**, 1× por turno: você finca um **Marco** (uma pedrinha, um prego, um traço de giz) num espaço a até 9 m.
+- **Máximo:** BDP Marcos ao mesmo tempo. Somem no fim do combate, ou quando você finca um novo além do máximo (o mais antigo some).
+- **Efeito:**
+  - Você e os aliados **adjacentes a um Marco** ganham **+1 AC**.
+  - A linha reta entre dois Marcos seus a até 9 m um do outro é uma **fronteira**. Um inimigo que tenta cruzá-la testa Int (DC de magia); na falha, sofre **1d6** e o Deslocamento dele acaba ali. Cada inimigo testa 1× por turno.
 
 ### Heranças
 
@@ -1589,8 +1774,8 @@ Todos os filhos de Terminus carregam **compulsão por regras formais**: contrato
 | 1 | Sentido do Limite | Sempre sabe onde estão fronteiras (territoriais, mágicas, contratuais) em raio 50 m. |
 | 3 | Leitura de Contrato | Pelo toque em documento escrito, sabe todas as cláusulas, brechas e violações. |
 | 5 | Imunidade a Invasão | Imune a teleporte/passagem hostil em raio 5 m ao seu redor (atacante testa Int (DC de magia) ou fica preso na borda). |
-| 7 | Barreira Inerente | A 1 m de você existe barreira invisível que **bloqueia projéteis pequenos** (dano cortado pela metade). |
-| 10 | Marco Vivo | **Feito** (ativação). Planta o pé no chão e torna-se imóvel mas **indestrutível** (imune a dano) por 2 turnos. 1× por encontro. |
+| 7 | Barreira Inerente | Ataques à distância com armas (flechas, balas, dardos, pedras) causam **metade do dano** em você. |
+| 10 | Marco Vivo | **Feito** (ativação), 1× por combate: você planta os pés no chão e fica imóvel e **imune a dano** por 2 turnos (ainda pode usar Gestos). |
 | 13 | Decreto Territorial | **Feito.** Em terra que você possa reivindicar (até 100 m²), declara **1 regra** curta e proibitiva ("ninguém cruza esta linha", "ninguém saca armas aqui"): inimigos que entrarem testam Int (DC de magia); falhando, obedecem por 10 minutos. Nenhuma regra pode mandar alguém se ferir. 1× por descanso longo. |
 | 20 | Avatar de Terminus | **Feito** (ativação). Vira estátua viva de mármore: **+10 AC, −5 Des, imune a magia mental, imune a empurrão**. Por 5 turnos. 1× por dia. |
 
@@ -1604,7 +1789,7 @@ Todos os filhos de Terminus carregam **compulsão por regras formais**: contrato
 | 3 | Marca de Limite | **Feito.** Cria marco invisível no chão (raio 5 m): inimigos que o atravessam testam Int (DC de magia) ou sofrem **1d8 dano**. Dura 10 min. | 12 PM |
 | 7 | Selo de Contrato | Em documento escrito (fora de combate), sela contrato: violações custam **1d6 PV por infração** ao violador. Permanente até o contrato terminar. | 25 PM |
 | 7 | Parede Burocrática | **Feito.** Conjura parede de pergaminho/leis (3×3 m) que bloqueia movimento por 5 turnos. | 18 PM |
-| 10 | Decreto de Imobilidade | **Feito.** Alvo testa Int (DC de magia), falhando fica **Imobilizado** por 2 turnos (não se move, mas age e ataca). 1× por encontro. | 25 PM |
+| 10 | Decreto de Imobilidade | **Feito**, 1× por combate. Uma criatura a até 18 m testa Int (DC de magia); na falha, fica **Imobilizada** por 2 turnos (não se move, mas age e ataca). | 25 PM |
 | 10 | Pedra Fundamental | Quando você não se move no seu turno, você e os aliados adjacentes ganham **+1 AC** até o início do seu próximo turno. | passivo |
 | 15 | Fronteira Selada | **Feito.** Cria área (raio 10 m): inimigos **não podem entrar nem sair** por 3 turnos. Aliados livres. | 35 PM |
 

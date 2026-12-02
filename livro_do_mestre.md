@@ -6,9 +6,9 @@
 
 *Então você quer mestrar o mundo que está tentando matar todo mundo. Respeito.*
 
-*Seu trabalho não é ser justo — é ser **verdadeiro**. Os monstros mordem pra valer, as profecias se cumprem do jeito mais cruel possível, e os deuses quase nunca aparecem na hora que deviam. Mas no meio do perigo tem o riso, a amizade improvável e aquele momento em que um bando de adolescentes faz algo impossível. É isso que você está protegendo.*
+*Você não precisa ser bonzinho com os jogadores, precisa ser coerente. Os monstros mordem pra valer, as profecias se cumprem do jeito mais cruel possível e os deuses quase nunca aparecem na hora em que deviam. Mas no meio do perigo também tem riso, amizades improváveis e aquele momento em que um bando de adolescentes faz algo impossível.*
 
-*Este livro é sua caixa de ferramentas: monstros para soltar, tesouros para recompensar e uma profecia para assombrar a mesa inteira. Use com a leveza do Rick e a mão firme das Moiras. E lembre: matar um PJ na hora certa dói mais — e vale mais — do que mil vitórias fáceis.*
+*Este livro reúne monstros para soltar, tesouros para recompensar e o que você precisa para escrever uma profecia que assombre a mesa. Use com a leveza do Rick e a mão firme das Moiras. Uma morte de PJ na hora certa a mesa vai lembrar por anos.*
 
 ---
 
@@ -66,32 +66,39 @@ Dicas curtas para conduzir uma campanha de RPG Mitos:
 ### 2.1. Como ler uma ficha
 
 ```
-### [Nome]
-> Categoria · Tier · Origem mitológica
+#### [Nome]
+> Categoria · Tamanho · Tier · Origem
 > Resumo curto
 
-**Stats:** PV X | AC X | Iniciativa +X | XP por morte: X
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
 
-**Atributos:** For X (+X), Des X (+X), Int X (+X), Car X (+X)
-
-**Ataques:** descrição com dano
-
-**Habilidades especiais:** imunidades, resistências, capacidades únicas
-
-**Comportamento:** como age, fraquezas táticas
-
-**Suvenires (1d20):** tabela de itens que pode dropar
+**Atributos:** For · Des · Int · Car
+**Resistência:** bônus de cada atributo nos testes de resistência
+**No turno:** quantos ataques o monstro faz e quais
+**Ataques:** nome: dano (e efeito no acerto)
+**Habilidades especiais:** imunidades, resistências, poderes
+**Comportamento:** como luta e quando foge
+**Suvenires (1d20):** o que pode deixar
 ```
+
+- **Ataque** é o bônus de todas as rolagens de ataque do monstro: d20 + Ataque contra a AC do herói. Ele vem do Tier (2.2) e já inclui atributo e treino; é o equivalente ao BDP de um herói. Não some o modificador de atributo.
+- **DC** é a dificuldade de tudo o que o monstro obriga o herói a testar (veneno, olhar, canto, agarrão, derrubar): **8 + Ataque**. Quando o texto da ficha cita "For DC 14", o número já é esse. Quatro fichas têm DCs próprias, de propósito: Leão da Neméia, Atlas, Cronos e Caríbdis.
+- **Resistência** é o que o monstro soma quando testa contra a DC de um herói: modificador do atributo + bônus de resistência do Tier.
+- **Deslocamento** funciona como o dos heróis (9 m por turno). "Voo", "nado" e "escalada" são outros modos de movimento; "não anda" quer dizer que só tem aquele modo.
+- **No turno:** o monstro usa o Feito para fazer os ataques dessa linha, além do Deslocamento. Ele também tem 1 Reflexo por rodada, que normalmente gasta em **Bote** (um ataque da lista contra quem sai do alcance dele), e usa Gestos quando a ficha disser. Monstros não têm Rompante.
+- **Ataques sem alcance escrito são corpo a corpo:** 1,5 m para criaturas Pequenas e Médias, 3 m para Grandes e 4,5 m para Enormes ou maiores. O número depois dos dados já é o modificador de atributo. O tipo de dano segue o nome (mordida, presa e ferrão: perfurante; garra e lâmina: cortante; soco, cauda, chifrada e pisão: contundente), a não ser que a ficha diga outro.
+- **Ataques que pedem teste** (Olhar, Canto, Sopro, Cuspe em cone) não rolam ataque: cada alvo testa contra a DC. "1× a cada 2 turnos" quer dizer que, depois de usar, o monstro passa o turno seguinte sem aquele ataque.
+- **Tamanho:** Pequeno e Médio ocupam 1,5 m; Grande, 3 m; Enorme, 4,5 m; Imenso, 6 m ou mais; Colossal é do tamanho de um prédio. Agarrar só funciona contra criaturas até uma categoria acima da sua (Jogador 6.3.1).
 
 ### 2.2. Sistema de Tier
 Cada monstro tem um **Tier de desafio** que indica o nível de personagem para o qual é apropriado:
 
-| Tier | Faixa de nível | Descrição | XP de referência | Bônus de ataque | Bônus de resistência |
-|---|---|---|---|---|---|
-| 1 | nv 1-5 | Encontros básicos, treino, escaramuças | 15–40 | +4 | +2 |
-| 2 | nv 6-10 | Desafios médios, missões importantes | 40–90 | +6 | +3 |
-| 3 | nv 11-15 | Bosses de missão, eventos grandes | 90–200 | +8 | +4 |
-| 4 | nv 16-20 | Lendários, finais de campanha | 250–600 | +10 | +5 |
+| Tier | Faixa de nível | Descrição | XP de referência | Bônus de ataque | Bônus de resistência | DC |
+|---|---|---|---|---|---|---|
+| 1 | nv 1-5 | Encontros básicos, treino, escaramuças | 15–40 | +4 | +2 | 12 |
+| 2 | nv 6-10 | Desafios médios, missões importantes | 40–90 | +6 | +3 | 14 |
+| 3 | nv 11-15 | Bosses de missão, eventos grandes | 90–200 | +8 | +4 | 16 |
+| 4 | nv 16-20 | Lendários, finais de campanha | 250–600 | +10 | +5 | 18 |
 
 > **Como o monstro rola.** **Ataque:** d20 + **bônus de ataque do Tier** contra a AC do herói (o bônus já embute atributo e treino — não some o mod). **Resistência:** d20 + **mod do atributo** + **bônus de resistência do Tier** contra a DC do herói. Modificadores da ficha ("+2 no acerto em matilha", variante Alfa) somam por cima. Criaturas sem Tier (Hipocampo, Pégaso, Ophiotaurus) usam Tier 1; antagonistas humanos usam o Tier da faixa do grupo.
 
@@ -152,16 +159,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 ### Tier 1 — Monstros básicos (nv 1-5)
 
 #### Cão Infernal
-> Besta sombria · Tier 1 · Origem grega
+> Besta sombria · Grande · Tier 1 · Origem grega
 > *Um rottweiler do tamanho de um caminhão, feito de sombra e ódio, que adora aparecer do nada — de noite, calado, já em cima de você. Nem todo cão infernal é inimigo, mas aposte que sim até provarem o contrário.*
 
-**Stats:** PV 29 | AC 10 | Iniciativa +2 | XP: 20
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 29 | 10 | 15 m | +2 | **+4** | **12** | 20 |
 
-**Atributos:** For 12 (+1), Des 14 (+2), Int 9 (−1), Car 10 (0)
+**Atributos:** For 12 (+1) · Des 14 (+2) · Int 9 (−1) · Car 10 (0)
+
+**Resistência:** For +3, Des +4, Int +1, Car +2
+
+**No turno:** 1 ataque: Mordida **ou** Garras.
 
 **Ataques:**
-- Mordida: 3d4 + mdf
-- Garras: 2d4 + mdd
+- **Mordida:** 3d4 + 1
+- **Garras:** 2d4 + 2
 
 **Habilidades especiais:** Visão noturna perfeita. Pode "saltar das sombras" como Gesto (próximo ataque com vantagem se em ambiente escuro).
 
@@ -175,16 +188,23 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 19 | Garra (1d4: adaga +2 dano contra criaturas das trevas) |
 
 #### Karpoi
-> Espírito do grão · Tier 1 · Origem grega
+> Espírito do grão · Pequeno · Tier 1 · Origem grega
 > *Parecem cupidos fofinhos feitos de trigo — até abrirem a boca cheia de dentes. Servem Demeter, mas em bando e com fome viram um problema rural surpreendentemente sério.*
 
-**Stats:** PV 23 | AC 8 | Iniciativa +2 | XP: 20
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 23 | 8 | 9 m | +2 | **+4** | **12** | 20 |
 
-**Atributos:** For 11 (0), Des 15 (+2), Int 8 (−1), Car 8 (−1)
+**Atributos:** For 11 (0) · Des 15 (+2) · Int 8 (−1) · Car 8 (−1)
 
-**Ataques:** Arranhão: 2d4 + mdd
+**Resistência:** For +2, Des +4, Int +1, Car +1
 
-**Habilidades especiais:** Pode se "dissolver" em grãos: imune a dano direto por 1 turno (1× por encontro). Foge da luz solar direta (testa Car DC 14 ou foge).
+**No turno:** 1 ataque: Arranhão.
+
+**Ataques:**
+- **Arranhão:** 2d4 + 2
+
+**Habilidades especiais:** Pode se "dissolver" em grãos: imune a dano direto por 1 turno (1× por encontro). Foge da luz solar direta (testa Car DC 12 ou foge).
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -192,18 +212,24 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 10 | Semente (fruto curativo: ao comer, cura 1d6 PV) |
 
 #### Cabras Carnívoras
-> Besta corrupta · Tier 1 · Origem cretense
-> *Sim, cabras. Não, não é piada. Vêm em manada, comem carne e são teimosas como só cabra sabe ser. Uma sozinha é ridícula; em bando, é um problema com chifres.*
+> Besta corrupta · Médio · Tier 1 · Origem cretense
+> *Cabras que comem carne e andam em bando. Uma sozinha chega a ser engraçada; seis cercando você no meio de um pasto, nem tanto.*
 
-**Stats:** PV 17 | AC 8 | Iniciativa +1 | XP: 15
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 17 | 8 | 12 m | +1 | **+4** | **12** | 15 |
 
-**Atributos:** For 10 (0), Des 12 (+1), Int 6 (−2), Car 8 (−1)
+**Atributos:** For 10 (0) · Des 12 (+1) · Int 6 (−2) · Car 8 (−1)
+
+**Resistência:** For +2, Des +3, Int +0, Car +1
+
+**No turno:** 1 ataque: Chifrada **ou** Mordida.
 
 **Ataques:**
-- Chifrada: 3d6 + mdf
-- Mordida: 3d4 + mdd
+- **Chifrada:** 3d6
+- **Mordida:** 3d4 + 1
 
-**Habilidades especiais:** **Em manada:** +2 dano se há 3 ou mais cabras vivas a 3 m. Carrega doença leve (For DC 10 ou ganha 1 nível de exaustão).
+**Habilidades especiais:** **Em manada:** +2 dano se há 3 ou mais cabras vivas a 3 m. Carrega doença leve (For DC 12 ou ganha 1 nível de exaustão).
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -212,16 +238,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 15 | Pele (jaqueta +1 AC) |
 
 #### Zumbis Armados
-> Morto-vivo · Tier 1 · Origem helênica
+> Morto-vivo · Médio · Tier 1 · Origem helênica
 > *Soldados mortos há séculos, ainda em formação, ainda empunhando a lâmina enferrujada com que morreram. Não sentem dor, não sentem medo e não param — até alguém decapitá-los ou tacar fogo. Recomendo o fogo.*
 
-**Stats:** PV 34 | AC 8 | Iniciativa +1 | XP: 28
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 34 | 8 | 6 m | +1 | **+4** | **12** | 28 |
 
-**Atributos:** For 10 (0), Des 12 (+1), Int 4 (−3), Car 4 (−3)
+**Atributos:** For 10 (0) · Des 12 (+1) · Int 4 (−3) · Car 4 (−3)
+
+**Resistência:** For +2, Des +3, Int −1, Car −1
+
+**No turno:** 1 ataque: Espada antiga **ou** Soco podre.
 
 **Ataques:**
-- Espada antiga: 3d6 + mdf
-- Soco podre: 2d4 + 1d4 dano de doença
+- **Espada antiga:** 3d6
+- **Soco podre:** 2d4 + 1d4 dano de doença
 
 **Habilidades especiais:** **Imune** a charme, medo, paralisia, sono. **Vulnerável a fogo** (+50% dano de fogo). Não morre até ser decapitado ou queimado.
 
@@ -232,18 +264,24 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 10 | Espada antiga (espada comum, sem bônus) |
 
 #### Venti
-> Espírito do vento · Tier 1 · Origem itálica
+> Espírito do vento · Médio · Tier 1 · Origem itálica
 > *Rajadas de vento com atitude. Voam, cortam e somem antes de você revidar. Empurrar não adianta (são feitos de ar), mas fogo resolve — eles odeiam fogo.*
 
-**Stats:** PV 33 | AC 10 (em voo: 13) | Iniciativa +3 | XP: 20
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 33 | 10 (em voo: 13) | voo 12 m (não anda) | +3 | **+4** | **12** | 20 |
 
-**Atributos:** For 10 (0), Des 16 (+3), Int 12 (+1), Car 10 (0)
+**Atributos:** For 10 (0) · Des 16 (+3) · Int 12 (+1) · Car 10 (0)
+
+**Resistência:** For +2, Des +5, Int +3, Car +2
+
+**No turno:** 1 ataque: Rajada de Ar **ou** Voo Cortante.
 
 **Ataques:**
-- Rajada de Ar: 2d6 + mdd (alcance 5 m)
-- Voo Cortante: 3d4 + mdd
+- **Rajada de Ar:** 2d6 + 3 (alcance 5 m)
+- **Voo Cortante:** 3d4 + 3
 
-**Habilidades especiais:** Voa naturalmente (12 m/turno). **Imune a empurrão e derrubada** (etéreo). **Vulnerável a fogo** (+50% dano).
+**Habilidades especiais:** Voa naturalmente. **Imune a empurrão e derrubada** (etéreo). **Vulnerável a fogo** (+50% dano).
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -251,16 +289,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 5 | "Pó de Vento" (frasco — pode ser usado 1× para criar pequeno redemoinho) |
 
 #### Pássaro de Estinfália
-> Ave gigante · Tier 1 · Origem grega
-> *Pombos de metal com penas que eles atiram em você como facas. Um é só irritante; um bando é uma chuva de lâminas. Hércules os espantou com barulho — guarde a dica.*
+> Ave gigante · Pequeno · Tier 1 · Origem grega
+> *Aves de bico e penas de bronze que atiram as penas como facas e quase sempre aparecem em bando. Héracles as espantou com barulho, e barulho alto ainda funciona.*
 
-**Stats:** PV 18 | AC 12 (em voo: 15) | Iniciativa +3 | XP: 25
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 18 | 12 (em voo: 15) | 6 m, voo 15 m | +3 | **+4** | **12** | 25 |
 
-**Atributos:** For 8 (−1), Des 16 (+3), Int 6 (−2), Car 4 (−3)
+**Atributos:** For 8 (−1) · Des 16 (+3) · Int 6 (−2) · Car 4 (−3)
+
+**Resistência:** For +1, Des +5, Int +0, Car −1
+
+**No turno:** 1 ataque: Bicada **ou** Lança Penas.
 
 **Ataques:**
-- Bicada: 2d4 + mdd
-- Lança Penas: 2d6 + 1d4 sangramento (alcance 30 m)
+- **Bicada:** 2d4 + 3
+- **Lança Penas:** 2d6 + 1d4 sangramento (alcance 30 m)
 
 **Habilidades especiais:** Voa (15 m/turno). **Em bando:** +2 dano se 5+ presentes. Penas atiradas causam sangramento (1d4 dano/turno por 2 turnos).
 
@@ -272,16 +316,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 10 | Garra (troféu) |
 
 #### Telequine
-> Forjador marinho · Tier 1 · Origem grega
-> *Forjadores das profundezas, espertos e mal-intencionados, que fabricam armas no meio da própria briga. Servem aos deuses errados pelos motivos errados. Subestime a inteligência deles e saia em desvantagem.*
+> Forjador marinho · Médio · Tier 1 · Origem grega
+> *Criaturas do mar com corpo de foca e cara de cachorro, que forjavam metal antes de Hefesto e nunca perdoaram os deuses. Espertos e rancorosos, fabricam armas no meio da briga. No cânone, trabalharam para Cronos nas forjas do Monte Santa Helena.*
 
-**Stats:** PV 38 | AC 11 | Iniciativa +2 | XP: 20
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 38 | 11 | 9 m, nado 12 m | +2 | **+4** | **12** | 20 |
 
-**Atributos:** For 12 (+1), Des 15 (+2), Int 12 (+1), Car 8 (−1)
+**Atributos:** For 12 (+1) · Des 15 (+2) · Int 12 (+1) · Car 8 (−1)
 
-**Ataques:** 2 ataques por turno:
-- Soco metálico: 2d4 + mdf
-- Forjar Lâmina (cria pequena lâmina e arremessa): 2d6 (alcance 10 m)
+**Resistência:** For +3, Des +4, Int +3, Car +1
+
+**No turno:** 2 ataques, em qualquer combinação de Soco metálico e Forjar Lâmina.
+
+**Ataques:**
+- **Soco metálico:** 2d4 + 1
+- **Forjar Lâmina (cria pequena lâmina e arremessa):** 2d6 (alcance 10 m)
 
 **Habilidades especiais:** Fala. Pode forjar pequenos itens mágicos rapidamente em batalha (mestre arbitra). Resistência a fogo.
 
@@ -292,16 +342,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 15 | Pele endurecida (couro reforçado +3 AC) |
 
 #### Catoblepas
-> Besta venenosa · Tier 1 · Origem helênica
-> *Lenta, feia e absolutamente letal. Não pelo corpo — pelo bafo venenoso e pelo olhar que te congela de pavor. A boa notícia: dá pra correr. A má: ela tem um cone de veneno com o seu nome.*
+> Besta venenosa · Grande · Tier 1 · Origem helênica
+> *Um bicho lento e feio, com uma cabeça pesada demais para o pescoço. O perigo está no bafo venenoso e no olhar que paralisa de medo. Dá para fugir, desde que ninguém fique parado na frente dele.*
 
-**Stats:** PV 29 | AC 11 | Iniciativa +0 | XP: 20
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 29 | 11 | 6 m | +0 | **+4** | **12** | 20 |
 
-**Atributos:** For 12 (+1), Des 10 (0), Int 8 (−1), Car 8 (−1)
+**Atributos:** For 12 (+1) · Des 10 (0) · Int 8 (−1) · Car 8 (−1)
+
+**Resistência:** For +3, Des +2, Int +1, Car +1
+
+**No turno:** 1 ataque: Chifre, **ou** Sopro Venenoso no lugar dele. Olhar Mortífero é um Gesto.
 
 **Ataques:**
-- Sopro Venenoso (cone 3 m): 4d4 + For DC 12 ou doente (−2 em testes por 24h)
-- Chifre: 2d6 + mdf
+- **Sopro Venenoso (cone 3 m):** 4d4 + For DC 12 ou doente (−2 em testes por 24h)
+- **Chifre:** 2d6 + 1
 
 **Habilidades especiais:** **Olhar Mortífero:** 1× por encontro, força 1 alvo a testar Car DC 12 ou ficar **Atordoado** por 1 turno (paralisado de terror).
 
@@ -312,16 +368,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 15 | Pele (touca +1 AC contra venenos) |
 
 #### Harpia
-> Ave humanoide · Tier 1 · Origem grega
+> Ave humanoide · Médio · Tier 1 · Origem grega
 > *Mulheres-aves rápidas, barulhentas e de mãos leves — voam, arranham e somem com o que era seu antes de você gritar. Cuide da mochila. E da cabeça.*
 
-**Stats:** PV 32 | AC 12 (em voo: 15) | Iniciativa +3 | XP: 35
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 32 | 12 (em voo: 15) | 6 m, voo 15 m | +3 | **+4** | **12** | 35 |
 
-**Atributos:** For 10 (0), Des 16 (+3), Int 12 (+1), Car 14 (+2)
+**Atributos:** For 10 (0) · Des 16 (+3) · Int 12 (+1) · Car 14 (+2)
+
+**Resistência:** For +2, Des +5, Int +3, Car +4
+
+**No turno:** 1 ataque: Garras, **ou** Voo de Captura no lugar dele.
 
 **Ataques:**
-- Garras: 2d6 + mdd
-- Voo de Captura: pode pegar alvo de 1 m raio e levantar até 10 m no ar (For DC 14 do alvo para resistir)
+- **Garras:** 2d6 + 3
+- **Voo de Captura:** pode pegar alvo de 1 m raio e levantar até 10 m no ar (For DC 12 do alvo para resistir)
 
 **Habilidades especiais:** Voa (15 m/turno). **Roubar:** pega 1 item pequeno do alvo automaticamente em sucesso de ataque. **Vulnerável a fogo.**
 
@@ -332,32 +394,44 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 15 | Garra (anel +2 Des) |
 
 #### Hipocampo
-> Cavalo-marinho mítico · Tier 1 · Origem grega
+> Cavalo-marinho mítico · Grande · Tier 1 · Origem grega
 > *Cavalo na frente, peixe atrás, e leal a quem cheira a maresia. Filho de Poseidon ganha carona; o resto, no máximo, um olhar desconfiado. Raramente briga — mas pisoteia muito bem quando precisa.*
 
-**Stats:** PV 30 | AC 12 (em água: 14) | Iniciativa +2 | XP: — (raramente combate)
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 30 | 12 (em água: 14) | 3 m, nado 24 m | +2 | **+4** | **12** | — (raramente combate) |
 
-**Atributos:** For 14 (+2), Des 14 (+2), Int 10 (0), Car 12 (+1)
+**Atributos:** For 14 (+2) · Des 14 (+2) · Int 10 (0) · Car 12 (+1)
+
+**Resistência:** For +4, Des +4, Int +2, Car +3
+
+**No turno:** 1 ataque: Pisotear **ou** Mordida.
 
 **Ataques:**
-- Pisotear: 2d6 + mdf
-- Mordida: 1d8
+- **Pisotear:** 2d6 + 2
+- **Mordida:** 1d8
 
-**Habilidades especiais:** Aquático (90 m/turno na água). Pode carregar 2 pessoas. Obedece filhos de Poseidon/Netuno.
+**Habilidades especiais:** Aquático. Em viagem, cobre até 90 m por turno na água. Pode carregar 2 pessoas. Obedece filhos de Poseidon/Netuno.
 
 **Suvenires:** Aliado natural — normalmente sem drops. Se hostil (raro), 1d20=15: escama (talismã, vantagem em testes aquáticos por 1 dia, 1 uso).
 
 #### Lobo de Lupa
-> Besta selvagem · Tier 1 · Origem romana
-> *A matilha de Lupa não ataca para matar — ataca para testar. Caçam em grupo, leem a sua coragem num farejar e recuam diante de covardes. Prove o seu valor, e talvez você ganhe respeito em vez de mordidas.*
+> Besta selvagem · Médio · Tier 1 · Origem romana
+> *Os lobos de Lupa testam quem chega ao Acampamento Júpiter. Caçam em grupo, farejam o medo de longe e costumam poupar quem os enfrenta de cabeça erguida. Quem foge vira presa.*
 
-**Stats:** PV 22 | AC 13 | Iniciativa +3 | XP: 18
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 22 | 13 | 15 m | +3 | **+4** | **12** | 18 |
 
-**Atributos:** For 13 (+1), Des 16 (+3), Int 8 (−1), Car 10 (0)
+**Atributos:** For 13 (+1) · Des 16 (+3) · Int 8 (−1) · Car 10 (0)
+
+**Resistência:** For +3, Des +5, Int +1, Car +2
+
+**No turno:** 1 ataque: Mordida, **ou** Bote no lugar dela se andou 4 m em linha reta neste turno.
 
 **Ataques:**
-- Mordida: 2d6 + mdf
-- Bote (após mover 4 m): 2d4 + mdf; alvo testa For DC 12 ou cai no chão
+- **Mordida:** 2d6 + 1
+- **Bote (após mover 4 m):** 2d4 + 1; alvo testa For DC 12 ou cai no chão
 
 **Habilidades especiais:** **Em matilha:** +2 no acerto se houver outro lobo a 3 m do alvo. Faro aguçado (vantagem em rastreio). Poupa quem demonstra valor (decisão do Mestre).
 
@@ -371,16 +445,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 ### Tier 2 — Monstros médios (nv 6-10)
 
 #### Dracaenae
-> Mulher-serpente · Tier 2 · Origem grega
+> Mulher-serpente · Médio · Tier 2 · Origem grega
 > *Da cintura para cima, guerreira; da cintura para baixo, duas caudas de serpente e zero paciência. Inteligentes, organizadas e quase sempre em maior número — o tipo de inimigo que monta a emboscada e ainda critica a sua postura de luta.*
 
-**Stats:** PV 53 | AC 13 | Iniciativa +2 | XP: 30
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 53 | 13 | 9 m | +2 | **+6** | **14** | 30 |
 
-**Atributos:** For 12 (+1), Des 14 (+2), Int 12 (+1), Car 8 (−1)
+**Atributos:** For 12 (+1) · Des 14 (+2) · Int 12 (+1) · Car 8 (−1)
 
-**Ataques:** 2 ataques por turno:
-- Mordida Venenosa: 2d6 + 1d4 veneno
-- Cauda Esmagadora: 2d6 + mdf
+**Resistência:** For +4, Des +5, Int +4, Car +2
+
+**No turno:** 2 ataques: Mordida Venenosa e Cauda Esmagadora.
+
+**Ataques:**
+- **Mordida Venenosa:** 2d6 + 1d4 veneno
+- **Cauda Esmagadora:** 2d6 + 1
 
 **Habilidades especiais:** Pele de cobra (+2 AC inerente, já incluso). **Imune a paralisia.** Veneno: For DC 14 ou 1d4 dano/turno por 3 turnos.
 
@@ -391,16 +471,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 7, 15 | Pele (1d2: cinto ou bota +2 Des) |
 
 #### Empousai
-> Vampira encantadora · Tier 2 · Origem grega
-> *A pegadinha cruel do submundo: aparece como a pessoa mais linda da festa, sorri, te encanta — e aí você repara na perna de bronze e na perna de jumento. Quando notou, já virou o jantar. Vampira por dentro, golpista por fora.*
+> Vampira encantadora · Médio · Tier 2 · Origem grega
+> *Aparecem como a pessoa mais bonita da festa, sorriem e puxam conversa. Quando você repara na perna de bronze e na perna de jumento, já é tarde. Servem a Hécate, bebem sangue e têm uma preferência especial por semideuses.*
 
-**Stats:** PV 54 | AC 13 | Iniciativa +4 | XP: 80
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 54 | 13 | 12 m | +4 | **+6** | **14** | 80 |
 
-**Atributos:** For 13 (+1), Des 18 (+4), Int 15 (+2), Car 9 (−1 / +3 quando transformada)
+**Atributos:** For 13 (+1) · Des 18 (+4) · Int 15 (+2) · Car 9 (−1 / +3 quando transformada)
 
-**Ataques:** 2 ataques por turno:
-- Garras: 2d6 + mdd
-- Mordida: 1d8 + 1d4 sangue
+**Resistência:** For +4, Des +7, Int +5, Car +2
+
+**No turno:** 2 ataques: Garras e Mordida. A sedução da Forma de Mulher Bela substitui os dois.
+
+**Ataques:**
+- **Garras:** 2d6 + 4
+- **Mordida:** 1d8 + 1d4 sangue
 
 **Habilidades especiais:** **Forma de Mulher Bela:** pode se transformar (Car vira +3); seduz alvos (Car DC 14 ou ficam **Encantados** e **Atordoados** por 1 turno).
 
@@ -412,18 +498,24 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 15 | Presa (1d6: brinco +3 Car). Podem cair 2 presas. |
 
 #### Ciclopes
-> Gigante de um olho · Tier 2 · Origem grega
-> *Forte feito um trator e burro na mesma medida. Tem um ponto fraco gigante bem no meio da cara — literalmente, um olho só. Acerte ali e o problema acabou; erre, e ele te arremessa uma pedra de 30 quilos.*
+> Gigante de um olho · Grande · Tier 2 · Origem grega
+> *Gigantes de um olho só, fortes o bastante para arremessar um carro. Os selvagens comem gente e são fáceis de enganar; os civilizados forjam armas para os deuses, como Tyson, meio-irmão de Percy. Os que aparecem na estrada costumam ser do primeiro tipo.*
 
-**Stats:** PV 48 | AC 13 | Iniciativa +2 | XP: 30
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 48 | 13 | 9 m | +2 | **+6** | **14** | 30 |
 
-**Atributos:** For 16 (+3), Des 14 (+2), Int 11 (0), Car 9 (−1)
+**Atributos:** For 16 (+3) · Des 14 (+2) · Int 11 (0) · Car 9 (−1)
 
-**Ataques:** 2 ataques por turno:
-- Soco Bruto: 3d8 + mdf
-- Arremesso de Pedra: 2d6 + mdf (alcance 20 m)
+**Resistência:** For +6, Des +5, Int +3, Car +2
 
-**Habilidades especiais:** **Olho único vulnerável:** ataques com Des DC 15 contra o olho causam **+5 dano + crítico automático**. Pode lançar pedras de até 30 kg.
+**No turno:** 2 ataques, em qualquer combinação de Soco Bruto e Arremesso de Pedra.
+
+**Ataques:**
+- **Soco Bruto:** 3d8 + 3
+- **Arremesso de Pedra:** 2d6 + 3 (alcance 20 m)
+
+**Habilidades especiais:** **Olho único vulnerável:** ataques com Des DC 14 contra o olho causam **+5 dano + crítico automático**. Pode lançar pedras de até 30 kg.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -431,16 +523,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 5 | Pele (1d6: jaqueta +1 For) |
 
 #### Lestrigões
-> Canibal gigante · Tier 2 · Origem grega
-> *Gigantes canibais que olham para você e pensam "almoço". Não têm sutileza, plano ou modos à mesa — só fome e braços enormes. Resistem ao fogo, então deixe os filhos de Hefesto na reserva.*
+> Canibal gigante · Grande · Tier 2 · Origem grega
+> *Gigantes canibais do norte, enormes e sempre com fome. Em O Mar de Monstros, eles se disfarçaram de alunos numa aula de educação física e jogaram queimada com bolas de bronze em chamas, então fogo não os incomoda muito.*
 
-**Stats:** PV 42 | AC 12 | Iniciativa +2 | XP: 35
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 42 | 12 | 9 m | +2 | **+6** | **14** | 35 |
 
-**Atributos:** For 15 (+2), Des 14 (+2), Int 8 (−1), Car 6 (−2)
+**Atributos:** For 15 (+2) · Des 14 (+2) · Int 8 (−1) · Car 6 (−2)
+
+**Resistência:** For +5, Des +5, Int +2, Car +1
+
+**No turno:** 2 ataques: Mordida e Soco de Pedra.
 
 **Ataques:**
-- Mordida: 3d6 + mdf
-- Soco de Pedra: 2d8 + mdf
+- **Mordida:** 3d6 + 2
+- **Soco de Pedra:** 2d8 + 2
 
 **Habilidades especiais:** **Resistência a fogo** (metade do dano). **Imune a frio.**
 
@@ -450,16 +548,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 5-17 | Pele (1d4: jaqueta com resistência a fogo, metade do dano) |
 
 #### Sereias
-> Encantadora marítima · Tier 2 · Origem grega
-> *O perigo não são as garras — é a voz. O canto faz você caminhar feliz rumo à própria morte, sorrindo o tempo todo. Frágeis de perto, letais de longe. Tampe os ouvidos. Sério: tampe os ouvidos.*
+> Encantadora marítima · Médio · Tier 2 · Origem grega
+> *Mulheres-pássaro que vivem em ilhas e cantam o que cada um mais quer ouvir. Quem escuta segue o canto, feliz, até as pedras. De perto são frágeis; o difícil é chegar perto sem ouvir. Cera nos ouvidos ainda funciona.*
 
-**Stats:** PV 20 | AC 10 | Iniciativa +0 | XP: 60
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 20 | 10 | 3 m, voo 12 m, nado 12 m | +0 | **+6** | **14** | 60 |
 
-**Atributos:** For 8 (−1), Des 10 (0), Int 12 (+1), Car 18 (+4)
+**Atributos:** For 8 (−1) · Des 10 (0) · Int 12 (+1) · Car 18 (+4)
+
+**Resistência:** For +2, Des +3, Int +4, Car +7
+
+**No turno:** Canto Hipnótico **ou** 1 ataque de Garras.
 
 **Ataques:**
-- Garras (fracas): 1d6 + mdd
-- **Canto Hipnótico:** raio 30 m, alvo testa Car DC 15 ou navega/segue até a sereia por 5 turnos
+- **Garras (fracas):** 1d6
+- **Canto Hipnótico:** raio 30 m, alvo testa Car DC 14 ou navega/segue até a sereia por 5 turnos
 
 **Habilidades especiais:** Frágeis em corpo a corpo. Se aproximam, vencem facilmente. **Imune a magias de sono.**
 
@@ -469,32 +573,44 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 5 | Escama (colar +1 Car) |
 
 #### Pegasus
-> Cavalo alado · Tier 2 · Origem grega
+> Cavalo alado · Grande · Tier 2 · Origem grega
 > *Cavalo com asas e bom gosto: só anda com quem merece. Voa rápido, carrega dois e salva o seu dia — se você for o tipo de herói digno de uma carona. Trate com respeito; Pégaso tem memória.*
 
-**Stats:** PV 50 | AC 14 | Iniciativa +3 | XP: — (raramente combate)
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 50 | 14 | 15 m, voo 24 m | +3 | **+6** | **14** | — (raramente combate) |
 
-**Atributos:** For 16 (+3), Des 16 (+3), Int 12 (+1), Car 14 (+2)
+**Atributos:** For 16 (+3) · Des 16 (+3) · Int 12 (+1) · Car 14 (+2)
+
+**Resistência:** For +6, Des +6, Int +4, Car +5
+
+**No turno:** 1 ataque: Pisotear, **ou** Voo de Carga no lugar dele depois de voar 5 m em linha reta.
 
 **Ataques:**
-- Pisotear: 3d6 + mdf
-- Voo de Carga: 4d4 + mdf (após carregada de 5+ m)
+- **Pisotear:** 3d6 + 3
+- **Voo de Carga:** 4d4 + 3 (após carregada de 5+ m)
 
-**Habilidades especiais:** Voa (90 m/turno). Carrega 2 pessoas. Obedece heróis honrados.
+**Habilidades especiais:** Em viagem, voa até 90 m por turno. Carrega 2 pessoas. Obedece heróis honrados.
 
 **Suvenires:** Aliado natural — normalmente sem drops.
 
 #### Touros de Bronze
-> Autômato bélico · Tier 2 · Origem grega
+> Autômato bélico · Grande · Tier 2 · Origem grega
 > *Touros de metal, imunes a fogo, imunes a charme e absolutamente sem senso de humor. Carregam em linha reta como um trem desgovernado — o que, convenientemente, também é o jeito mais fácil de fazê-los errar o alvo. Pense rápido e saia da frente.*
 
-**Stats:** PV 80 | AC 16 | Iniciativa +0 | XP: 90
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 80 | 16 | 12 m | +0 | **+6** | **14** | 90 |
 
-**Atributos:** For 18 (+4), Des 10 (0), Int 6 (−2), Car 8 (−1)
+**Atributos:** For 18 (+4) · Des 10 (0) · Int 6 (−2) · Car 8 (−1)
 
-**Ataques:** 2 ataques por turno:
-- Chifrada: 3d8 + mdf
-- Patada: 2d8 + mdf
+**Resistência:** For +7, Des +3, Int +1, Car +2
+
+**No turno:** 2 ataques: Chifrada e Patada.
+
+**Ataques:**
+- **Chifrada:** 3d8 + 4
+- **Patada:** 2d8 + 4
 
 **Habilidades especiais:** **Imune a fogo** (incluindo fogo grego). **Imune a charme.** **Carga:** se moveu 5 m em linha reta antes do ataque, +1d6 dano.
 
@@ -505,18 +621,24 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 15 | Placa de couro (armadura média +5 AC) |
 
 #### Esfinge
-> Enigmista carnívora · Tier 2 · Origem grega/egípcia
+> Enigmista carnívora · Grande · Tier 2 · Origem grega/egípcia
 > *Antes de te comer, ela faz uma pergunta. Acertou? Você passa. Errou? Vira refeição. É um leão alado com diploma — a única monstra capaz de te matar por você ter ido mal na prova. Estude.*
 
-**Stats:** PV 70 | AC 14 | Iniciativa +2 | XP: 90
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 70 | 14 | 12 m, voo 18 m | +2 | **+6** | **14** | 90 |
 
-**Atributos:** For 14 (+2), Des 14 (+2), Int 18 (+4), Car 14 (+2)
+**Atributos:** For 14 (+2) · Des 14 (+2) · Int 18 (+4) · Car 14 (+2)
 
-**Ataques:** 2 ataques por turno:
-- Garras: 2d8 + mdd
-- Mordida: 3d6 + mdf
+**Resistência:** For +5, Des +5, Int +7, Car +5
 
-**Habilidades especiais:** **Voa.** **Enigma Sagrado:** antes de atacar, faz pergunta enigmática (alvo testa Int DC 15 ou fica **Atordoado** por 1 turno, pensando). Pode ser convencida a deixar passar se respondida corretamente (3 perguntas).
+**No turno:** 2 ataques: Garras e Mordida. O Enigma Sagrado é um Gesto, antes de atacar.
+
+**Ataques:**
+- **Garras:** 2d8 + 2
+- **Mordida:** 3d6 + 2
+
+**Habilidades especiais:** **Voa.** **Enigma Sagrado:** antes de atacar, faz pergunta enigmática (alvo testa Int DC 14 ou fica **Atordoado** por 1 turno, pensando). Pode ser convencida a deixar passar se respondida corretamente (3 perguntas).
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -525,16 +647,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 15 | Garra (espada curta +3 dano) |
 
 #### Grifo
-> Híbrido alado · Tier 2 · Origem grega
+> Híbrido alado · Grande · Tier 2 · Origem grega
 > *Metade águia, metade leão, cem por cento territorial — e com mania de pega-pega por tudo que brilha. Voa rápido, mergulha mais rápido e leva embora o que conseguir agarrar (você incluído). Não acene com nada reluzente.*
 
-**Stats:** PV 58 | AC 14 (em voo: 16) | Iniciativa +3 | XP: 70
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 58 | 14 (em voo: 16) | 9 m, voo 18 m | +3 | **+6** | **14** | 70 |
 
-**Atributos:** For 16 (+3), Des 16 (+3), Int 9 (−1), Car 10 (0)
+**Atributos:** For 16 (+3) · Des 16 (+3) · Int 9 (−1) · Car 10 (0)
 
-**Ataques:** 2 ataques por turno:
-- Garras: 2d6 + mdf
-- Bicada: 2d8 + mdd
+**Resistência:** For +6, Des +6, Int +2, Car +3
+
+**No turno:** 2 ataques: Garras e Bicada.
+
+**Ataques:**
+- **Garras:** 2d6 + 3
+- **Bicada:** 2d8 + 3
 
 **Habilidades especiais:** **Voa** (18 m/turno). **Rapina:** ao acertar as garras, pode agarrar um item solto ou alvo Pequeno e levá-lo ao ar (For DC 14 do alvo para escapar). **Mergulho:** após voar 6 m em linha reta, +1d6 dano.
 
@@ -545,16 +673,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 15 | Garra (adaga +2 dano) |
 
 #### Cavalos de Diomedes
-> Cavalos carnívoros · Tier 2 · Origem grega
+> Cavalos carnívoros · Grande · Tier 2 · Origem grega
 > *Cavalo é fofo, certo? Esses não. São carnívoros, andam em manada e ficam mais perigosos quanto mais ferido você está. Só se domam com correntes de bronze celestial — e, mesmo assim, guardam rancor.*
 
-**Stats:** PV 48 | AC 12 | Iniciativa +2 | XP: 35
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 48 | 12 | 18 m | +2 | **+6** | **14** | 35 |
 
-**Atributos:** For 16 (+3), Des 14 (+2), Int 5 (−3), Car 6 (−2)
+**Atributos:** For 16 (+3) · Des 14 (+2) · Int 5 (−3) · Car 6 (−2)
+
+**Resistência:** For +6, Des +5, Int +0, Car +1
+
+**No turno:** 2 ataques: Mordida e Coice.
 
 **Ataques:**
-- Mordida: 3d6 + mdf
-- Coice: 2d8 + mdf; alvo testa For DC 13 ou cai no chão
+- **Mordida:** 3d6 + 3
+- **Coice:** 2d8 + 3; alvo testa For DC 14 ou cai no chão
 
 **Habilidades especiais:** **Em manada:** +2 dano se houver 3+ a 5 m. **Sede de sangue:** +1d6 dano contra alvos já feridos (PV ≤ 50%). Só podem ser domadas com correntes de bronze celestial.
 
@@ -564,15 +698,21 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 7-12 | Crina (corda resistente, ou tira de montaria: +1 acerto montado) |
 
 #### Espartos
-> Morto-vivo guerreiro · Tier 2 · Origem grega
+> Morto-vivo guerreiro · Médio · Tier 2 · Origem grega
 > *Plante dentes de dragão, colha um pelotão de esqueletos com espada. O detalhe chato: despedace um e ele se remonta no turno seguinte, feito um móvel de montar do inferno. Fogo, esmagamento total ou uma bênção divina — escolha o seu, e seja rápido.*
 
-**Stats:** PV 30 | AC 14 | Iniciativa +2 | XP: 50
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 30 | 14 | 9 m | +2 | **+6** | **14** | 50 |
 
-**Atributos:** For 14 (+2), Des 13 (+1), Int 6 (−2), Car 4 (−3)
+**Atributos:** For 14 (+2) · Des 13 (+1) · Int 6 (−2) · Car 4 (−3)
+
+**Resistência:** For +5, Des +4, Int +1, Car +0
+
+**No turno:** 1 ataque: Espada ou lança.
 
 **Ataques:**
-- Espada ou lança: 2d8 + mdf
+- **Espada ou lança:** 2d8 + 2
 
 **Habilidades especiais:** **Recomposição:** ao cair a 0 PV, reergue-se com **metade do PV** no início do próximo turno — a menos que destruído por **fogo, esmagamento total ou bênção divina**. **Imune** a veneno, charme, medo e paralisia. Surgem em grupo (semeados juntos).
 
@@ -583,16 +723,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 10 | Espada antiga (espada comum, sem bônus) |
 
 #### Escorpião Gigante
-> Aberração do Labirinto · Tier 2 · Origem grega
-> *Do tamanho de um carro, com uma cauda que fura armadura como papel. Sai da areia (ou do chão do Labirinto) sem aviso. O ferrão é o problema: um espeto, e o veneno faz o resto. Foi um desses que quase levou um herói na Batalha do Labirinto.*
+> Aberração do Labirinto · Grande · Tier 2 · Origem grega
+> *Do tamanho de um carro, com uma cauda que fura armadura. Sai da areia ou do chão do Labirinto sem aviso, e o veneno faz o resto.*
 
-**Stats:** PV 44 | AC 15 | Iniciativa +2 | XP: 55
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 44 | 15 | 12 m | +2 | **+6** | **14** | 55 |
 
-**Atributos:** For 15 (+2), Des 14 (+2), Int 3 (−4), Car 6 (−2)
+**Atributos:** For 15 (+2) · Des 14 (+2) · Int 3 (−4) · Car 6 (−2)
 
-**Ataques:** 2 pinças + ferrão:
-- Pinça: 2d6 + mdf (no acerto, o alvo fica **Restrito** — agarrado —, For DC 13 para soltar)
-- **Ferrão Venenoso:** 2d8 + veneno (For DC 15 ou 2d6/turno por 3 turnos)
+**Resistência:** For +5, Des +5, Int −1, Car +1
+
+**No turno:** 3 ataques: 2 Pinças e Ferrão Venenoso.
+
+**Ataques:**
+- **Pinça:** 2d6 + 2 (no acerto, o alvo fica **Restrito** — agarrado —, For DC 14 para soltar)
+- **Ferrão Venenoso:** 2d8 + veneno (For DC 14 ou 2d6/turno por 3 turnos)
 
 **Habilidades especiais:** **Emboscada da areia** — surge do solo (surpresa); carapaça (+2 AC, já incluso).
 
@@ -607,17 +753,23 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 ### Tier 3 — Monstros poderosos (nv 11-15)
 
 #### Mantícora
-> Quimera mortal · Tier 3 · Origem persa/grega
+> Quimera mortal · Grande · Tier 3 · Origem persa/grega
 > *Cara de gente, corpo de leão, asas de morcego e uma cauda que dispara espinhos feito metralhadora. Some no escuro, atira de longe e tem aquele sorriso de quem já te venceu. Spoiler: o Dr. Thorn era um desses.*
 
-**Stats:** PV 150 | AC 12 (invisível: +4) | Iniciativa +3 | XP: 165
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 150 | 12 (invisível: +4) | 12 m | +3 | **+8** | **16** | 165 |
 
-**Atributos:** For 14 (+2), Des 16 (+3), Int 15 (+2), Car 10 (0)
+**Atributos:** For 14 (+2) · Des 16 (+3) · Int 15 (+2) · Car 10 (0)
 
-**Ataques:** 2 ataques + cauda:
-- Garras: 2d6 + mdd
-- Mordida: 2d8 + mdf
-- Lança Espinhos da Cauda: 2d6 + mdd (alcance 30 m)
+**Resistência:** For +6, Des +7, Int +6, Car +4
+
+**No turno:** 2 ataques: Garras e Mordida. Lança Espinhos da Cauda é um Gesto (1× por turno).
+
+**Ataques:**
+- **Garras:** 2d6 + 3
+- **Mordida:** 2d8 + 2
+- **Lança Espinhos da Cauda:** 2d6 + 3 (alcance 30 m)
 
 **Habilidades especiais:** **Invisibilidade parcial:** +4 AC em ambiente escuro. **Voa** (15 m/turno). **Espinhos da cauda regeneram** 1 por turno (limite 10).
 
@@ -629,16 +781,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 4, 12 | Pele (mochila +2 For) |
 
 #### Leão da Neméia
-> Besta lendária · Tier 3 · Origem grega
+> Besta lendária · Grande · Tier 3 · Origem grega
 > *Pele dourada que nenhuma lâmina atravessa — bater nele é como bater num cofre. O truque, que Hércules já sabia: o couro é à prova de tudo, menos por dentro. Faça-o abrir a boca. Ou traga ferro estígio e seja prático.*
 
-**Stats:** PV 30 | AC 19 | Iniciativa +2 | XP: 100 (PV baixo, mas dificílimo de matar — o XP reflete o desafio, não o PV)
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 30 | 19 | 12 m | +2 | **+8** | **16** | 100 (PV baixo, mas dificílimo de matar — o XP reflete o desafio, não o PV) |
 
-**Atributos:** For 14 (+2), Des 14 (+2), Int 8 (−1), Car 10 (0)
+**Atributos:** For 14 (+2) · Des 14 (+2) · Int 8 (−1) · Car 10 (0)
 
-**Ataques:** 2 ataques:
-- Mordida: 3d8 + mdf
-- Garras: 2d6 + mdd
+**Resistência:** For +6, Des +6, Int +3, Car +4
+
+**No turno:** 2 ataques: Mordida e Garras.
+
+**Ataques:**
+- **Mordida:** 3d8 + 2
+- **Garras:** 2d6 + 2
 
 **Habilidades especiais:** **AC 19** (pele dourada). **Imune a ataques externos** — só pode ser morto por dentro da boca (forçá-lo a abri-la com For DC 18) ou por ferro estígio.
 
@@ -648,14 +806,21 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | Garantido | **Pele** (jaqueta +4 a +8 AC), se morto adequadamente |
 
 #### Gegêneris
-> Gigantes da terra · Tier 3 · Origem grega
+> Gigantes da terra · Grande · Tier 3 · Origem grega
 > *Brotam do chão com seis braços e zero noção do que fazer com eles além de socar. Burros como uma porta, fortes como um trator e em número que assusta. Clava e martelo ricocheteiam neles — escolha outra coisa.*
 
-**Stats:** PV 29 (uma cabeça do grupo) | AC 12 | Iniciativa +0 | XP: 25 (por unidade)
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 29 (uma cabeça do grupo) | 12 | 9 m | +0 | **+8** | **16** | 25 (por unidade) |
 
-**Atributos:** For 16 (+3), Des 10 (0), Int 6 (−2), Car 8 (−1)
+**Atributos:** For 16 (+3) · Des 10 (0) · Int 6 (−2) · Car 8 (−1)
 
-**Ataques:** **6 ataques de soco por turno** (cada braço): Soco 2d4 + mdf
+**Resistência:** For +7, Des +4, Int +2, Car +3
+
+**No turno:** 6 ataques de Soco (um por braço), contra um ou mais alvos ao alcance.
+
+**Ataques:**
+- Soco 2d4 + 3
 
 **Habilidades especiais:** Sai do chão. **Resistência a impacto contundente** (metade do dano de clavas, martelos, etc).
 
@@ -665,18 +830,24 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 10 | Mão (luva +1 For) |
 
 #### Fúrias
-> Demônia alada · Tier 3 · Origem grega
+> Demônia alada · Médio · Tier 3 · Origem grega
 > *As cobradoras do Hades: velhas aladas em chamas que aparecem quando alguém merece pagar. Voam, chicoteiam fogo e não esquecem uma dívida. A boa notícia? Se você está do lado de Hades, uma palavra dele e elas batem em retirada.*
 
-**Stats:** PV 64 | AC 11 (em voo: 14) | Iniciativa +2 | XP: 65
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 64 | 11 (em voo: 14) | 9 m, voo 15 m | +2 | **+8** | **16** | 65 |
 
-**Atributos:** For 12 (+1), Des 14 (+2), Int 16 (+3), Car 6 (−2)
+**Atributos:** For 12 (+1) · Des 14 (+2) · Int 16 (+3) · Car 6 (−2)
 
-**Ataques:** 2 ataques por turno:
-- Garras Flamejantes: 2d8 + 1d6 fogo
-- Chicote em Chamas: 3d6 + 1d6 fogo (alcance 5 m)
+**Resistência:** For +5, Des +6, Int +7, Car +2
 
-**Habilidades especiais:** **Voa** (15 m/turno). **Imune a fogo.** **Servem Hades:** podem ser dispensadas com bênção de Hades/Plutão.
+**No turno:** 2 ataques: Garras Flamejantes e Chicote em Chamas.
+
+**Ataques:**
+- **Garras Flamejantes:** 2d8 + 1d6 fogo
+- **Chicote em Chamas:** 3d6 + 1d6 fogo (alcance 5 m)
+
+**Habilidades especiais:** **Voa.** **Imune a fogo.** **Servem Hades:** podem ser dispensadas com bênção de Hades/Plutão.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -685,16 +856,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 15 | Chicote flamejante (+10 dano de fogo, encantado) |
 
 #### Tia M. (Medusa)
-> Górgona lendária · Tier 3 · Origem grega
+> Górgona lendária · Médio · Tier 3 · Origem grega
 > *Não. Olhe. Nos olhos. Dela. Cabelo de serpentes, garras afiadas e um olhar que te vira estátua de jardim. Lute pelo reflexo — espelho, lâmina polida, tela de celular, o que tiver. E cuidado: a cabeça dela continua perigosa mesmo depois de decepada.*
 
-**Stats:** PV 90 | AC 12 | Iniciativa +2 | XP: 105
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 90 | 12 | 9 m | +2 | **+8** | **16** | 105 |
 
-**Atributos:** For 12 (+1), Des 14 (+2), Int 16 (+3), Car 8 (−1, ou +3 com cabeça coberta)
+**Atributos:** For 12 (+1) · Des 14 (+2) · Int 16 (+3) · Car 8 (−1 · ou +3 com cabeça coberta)
 
-**Ataques:** 2 ataques:
-- **Olhar Petrificador:** Car DC 15 ou fica **Petrificado** (Jogador 6.5; volta ao normal em 1d6 dias se a Górgona morrer)
-- Garras: 3d6 + mdd
+**Resistência:** For +5, Des +6, Int +7, Car +3
+
+**No turno:** Garras (1 ataque) e Olhar Petrificador (teste de resistência, não rolagem de ataque).
+
+**Ataques:**
+- **Olhar Petrificador:** Car DC 16 ou fica **Petrificado** (Jogador 6.5; volta ao normal em 1d6 dias se a Górgona morrer)
+- **Garras:** 3d6 + 2
 
 **Habilidades especiais:** **Serpentes do cabelo** atacam adicionalmente: 1d6 + 1d4 veneno. Sua cabeça mantém poder mesmo após decapitada (cuidado!).
 
@@ -704,16 +881,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 10 | **Cabeça** (item lendário em saco: 1× uso, transforma 1 alvo em pedra com Car DC 18) |
 
 #### Skolopendra
-> Centopeia marinha gigantesca · Tier 3 · Origem grega
+> Centopeia marinha gigantesca · Enorme · Tier 3 · Origem grega
 > *Imagine uma centopeia. Agora imagine que ela tem o tamanho de um navio, vive no fundo do mar e ataca seis vezes por turno. Pronto, está com pesadelo. O veneno é mortal e os ferrões não param — boa sorte contando as pernas.*
 
-**Stats:** PV 160 | AC 17 | Iniciativa +4 | XP: 280
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 160 | 17 | nado 18 m | +4 | **+8** | **16** | 280 |
 
-**Atributos:** For 14 (+2), Des 18 (+4), Int 12 (+1), Car 6 (−2)
+**Atributos:** For 14 (+2) · Des 18 (+4) · Int 12 (+1) · Car 6 (−2)
 
-**Ataques:** **6 ataques por turno** no total (muitos braços e ferrões), distribuídos livremente entre:
-- Mordida: 4d6 + mdf
-- Ferrão da Cauda: 3d8 + 1d6 veneno
+**Resistência:** For +6, Des +8, Int +5, Car +2
+
+**No turno:** 6 ataques, divididos como quiser entre Mordida e Ferrão da Cauda.
+
+**Ataques:**
+- **Mordida:** 4d6 + 2
+- **Ferrão da Cauda:** 3d8 + 1d6 veneno
 
 **Habilidades especiais:** Aquático. **Veneno mortífero:** For DC 16 ou 1d6 dano/turno por 3 turnos.
 
@@ -723,17 +906,23 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 10 | Ferrão (lança envenenada: +3 dano + envenenamento por golpe) |
 
 #### Quimera
-> Quimera de fogo · Tier 3 · Origem grega
+> Quimera de fogo · Grande · Tier 3 · Origem grega
 > *Três animais costurados num bicho só, todos com vontade de te machucar: leão na frente, cabra no meio, cobra no rabo — e fogo saindo no pacote. É feia, é absurda e cospe lava. Não tente entender; só não fique parado.*
 
-**Stats:** PV 120 | AC 15 | Iniciativa +2 | XP: 150
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 120 | 15 | 12 m | +2 | **+8** | **16** | 150 |
 
-**Atributos:** For 16 (+3), Des 14 (+2), Int 12 (+1), Car 12 (+1)
+**Atributos:** For 16 (+3) · Des 14 (+2) · Int 12 (+1) · Car 12 (+1)
 
-**Ataques:** **3 ataques por turno** (3 cabeças):
-- Leão (mordida): 3d6 + mdf
-- Cabra (chifrada): 2d8 + mdf
-- Cobra (mordida): 2d6 + 1d6 veneno
+**Resistência:** For +7, Des +6, Int +5, Car +5
+
+**No turno:** 3 ataques, um por cabeça: Leão, Cabra e Cobra.
+
+**Ataques:**
+- **Leão (mordida):** 3d6 + 3
+- **Cabra (chifrada):** 2d8 + 3
+- **Cobra (mordida):** 2d6 + 1d6 veneno
 
 **Habilidades especiais:** **Cuspe de Fogo** (cone 5 m, 1× por turno): 4d8 dano de fogo. **Imune a fogo.**
 
@@ -744,16 +933,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 15 | Presa envenenada (adaga +3 dano + envenenamento) |
 
 #### Cetos
-> Monstro marinho gigante · Tier 3 · Origem grega
+> Monstro marinho gigante · Enorme · Tier 3 · Origem grega
 > *Uma baleia do tamanho de um pesadelo, com apetite por navios e tudo que estiver dentro deles. O ataque favorito é simples: te engolir. Se isso rolar, ainda dá pra sair — só corra antes de virar parte da digestão.*
 
-**Stats:** PV 130 | AC 14 | Iniciativa +1 | XP: 160
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 130 | 14 | nado 18 m | +1 | **+8** | **16** | 160 |
 
-**Atributos:** For 18 (+4), Des 12 (+1), Int 8 (−1), Car 10 (0)
+**Atributos:** For 18 (+4) · Des 12 (+1) · Int 8 (−1) · Car 10 (0)
+
+**Resistência:** For +8, Des +5, Int +3, Car +4
+
+**No turno:** 1 ataque de Mordida; se acertar, pode tentar Engolir o mesmo alvo no mesmo turno.
 
 **Ataques:**
-- Mordida: 4d6 + mdf
-- **Engolir:** For DC 16 ou alvo é engolido (2d8 dano/turno até escapar com For DC 14)
+- **Mordida:** 4d6 + 4
+- **Engolir:** For DC 16 ou alvo é engolido (2d8 dano/turno até escapar com For DC 16)
 
 **Habilidades especiais:** Aquático. Pode levar pessoas para dentro do estômago.
 
@@ -763,16 +958,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 10 | Dente (lança de bronze celestial +3 dano) |
 
 #### Minotauro
-> Touro humanoide lendário · Tier 3 · Origem grega
+> Touro humanoide lendário · Grande · Tier 3 · Origem grega
 > *O monstro do Labirinto, em carne, chifre e mau humor. Não desvia, não cansa e não conhece a palavra "trégua" — só enxerga vermelho e a linha reta entre os chifres dele e você. Dica de veterano: ele também não faz curva. Use isso.*
 
-**Stats:** PV 90 | AC 14 | Iniciativa +1 | XP: 100
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 90 | 14 | 12 m | +1 | **+8** | **16** | 100 |
 
-**Atributos:** For 18 (+4), Des 12 (+1), Int 8 (−1), Car 8 (−1)
+**Atributos:** For 18 (+4) · Des 12 (+1) · Int 8 (−1) · Car 8 (−1)
 
-**Ataques:** 2 ataques por turno:
-- Chifrada: 3d8 + mdf
-- Machado: 2d8 + mdf (alcance 1,5 m)
+**Resistência:** For +8, Des +5, Int +3, Car +3
+
+**No turno:** 2 ataques: Chifrada e Machado.
+
+**Ataques:**
+- **Chifrada:** 3d8 + 4
+- **Machado:** 2d8 + 4 (alcance 1,5 m)
 
 **Habilidades especiais:** **Carga** (linha reta 5 m, +2d6 dano). **Imune a confusão e charme** (instinto puro). Machado é de bronze celestial.
 
@@ -784,16 +985,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 11-17 | Pele (1d6: sobretudo +2 For, calça ou bota +1 AC) |
 
 #### Drakon
-> Serpente gigante · Tier 3 · Origem grega
+> Serpente gigante · Enorme · Tier 3 · Origem grega
 > *Uma serpente do tamanho de um ônibus, blindada em escamas e com hálito que derrete armadura. Sem asas (na maioria das vezes), sem piedade (em todas). O cuspe venenoso alcança longe e as escamas zombam da sua espada. Mire nas juntas.*
 
-**Stats:** PV 180 | AC 17 | Iniciativa +0 | XP: 165
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 180 | 17 | 12 m | +0 | **+8** | **16** | 165 |
 
-**Atributos:** For 16 (+3), Des 10 (0), Int 9 (−1), Car 13 (+1)
+**Atributos:** For 16 (+3) · Des 10 (0) · Int 9 (−1) · Car 13 (+1)
 
-**Ataques:** 2 ataques por turno (1 contra alvo à sua escolha + 1 golpe de cauda contra alvo aleatório ao alcance — o Mestre sorteia; pode atingir aliados):
-- Mordida: 3d8 + mdf
-- Cauda: 2d8 + mdf
+**Resistência:** For +7, Des +4, Int +3, Car +5
+
+**No turno:** 2 ataques: Mordida (alvo à escolha) e Cauda (alvo aleatório ao alcance). Cuspe de Veneno substitui os dois, 1× a cada 2 turnos.
+
+**Ataques:**
+- **Mordida:** 3d8 + 3
+- **Cauda:** 2d8 + 3
 - **Cuspe de Veneno** (cone 3 m): 3d6 + 1d6 veneno
 
 **Habilidades especiais:** Escamas (+5 AC, já incluso). Algumas variações voam.
@@ -807,16 +1014,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 7, 15 | Osso (espada +4 dano) |
 
 #### Górgonas Imortais (Esteno e Euríale)
-> Górgona imortal · Tier 3 · Origem grega
-> *As irmãs mais velhas e mais bravas da Medusa — e, ao contrário dela, essas não morrem. Você as despedaça, elas se remontam em alguns dias e voltam farejando o seu rastro. Não dá pra vencer: dá pra escapar. Corra esperto, porque elas não cansam.*
+> Górgona imortal · Médio · Tier 3 · Origem grega
+> *As irmãs mais velhas e mais bravas da Medusa e, ao contrário dela, imortais. Você as despedaça, elas se recompõem em alguns dias e voltam farejando o seu rastro. Vencê-las de vez é impossível; o que dá para fazer é escapar, e elas não se cansam.*
 
-**Stats:** PV 80 (cada) | AC 13 | Iniciativa +2 | XP: 90
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 80 (cada) | 13 | 9 m, voo 12 m | +2 | **+8** | **16** | 90 |
 
-**Atributos:** For 14 (+2), Des 14 (+2), Int 12 (+1), Car 10 (0)
+**Atributos:** For 14 (+2) · Des 14 (+2) · Int 12 (+1) · Car 10 (0)
 
-**Ataques:** 2 ataques por turno:
-- Garras de bronze: 2d8 + mdf
-- Presas venenosas: 2d6 + 1d6 veneno (For DC 14 ou +1d4/turno por 2 turnos)
+**Resistência:** For +6, Des +6, Int +5, Car +4
+
+**No turno:** 2 ataques: Garras de bronze e Presas venenosas.
+
+**Ataques:**
+- **Garras de bronze:** 2d8 + 2
+- **Presas venenosas:** 2d6 + 1d6 veneno (For DC 16 ou +1d4/turno por 2 turnos)
 
 **Habilidades especiais:** **Imortais:** ao cair a 0 PV, dissipam-se e **se recompõem em 1d4 dias** — não há como matá-las em definitivo, só afastá-las ou retardá-las. **Faro de sangue:** sempre sabem a direção de uma presa que marcaram. **Cabelo de serpentes:** +1d4 + 1d4 veneno contra quem estiver adjacente.
 
@@ -826,16 +1039,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 15 | Escama de bronze (talismã: resistência a veneno por 1 dia; 1 uso) |
 
 #### Lobisomens de Lycaon
-> Licantropo · Tier 3 · Origem grega
+> Licantropo · Médio · Tier 3 · Origem grega
 > *Alcateia do primeiro lobisomem da história, e eles fazem questão de lembrar disso. Bronze celestial? Atravessa. Ouro imperial? Nem cócegas. Só prata machuca essas feras — sem ela, você está só servindo o jantar com a própria perna. Venha armado de prata, ou não venha.*
 
-**Stats:** PV 90 | AC 14 | Iniciativa +3 | XP: 110
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 90 | 14 | 15 m | +3 | **+8** | **16** | 110 |
 
-**Atributos:** For 17 (+3), Des 16 (+3), Int 10 (0), Car 9 (−1)
+**Atributos:** For 17 (+3) · Des 16 (+3) · Int 10 (0) · Car 9 (−1)
 
-**Ataques:** 2 ataques por turno:
-- Garras: 2d8 + mdf
-- Mordida: 2d6 + mdf; alvo testa For DC 14 ou cai no chão
+**Resistência:** For +7, Des +7, Int +4, Car +3
+
+**No turno:** 2 ataques: Garras e Mordida.
+
+**Ataques:**
+- **Garras:** 2d8 + 3
+- **Mordida:** 2d6 + 3; alvo testa For DC 16 ou cai no chão
 
 **Habilidades especiais:** **Maldição lupina:** só sofre dano de **prata** (armas, balas ou objetos de prata). **Qualquer outro material — inclusive bronze celestial e ouro imperial — não o fere** (atravessa, como aço mortal contra monstro). **Regeneração:** +1d8 PV/turno se não foi ferido por prata naquele turno. **Em alcateia:** +2 no acerto. (Lycaon, o líder, é imortal — só a prata o expulsa.)
 
@@ -845,15 +1064,21 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 10 | Presa (se morto com prata: adaga de prata, +1d8 contra licantropos) |
 
 #### Basilisco
-> Serpente régia · Tier 3 · Origem grega
-> *Pequeno para um monstro tão temido — do tamanho de uma cobra grande. Mas o olhar mata, o hálito murcha tudo que respira e o veneno derrete pedra. Não é o tamanho: é que uma mordida ou um olhar no momento errado, e acabou. Ande com um espelho e um bom seguro de vida.*
+> Serpente régia · Médio · Tier 3 · Origem grega
+> *Do tamanho de uma cobra grande, pequeno para um monstro com essa fama. O olhar mata, o hálito murcha as plantas em volta e o veneno corrói pedra. Ande com um espelho.*
 
-**Stats:** PV 60 | AC 15 | Iniciativa +3 | XP: 110
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 60 | 15 | 9 m | +3 | **+8** | **16** | 110 |
 
-**Atributos:** For 12 (+1), Des 16 (+3), Int 6 (−2), Car 10 (0)
+**Atributos:** For 12 (+1) · Des 16 (+3) · Int 6 (−2) · Car 10 (0)
+
+**Resistência:** For +5, Des +7, Int +2, Car +4
+
+**No turno:** 1 ataque de Mordida. Olhar Mortal é um Gesto, 1× a cada 2 turnos.
 
 **Ataques:**
-- Mordida: 2d6 + **veneno fulminante** (For DC 16 ou 3d6/turno por 3 turnos)
+- **Mordida:** 2d6 + **veneno fulminante** (For DC 16 ou 3d6/turno por 3 turnos)
 - **Olhar Mortal** (1× a cada 2 turnos): quem o encara testa For DC 16 ou sofre 4d8 (a vida drena). Lutar pelo reflexo é imune.
 
 **Habilidades especiais:** **Hálito Murchante** — plantas e criaturas pequenas morrem ao redor; o veneno **corrói armas de aço mortal** (bronze celestial resiste).
@@ -865,18 +1090,24 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 15 | Pele (talismã: resistência a veneno por 1 dia) |
 
 #### Polifemo
-> Ciclope vilão · Tier 3 · Origem grega
+> Ciclope vilão · Enorme · Tier 3 · Origem grega
 > *O ciclope que Ulisses cegou — e que guarda rancor desde então. Maior, mais velho e mais cruel que os ciclopes comuns, com um olho só e apetite por carne de herói (e de sátiro). Cego de um lado, mas o dobro de perigoso de perto.*
 
-**Stats:** PV 140 | AC 14 | Iniciativa +1 | XP: 150
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 140 | 14 | 12 m | +1 | **+8** | **16** | 150 |
 
-**Atributos:** For 20 (+5), Des 10 (0), Int 8 (−1), Car 8 (−1)
+**Atributos:** For 20 (+5) · Des 10 (0) · Int 8 (−1) · Car 8 (−1)
 
-**Ataques:** 2 ataques por turno:
-- Clava Descomunal: 4d8 + mdf (**atordoar**, For DC 15)
-- Arremesso de Pedra: 3d8 (alcance 30 m)
+**Resistência:** For +9, Des +4, Int +3, Car +3
 
-**Habilidades especiais:** **Olho único vulnerável** (Des DC 15 → +5 dano + crítico automático). **Faro de sátiro:** rastreia sátiros e semideuses pelo cheiro. **Enganável:** Ulisses o venceu com astúcia, não força — uma solução esperta (Atena/Hermes) rende XP total.
+**No turno:** 2 ataques, em qualquer combinação de Clava Descomunal e Arremesso de Pedra.
+
+**Ataques:**
+- **Clava Descomunal:** 4d8 + 5 (**atordoar**, For DC 16)
+- **Arremesso de Pedra:** 3d8 (alcance 30 m)
+
+**Habilidades especiais:** **Olho único vulnerável** (Des DC 16 → +5 dano + crítico automático). **Faro de sátiro:** rastreia sátiros e semideuses pelo cheiro. **Enganável:** Ulisses o venceu com astúcia, não força — uma solução esperta (Atena/Hermes) rende XP total.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -885,16 +1116,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 15 | Clava (clava +3 dano) |
 
 #### Dragão de Cólquida
-> Dragão guardião · Tier 3 · Origem grega
+> Dragão guardião · Enorme · Tier 3 · Origem grega
 > *A serpente que nunca dorme, guardiã do Velocino de Ouro. Escamas de bronze, presas como lanças e a paciência de quem guarda a mesma coisa há mil anos. Não voa, mas também não precisa: ninguém passa. (Não confundir com o Festus, o dragão-autômato de bronze construído pelo chalé de Hefesto e reconstruído pelo Leo.)*
 
-**Stats:** PV 200 | AC 18 | Iniciativa +1 | XP: 200
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 200 | 18 | 12 m | +1 | **+8** | **16** | 200 |
 
-**Atributos:** For 18 (+4), Des 12 (+1), Int 8 (−1), Car 10 (0)
+**Atributos:** For 18 (+4) · Des 12 (+1) · Int 8 (−1) · Car 10 (0)
 
-**Ataques:** 2 ataques por turno:
-- Mordida: 3d10 + mdf
-- Cauda: 3d8 + mdf (**derrubar**, For DC 16)
+**Resistência:** For +8, Des +5, Int +3, Car +4
+
+**No turno:** 2 ataques: Mordida e Cauda.
+
+**Ataques:**
+- **Mordida:** 3d10 + 4
+- **Cauda:** 3d8 + 4 (**derrubar**, For DC 16)
 
 **Habilidades especiais:** **Nunca dorme** — imune a sono e hipnose, salvo **música mágica poderosa** (à la Medéia/Orfeu: solução temática de Apolo/Dionísio). Escamas de bronze (+5 AC, incluso), resistência a fogo.
 
@@ -909,15 +1146,21 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 ### Tier 4 — Monstros lendários (nv 16-20)
 
 #### Campe
-> Carcereira do Tártaro · Tier 4 · Origem grega
+> Carcereira do Tártaro · Enorme · Tier 4 · Origem grega
 > *A carcereira do Tártaro: uma dragoa colossal, com cobras venenosas na cintura, dois kopis (lâminas curvas gêmeas) e zero interesse em te deixar passar. Guardou os monstros mais antigos do mundo por eras. Magia a deixa mais forte — então guarde os feitiços e venha de lâmina.*
 
-**Stats:** PV 470 | AC 15 (em voo: 18) | Iniciativa +3 | XP: 340
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 470 | 15 (em voo: 18) | 12 m, voo 18 m | +3 | **+10** | **18** | 340 |
 
-**Atributos:** For 18 (+4), Des 16 (+3), Int 10 (0), Car 8 (−1)
+**Atributos:** For 18 (+4) · Des 16 (+3) · Int 10 (0) · Car 8 (−1)
 
-**Ataques:** 3 ataques por turno:
-- 2× Kopis: 3d8 cada
+**Resistência:** For +9, Des +8, Int +5, Car +4
+
+**No turno:** 3 ataques: 2 Kopis e as Cobras.
+
+**Ataques:**
+- **2× Kopis:** 3d8 cada
 - Cobras (1d8 cobras × 1d4 dano cada — corpo a corpo)
 
 **Habilidades especiais:** **Voa.** **Resistência a magia:** cada vez que sofre dano mágico, recupera 1d4 PV. **Cobras venenosas** atacam quem está adjacente.
@@ -928,15 +1171,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 11 | Kopis (1d4: par dropa 2, ímpar 1 — espada curva de bronze celestial +4 dano) |
 | 3, 20 | Pele (armadura de couro de primeira +3 AC, leve) |
 
-#### Sérberos (Cérbero)
-> Cão de 3 cabeças · Tier 4 · Origem grega
+#### Cérbero
+> Cão de 3 cabeças · Imenso · Tier 4 · Origem grega
 > *Três cabeças, dentes infinitos e a missão de garantir que ninguém saia do submundo sem permissão. Imune a medo e charme — nada de papo. A única brecha: ele tem um lado cachorro. Um filho de Hades, uma bolinha gigante, e às vezes dá pra negociar. Às vezes.*
 
-**Stats:** PV 500 | AC 14 | Iniciativa +2 | XP: 400
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 500 | 14 | 15 m | +2 | **+10** | **18** | 400 |
 
-**Atributos:** For 15 (+2), Des 15 (+2), Int 10 (0), Car 11 (0)
+**Atributos:** For 15 (+2) · Des 15 (+2) · Int 10 (0) · Car 11 (0)
 
-**Ataques:** **3 ataques por turno** (3 cabeças): Mordida 4d8 + mdf cada
+**Resistência:** For +7, Des +7, Int +5, Car +5
+
+**No turno:** 3 Mordidas, uma por cabeça, contra até 3 alvos.
+
+**Ataques:**
+- Mordida 4d8 + 2 cada
 
 **Habilidades especiais:** **Imune a charme, medo, paralisia.** Reconhece e respeita filhos de Hades/Plutão (não os ataca).
 
@@ -949,18 +1199,24 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 20 | Coleira de espinhos (colar +3 For, +35 PV — item lendário) |
 
 #### Hidra
-> Serpente multicefálica · Tier 4 · Origem grega
+> Serpente multicefálica · Enorme · Tier 4 · Origem grega
 > *A lição mais cara da mitologia: corte uma cabeça e nascem duas. Quanto mais você ataca, mais cabeças, mais bocas, mais veneno. O segredo é o fogo — cauterize o toco antes que ele rebrote. Bater sem pensar só multiplica o seu problema.*
 
-**Stats:** PV 12 por cabeça (mínimo 2 cabeças) | AC 11 | Iniciativa +1 | XP: 32 por cabeça
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 12 por cabeça (mínimo 2 cabeças) | 11 | 9 m, nado 9 m | +1 | **+10** | **18** | 32 por cabeça |
 
-**Atributos:** For 12 (+1), Des 12 (+1), Int 8 (−1), Car 4 (−3)
+**Atributos:** For 12 (+1) · Des 12 (+1) · Int 8 (−1) · Car 4 (−3)
 
-**Ataques:** **1 ataque por cabeça por turno:**
-- Mordida: 3d6 + mdf
-- Cuspe de Veneno (1 cabeça por turno): 2d8
+**Resistência:** For +6, Des +6, Int +4, Car +2
 
-**Habilidades especiais:** **Cortar cabeça regenera 2 cabeças** a menos que cauterizada com fogo. Cuspe é venenoso (For DC 14 ou 1d4 dano/turno por 3 turnos).
+**No turno:** 1 Mordida por cabeça. Uma cabeça por turno pode usar o Cuspe de Veneno no lugar da mordida.
+
+**Ataques:**
+- **Mordida:** 3d6 + 1
+- **Cuspe de Veneno (1 cabeça por turno):** 2d8
+
+**Habilidades especiais:** **Cortar cabeça regenera 2 cabeças** a menos que cauterizada com fogo. Cuspe é venenoso (For DC 18 ou 1d4 dano/turno por 3 turnos).
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -970,16 +1226,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 15 | 1d4 × 10 ml de sangue em frasco (lâmina banhada vira "envenenada" +5 dano) |
 
 #### Gigante (anti-deus)
-> Filho de Gaia · Tier 4 · Origem grega
+> Filho de Gaia · Imenso · Tier 4 · Origem grega
 > *Do tamanho de prédios, criados por Gaia com um único propósito: matar deuses — cada um talhado para anular um Olimpiano específico. A pegadinha cruel é que um semideus sozinho não os mata de vez: precisa de um deus na jogada. Sem isso, o máximo que você faz é machucar, fugir e rezar. Literalmente.*
 
-**Stats:** PV 300 | AC 16 | Iniciativa +0 | XP: 350
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 300 | 16 | 12 m | +0 | **+10** | **18** | 350 |
 
-**Atributos:** For 20 (+5), Des 10 (0), Int 12 (+1), Car 12 (+1)
+**Atributos:** For 20 (+5) · Des 10 (0) · Int 12 (+1) · Car 12 (+1)
 
-**Ataques:** 2 ataques por turno:
-- Machado Gigante: 5d8 + mdf
-- Arremesso de Pedra: 3d10 + mdf (alcance 30 m)
+**Resistência:** For +10, Des +5, Int +6, Car +6
+
+**No turno:** 2 ataques, em qualquer combinação de Machado Gigante e Arremesso de Pedra.
+
+**Ataques:**
+- **Machado Gigante:** 5d8 + 5
+- **Arremesso de Pedra:** 3d10 + 5 (alcance 30 m)
 
 **Habilidades especiais:**
 - **REGRA DO CÂNONE:** só morre de vez por **deus + semideus juntos** (idealmente o deus-antípoda dele). Sem isso, volta à terra em 1 ano; os heróis apenas ferem e fogem.
@@ -990,7 +1252,7 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 |---|---|---|
 | **Porfírio** | Zeus/Júpiter | Rei dos Gigantes — ficha própria abaixo |
 | **Alcioneu** | Hades/Plutão | **Imortal em seu solo natal** (só morre arrastado para outra terra); comanda mortos-vivos |
-| **Polybotes** | Poseidon/Netuno | Imune a água; racha o chão (Des DC 16 ou caído); cospe veneno marinho |
+| **Polybotes** | Poseidon/Netuno | Imune a água; racha o chão (Des DC 18 ou caído); cospe veneno marinho |
 | **Encélado** | Atena/Minerva | Imune a ilusão e a truques táticos; incendeia áreas |
 | **Clytius** | Hécate | **Zona morta**: magia falha num raio de 10 m dele; envolto em sombras/fumaça |
 | **Mimas** | Hefesto/Vulcano | Imune a fogo; forja armas na hora (ataques variados) |
@@ -1006,15 +1268,21 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 15 | Dente (clava +3 dano) |
 
 #### Porfírio — o Rei dos Gigantes
-> Rei dos Gigantes · Tier 4 · Origem grega
+> Rei dos Gigantes · Imenso · Tier 4 · Origem grega
 > *O maior e o primeiro, criado por Gaia para ser a antítese do rei do céu. Ergue-se mais alto que os outros, cabelo trançado com armas de guerra e a arrogância de quem foi feito para sentar no trono do Olimpo. Zomba do trovão — porque foi projetado exatamente para engoli-lo.*
 
-**Stats:** PV 550 | AC 18 | Iniciativa +2 | XP: 500
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 550 | 18 | 12 m | +2 | **+10** | **18** | 500 |
 
-**Atributos:** For 24 (+7), Des 12 (+1), Int 14 (+2), Car 16 (+3)
+**Atributos:** For 24 (+7) · Des 12 (+1) · Int 14 (+2) · Car 16 (+3)
 
-**Ataques:** 2 ataques por turno:
-- Lança de Guerra Colossal: 5d10 + mdf (alcance 3 m)
+**Resistência:** For +12, Des +6, Int +7, Car +8
+
+**No turno:** Lança de Guerra Colossal (1 ataque) e Tempestade Roubada (teste de resistência, 1× a cada 2 turnos).
+
+**Ataques:**
+- **Lança de Guerra Colossal:** 5d10 + 7 (alcance 3 m)
 - **Tempestade Roubada** (raio 15 m): 4d8 elétrico — o poder do próprio Zeus, virado contra os heróis
 
 **Habilidades especiais:**
@@ -1025,15 +1293,21 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 **Suvenires:** itens de campanha — a queda do Rei dos Gigantes é um marco, não um saque.
 
 #### Tifão
-> Pai dos monstros · Tier 4 · Origem grega
+> Pai dos monstros · Colossal · Tier 4 · Origem grega
 > *O Pai dos Monstros. A coisa que fez o Olimpo inteiro fugir disfarçado de animal. Quatro cabeças, tempestades de brinde e tamanho de cordilheira. Você não vai matar o Tifão — ninguém vai, sozinho. O melhor que um herói faz é atrasá-lo e convencer doze deuses teimosos a finalmente trabalharem juntos. Boa sorte com a parte dos deuses; é a mais difícil.*
 
-**Stats:** PV 1000 | AC 20 | Iniciativa +2 | XP: 600
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 1000 | 20 | 18 m, voo 24 m | +2 | **+10** | **18** | 600 |
 
-**Atributos:** For 25 (+7), Des 15 (+2), Int 18 (+4), Car 14 (+2)
+**Atributos:** For 25 (+7) · Des 15 (+2) · Int 18 (+4) · Car 14 (+2)
 
-**Ataques:** **4 ataques por turno** (4 cabeças de monstros diferentes):
-- Cada cabeça: 4d10 + mdf + efeito elemental (fogo, gelo, raio, veneno — uma diferente cada)
+**Resistência:** For +12, Des +7, Int +9, Car +7
+
+**No turno:** 4 ataques, um por cabeça.
+
+**Ataques:**
+- **Cada cabeça:** 4d10 + 7 + efeito elemental (fogo, gelo, raio, veneno — uma diferente cada)
 
 **Habilidades especiais:**
 - **Regeneração:** +50 PV por turno
@@ -1044,16 +1318,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 **Suvenires:** Itens lendários (mestre define ao morrer — armas mitológicas únicas, artefatos divinos).
 
 #### Drakon Maior
-> Drakon ancestral · Tier 4 · Origem grega
+> Drakon ancestral · Imenso · Tier 4 · Origem grega
 > *Os drakons que envelheceram, engordaram de poder e agora têm o tamanho de um arranha-céu. Escamas que riem da sua arma, cuspe que limpa um quarteirão e, às vezes, asas. É o tipo de inimigo que pede um exército — ou uma profecia muito boa.*
 
-**Stats:** PV 400 | AC 18 | Iniciativa +0 | XP: 350
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 400 | 18 | 12 m | +0 | **+10** | **18** | 350 |
 
-**Atributos:** For 18 (+4), Des 10 (0), Int 12 (+1), Car 15 (+2)
+**Atributos:** For 18 (+4) · Des 10 (0) · Int 12 (+1) · Car 15 (+2)
 
-**Ataques:** 3 ataques por turno:
-- 2× Mordida: 4d8 cada
-- Cauda Esmagadora: 4d8 + mdf
+**Resistência:** For +9, Des +5, Int +6, Car +7
+
+**No turno:** 3 ataques: 2 Mordidas e Cauda Esmagadora. O Cuspe substitui os três, 1× a cada 2 turnos.
+
+**Ataques:**
+- **2× Mordida:** 4d8 cada
+- **Cauda Esmagadora:** 4d8 + 4
 - **Cuspe (cone 10 m):** 5d6 + veneno potente (For DC 18)
 
 **Habilidades especiais:** **Escamas espessas** (resistência a cortante e perfurante, metade do dano). Algumas variações **voam** (mestre escolhe).
@@ -1065,18 +1345,24 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 15 | Osso (espada +5 dano) |
 
 #### Aracne
-> Tecelã monstruosa · Tier 4 · Origem grega
+> Tecelã monstruosa · Enorme · Tier 4 · Origem grega
 > *A tecelã que ousou se achar melhor que Atena — e virou aranha gigante por isso. Guarda um rancor de milênios contra todo filho de Atena. Teia em todo canto, presas venenosas e uma vaidade que é, ironicamente, a maior fraqueza dela. Foi a esperteza, não a força, que a derrubou da última vez.*
 
-**Stats:** PV 360 | AC 16 | Iniciativa +2 | XP: 360
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 360 | 16 | 9 m, escalada 9 m | +2 | **+10** | **18** | 360 |
 
-**Atributos:** For 18 (+4), Des 15 (+2), Int 16 (+3), Car 10 (0)
+**Atributos:** For 18 (+4) · Des 15 (+2) · Int 16 (+3) · Car 10 (0)
 
-**Ataques:** 3 ataques por turno:
-- Presas venenosas: 3d8 + 2d6 veneno (For DC 18 ou +1d6/turno por 3 turnos)
-- 2× Patas afiadas: 2d8 + mdf cada
+**Resistência:** For +9, Des +7, Int +8, Car +5
 
-**Habilidades especiais:** **Teia mestra:** tece a área (raio 10 m) — alvos testam For DC 16 ou ficam **restritos** (escapam gastando 1 Feito). Lança teia à distância (15 m): For DC 16 ou colado. **Sentir vibrações:** imune a furtividade e invisibilidade enquanto o alvo toca a teia. **Obsessão por Atena:** prioriza filhos de Atena, com +1d6 dano contra eles. **Fraqueza:** é vencida pela própria vaidade — desafios de tecelagem/astúcia podem derrotá-la onde a força falha (uso narrativo).
+**No turno:** 3 ataques: Presas venenosas e 2 Patas afiadas. A Teia mestra substitui os três.
+
+**Ataques:**
+- **Presas venenosas:** 3d8 + 2d6 veneno (For DC 18 ou +1d6/turno por 3 turnos)
+- **2× Patas afiadas:** 2d8 + 4 cada
+
+**Habilidades especiais:** **Teia mestra:** tece a área (raio 10 m) — alvos testam For DC 18 ou ficam **restritos** (escapam gastando 1 Feito). Lança teia à distância (15 m): For DC 18 ou colado. **Sentir vibrações:** imune a furtividade e invisibilidade enquanto o alvo toca a teia. **Obsessão por Atena:** prioriza filhos de Atena, com +1d6 dano contra eles. **Fraqueza:** é vencida pela própria vaidade — desafios de tecelagem/astúcia podem derrotá-la onde a força falha (uso narrativo).
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -1085,15 +1371,21 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 20 | Tear de Aracne (item lendário: tece encantamentos; Mestre define) |
 
 #### Cila (Scylla)
-> Horror de seis cabeças · Tier 4 · Origem grega
-> *Já foi uma ninfa. Agora é o pesadelo do estreito: seis cabeças em pescoços longos que se lançam do penhasco sobre os conveses, arrancando marinheiros um a um. Você não luta com Cila — você sobrevive a Cila, remando como louco enquanto ela colhe quem estiver ao alcance.*
+> Horror de seis cabeças · Imenso · Tier 4 · Origem grega
+> *Já foi uma ninfa. Hoje tem seis cabeças em pescoços compridos, que descem do penhasco e arrancam marinheiros do convés, um de cada vez. Ninguém espera vencer Cila: o objetivo é passar por ela remando o mais rápido possível.*
 
-**Stats:** PV 300 | AC 16 | Iniciativa +4 | XP: 350
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 300 | 16 | 0 m (presa à rocha) | +4 | **+10** | **18** | 350 |
 
-**Atributos:** For 20 (+5), Des 18 (+4), Int 10 (0), Car 8 (−1)
+**Atributos:** For 20 (+5) · Des 18 (+4) · Int 10 (0) · Car 8 (−1)
 
-**Ataques:** **6 mordidas por turno** (uma por cabeça), cada uma contra um alvo à escolha dentro dos pescoços de 15 m:
-- Mordida: 3d8 + mdf; no acerto pode **agarrar** e erguer um alvo Médio (For DC 16 para escapar; senão é engolido no turno seguinte, 4d8/turno)
+**Resistência:** For +10, Des +9, Int +5, Car +4
+
+**No turno:** 6 Mordidas, uma por cabeça, contra alvos a até 15 m.
+
+**Ataques:**
+- **Mordida:** 3d8 + 5; no acerto pode **agarrar** e erguer um alvo Médio (For DC 18 para escapar; senão é engolido no turno seguinte, 4d8/turno)
 
 **Habilidades especiais:** **Presa ao penhasco** — não sai da toca; é um perigo de **passagem**, não de perseguição. Cortar uma cabeça não a mata (regenera em 1 dia). O clássico dilema: passar por ela é escolher **perder alguns em vez de todos** (Cila × Caríbdis).
 
@@ -1101,7 +1393,7 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 #### Caríbdis (Charybdis)
 > Redemoinho devorador · Tier 4 · Origem grega
-> *Do outro lado do estreito de Cila, a boca que engole o mar. Três vezes por dia, Caríbdis suga tudo — água, navios, heróis — para um abismo sem fundo, e três vezes cospe de volta o que sobrou. Não tem cabeça para cortar nem olho para furar. É a própria água virando armadilha.*
+> *Do outro lado do estreito de Cila fica a boca que engole o mar. Três vezes por dia, Caríbdis suga tudo (água, navios, heróis) para um abismo e depois cospe de volta o que sobrou. Não tem cabeça para cortar nem olho para furar.*
 
 **Stats:** perigo ambiental (sem PV) | XP: 350 (por sobreviver à travessia)
 
@@ -1110,12 +1402,18 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 **Como se resolve:** não se mata um redemoinho — atravessa-se. Rota, timing, sorte e o poder certo. É um **teste de grupo**, não um combate.
 
 #### Ophiotaurus (Bessie)
-> Criatura profética · sem Tier · Origem grega
-> *Metade touro, metade serpente, e absolutamente inofensivo — o Bessie. A profecia diz que quem sacrificar suas entranhas ganha poder para derrubar os deuses. Ou seja: não é uma ameaça, é um **alvo**. Todo mundo quer o Ophiotaurus, e cabe aos heróis mantê-lo vivo e longe de mãos erradas.*
+> Criatura profética · Grande · sem Tier · Origem grega
+> *Metade touro, metade serpente, inofensivo e meio carente; Percy o chamou de Bessie. Segundo a profecia, quem queimar as entranhas dele ganha poder para derrubar os deuses, e por isso todo mundo quer pegá-lo. O trabalho dos heróis é mantê-lo vivo e longe das mãos erradas.*
 
-**Stats:** PV 40 | AC 10 | Iniciativa +0 | XP: — (protegê-lo, não matá-lo)
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 40 | 10 | nado 12 m | +0 | **+10** | **18** | — (protegê-lo, não matá-lo) |
 
-**Atributos:** For 8 (−1), Des 8 (−1), Int 4 (−3), Car 12 (+1)
+**Atributos:** For 8 (−1) · Des 8 (−1) · Int 4 (−3) · Car 12 (+1)
+
+**Resistência:** For +4, Des +4, Int +2, Car +6
+
+**No turno:** Não ataca.
 
 **Comportamento:** dócil, medroso, aquático. **Não é criatura de combate:** é um gancho de missão vivo — escoltá-lo, escondê-lo, impedir o sacrifício. Filhos de Poseidon o acalmam. Matá-lo é o ato de um vilão (e libera um poder terrível — use como consequência sombria da campanha).
 
@@ -1123,17 +1421,23 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 ### Titãs — os Primordiais (Tier 4)
 
-> Os Titãs governaram o cosmos antes dos deuses, e não perdoaram a derrota. Não são "mais um monstro grande": são forças ancestrais com propósito. A **maioria morre como qualquer chefe lendário** — poder bruto que cede à força ou à profecia (os Quatro Pilares, o Titã Menor). Só **dois** são exceção: **Atlas**, que pode ser preso de novo sob o fardo do céu, e **Cronos**, que não se mata — só se adia.
+> Os Titãs governaram o cosmos antes dos deuses e nunca aceitaram a derrota. Como qualquer monstro do mundo de Percy, um Titã derrotado não morre de verdade: se desfaz e volta ao Tártaro, onde pode levar séculos para se refazer. Na mesa, a **maioria** cai como qualquer chefe lendário, pela força ou pela profecia (os Quatro Pilares, o Titã Menor). Só **dois** pedem outra saída: **Atlas**, que pode ser preso de novo sob o peso do céu, e **Cronos**, que só se adia.
 
 #### Cronos — o Senhor do Tempo
-> Titã-rei · Tier 4 · Origem grega
-> *O pai que engoliu os próprios filhos. O tempo obedece a ele — e o tempo, no fim, vence todo mundo. Cronos não aparece inteiro: ele se reergue peça por peça, dentro de um hospedeiro, sussurrando promessas até vestir alguém como uma armadura. Quando você o encara, não está lutando contra um corpo. Está lutando contra a maré.*
+> Titã-rei · Médio (no hospedeiro) · Tier 4 · Origem grega
+> *O Titã que engoliu os próprios filhos e foi cortado em pedaços por eles. Cronos não volta inteiro: precisa de um hospedeiro que aceite carregá-lo, e vai tomando conta dele aos poucos. Em O Último Olimpiano, esse hospedeiro foi Luke Castellan.*
 
-**Stats:** PV 900 | AC 19 | Iniciativa +3 | XP: 600
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 900 | 19 | 9 m | +3 | **+10** | **18** | 600 |
 
-**Atributos:** For 22 (+6), Des 16 (+3), Int 20 (+5), Car 20 (+5)
+**Atributos:** For 22 (+6) · Des 16 (+3) · Int 20 (+5) · Car 20 (+5)
 
-**Ataques:** 2 ataques por turno:
+**Resistência:** For +11, Des +8, Int +10, Car +10
+
+**No turno:** Foice de Cronos (1 ataque) e Distorção Temporal (teste de resistência). Senhor do Tempo: 1× por rodada, sem ação.
+
+**Ataques:**
 - **Foice de Cronos** (a lâmina que castrou o céu): 6d8 — ignora resistências
 - **Distorção Temporal** (raio 10 m): alvos testam Int DC 20 ou ficam **Atordoados** e sem Deslocamento por 1 turno (congelados no tempo)
 
@@ -1145,16 +1449,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 **Suvenires:** — (o que Cronos deixa são itens de campanha e consequências, definidos pelo Mestre).
 
 #### Atlas — o que Carrega o Céu
-> Titã da resistência · Tier 4 · Origem grega
+> Titã da resistência · Enorme · Tier 4 · Origem grega
 > *Condenado a segurar a abóbada celeste nos ombros por toda a eternidade — e furioso com isso. Atlas é força pura e rancor mais puro ainda. A boa notícia: quem carrega o céu tem as duas mãos ocupadas. A má: se ele largar, é com você que ele vai brincar primeiro.*
 
-**Stats:** PV 480 | AC 18 | Iniciativa +2 | XP: 400
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 480 | 18 | 12 m | +2 | **+10** | **18** | 400 |
 
-**Atributos:** For 24 (+7), Des 14 (+2), Int 14 (+2), Car 12 (+1)
+**Atributos:** For 24 (+7) · Des 14 (+2) · Int 14 (+2) · Car 12 (+1)
 
-**Ataques:** 2 ataques por turno:
-- Soco Titânico: 5d8 + mdf
-- Lança de Atlas: 4d10 (alcance 3 m)
+**Resistência:** For +12, Des +7, Int +7, Car +6
+
+**No turno:** 2 ataques: Soco Titânico e Lança de Atlas.
+
+**Ataques:**
+- **Soco Titânico:** 5d8 + 7
+- **Lança de Atlas:** 4d10 (alcance 3 m)
 
 **Habilidades especiais:**
 - **Força colossal:** derruba estruturas, arremessa pedras de tonelada.
@@ -1168,22 +1478,28 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 ### Os Quatro Pilares (irmãos de Cronos)
 
-> Os quatro irmãos que seguraram os cantos do céu enquanto Cronos derrubava o pai — Hipérion, Jápeto, Crio e Coio. Cada um governa um domínio e é um chefe e tanto, mas, **ao contrário do irmão-rei, esses morrem** como qualquer inimigo lendário: são poder colossal, não enigmas. Cada ficha traz uma **skill opcional** que o Mestre pode ligar se quiser subir a ameaça.
+> Os quatro irmãos que seguraram os cantos do céu enquanto Cronos derrubava o pai: Hipérion, Jápeto, Crio e Coio. Cada um governa um domínio e é um chefe e tanto, mas, ao contrário do irmão-rei, caem em combate como qualquer inimigo lendário. Cada ficha traz uma **skill opcional** que o Mestre pode ligar se quiser subir a ameaça.
 
 #### Hipérion — o Titã da Luz
-> Titã do sol oriente · Tier 4 · Origem grega
+> Titã do sol oriente · Grande · Tier 4 · Origem grega
 > *O brilho antes de Apolo. Hipérion arde tão forte que olhar para ele já dói — e ele sabe disso. Luz que cega, calor que consome, arrogância que ofusca o resto. Guerreiros correm para cima dele e passam metade da luta sem enxergar a própria espada.*
 
-**Stats:** PV 450 | AC 17 | Iniciativa +3 | XP: 380
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 450 | 17 | 12 m | +3 | **+10** | **18** | 380 |
 
-**Atributos:** For 20 (+5), Des 16 (+3), Int 14 (+2), Car 16 (+3)
+**Atributos:** For 20 (+5) · Des 16 (+3) · Int 14 (+2) · Car 16 (+3)
 
-**Ataques:** 2 ataques por turno:
-- Golpe Flamejante: 4d8 + 2d6 fogo
+**Resistência:** For +10, Des +8, Int +7, Car +8
+
+**No turno:** Golpe Flamejante (1 ataque) e Explosão Solar (teste de resistência, 1× a cada 2 turnos); nos outros turnos, 2 Golpes Flamejantes.
+
+**Ataques:**
+- **Golpe Flamejante:** 4d8 + 2d6 fogo
 - **Explosão Solar** (cone 6 m, 1× a cada 2 turnos): 5d6 fogo + alvos testam For DC 18 ou ficam **cegos** por 1 turno
 
 **Habilidades especiais:**
-- **Aura ofuscante:** inimigos que começam o turno adjacentes testam For DC 16 ou atacam com desvantagem (ofuscados). **Imune a fogo.**
+- **Aura ofuscante:** inimigos que começam o turno adjacentes testam For DC 18 ou atacam com desvantagem (ofuscados). **Imune a fogo.**
 - **Matável por combate.** No cânone foi *contido* — Grover o aprisionou numa árvore —, mas isso é uma **opção narrativa** de quem não quer (ou não consegue) matá-lo, não a única saída.
 - **Skill opcional (Mestre):** *Nova* — 1× por combate explode em luz (raio 10 m): 6d6 fogo e todos testam For DC 18 ou ficam **cegos** por 2 turnos.
 
@@ -1193,16 +1509,22 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 10 | Fragmento solar (arma ganha +1d6 radiante permanente) |
 
 #### Jápeto — o Titã da Mortalidade
-> Pai de Atlas e Prometeu · Tier 4 · Origem grega
-> *O mais sombrio dos quatro: seu domínio é o fim da vida. Empala com uma lança que parece feita de trevas — mas há ironia nele, porque quem governa a morte também sabe adiá-la. (No cânone, jogado no Lethe, esqueceu quem era e virou o gentil "Bob". Um Titã que perdeu a memória e ganhou uma alma.)*
+> Pai de Atlas e Prometeu · Grande · Tier 4 · Origem grega
+> *O mais sombrio dos quatro: seu domínio é o fim da vida, e ele empala com uma lança que parece feita de trevas. No cânone, Percy o derrubou no rio Lete, e Jápeto esqueceu quem era e virou o gentil "Bob", que mais tarde salvou Percy e Annabeth no Tártaro.*
 
-**Stats:** PV 480 | AC 17 | Iniciativa +2 | XP: 400
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 480 | 17 | 12 m | +2 | **+10** | **18** | 400 |
 
-**Atributos:** For 22 (+6), Des 14 (+2), Int 15 (+2), Car 12 (+1)
+**Atributos:** For 22 (+6) · Des 14 (+2) · Int 15 (+2) · Car 12 (+1)
 
-**Ataques:** 2 ataques por turno:
+**Resistência:** For +11, Des +7, Int +7, Car +6
+
+**No turno:** 2 ataques: Lança do Impalador e Soco Titânico.
+
+**Ataques:**
 - **Lança do Impalador** (lança longa sombria): 4d10, alcance 3 m; no acerto, alvo testa For DC 18 ou fica **empalado** (restrito + 1d8/turno até se soltar gastando 1 Feito)
-- Soco Titânico: 4d8 + mdf
+- **Soco Titânico:** 4d8 + 6
 
 **Habilidades especiais:**
 - **Regeneração da Morte:** recupera **30 PV/turno** (governa o próprio fim). Resistência a veneno e a dano necrótico.
@@ -1214,15 +1536,21 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 10 | Ponta da lança (lança de ferro estígio +4 dano) |
 
 #### Crio — o Titã das Constelações
-> Guardião do sul · Tier 4 · Origem grega
+> Guardião do sul · Grande · Tier 4 · Origem grega
 > *O Titã cujo poder está escrito nas estrelas. Chifres de carneiro, olhar que reflete o céu noturno e uma vontade de esmagar quem se atreve a olhar para cima. Onde Crio pisa, a noite responde.*
 
-**Stats:** PV 430 | AC 16 | Iniciativa +2 | XP: 370
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 430 | 16 | 12 m | +2 | **+10** | **18** | 370 |
 
-**Atributos:** For 21 (+5), Des 14 (+2), Int 14 (+2), Car 14 (+2)
+**Atributos:** For 21 (+5) · Des 14 (+2) · Int 14 (+2) · Car 14 (+2)
 
-**Ataques:** 2 ataques por turno:
-- Marreta Estelar: 5d8 + mdf
+**Resistência:** For +10, Des +7, Int +7, Car +7
+
+**No turno:** 2 ataques, em qualquer combinação de Marreta Estelar e Meteoro.
+
+**Ataques:**
+- **Marreta Estelar:** 5d8 + 5
 - **Meteoro** (à distância, 30 m): 4d6 + ignição (1d6/turno por 2 turnos)
 
 **Habilidades especiais:**
@@ -1235,15 +1563,21 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 10 | Chifre (clava estelar +3 dano, brilha no escuro) |
 
 #### Coio — o Titã do Intelecto
-> Eixo do norte · Tier 4 · Origem grega
+> Eixo do norte · Grande · Tier 4 · Origem grega
 > *O Titã da mente inquisitiva e das profecias antigas — avô de Apolo e Ártemis por parte de Leto. Coio não é o mais forte dos irmãos, mas é o que já sabe o que você vai fazer. Enfrentá-lo é xadrez contra quem lê o tabuleiro três lances à frente.*
 
-**Stats:** PV 400 | AC 17 | Iniciativa +4 | XP: 370
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 400 | 17 | 12 m | +4 | **+10** | **18** | 370 |
 
-**Atributos:** For 18 (+4), Des 16 (+3), Int 20 (+5), Car 16 (+3)
+**Atributos:** For 18 (+4) · Des 16 (+3) · Int 20 (+5) · Car 16 (+3)
 
-**Ataques:** 2 ataques por turno:
-- Cajado do Eixo: 4d8 + mdf
+**Resistência:** For +9, Des +8, Int +10, Car +8
+
+**No turno:** Cajado do Eixo (1 ataque) e Palavra Profética (teste de resistência, 1× a cada 2 turnos); nos outros turnos, 2 ataques de Cajado do Eixo.
+
+**Ataques:**
+- **Cajado do Eixo:** 4d8 + 4
 - **Palavra Profética** (raio 10 m): inimigos testam Int DC 18 ou perdem o Reflexo e ficam **Atordoados** por 1 turno (visões do próprio fim)
 
 **Habilidades especiais:**
@@ -1256,19 +1590,25 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | 10 | Cajado do Eixo (foco arcano: +10 PM máximo enquanto empunhado) |
 
 #### Titã Menor
-> Primordial de segunda geração · Tier 4 · Origem grega
+> Primordial de segunda geração · Grande · Tier 4 · Origem grega
 > *Além dos grandes nomes, há uma dúzia de Titãs menos famosos — mas nem por isso menos perigosos. Prometeu e sua astúcia, Perses e a destruição, Oceano e as marés, Têmis e a lei antiga. Cada um traz o poder do seu domínio, e nenhum deles tem um "ponto fraco" conveniente. Às vezes o monstro é só forte mesmo.*
 
-**Stats:** PV 350 | AC 16 | Iniciativa +1 | XP: 320
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 350 | 16 | 9 m | +1 | **+10** | **18** | 320 |
 
-**Atributos:** For 20 (+5), Des 12 (+1), Int 16 (+3), Car 14 (+2)
+**Atributos:** For 20 (+5) · Des 12 (+1) · Int 16 (+3) · Car 14 (+2)
 
-**Ataques:** 2 ataques por turno:
-- Golpe Titânico: 4d8 + mdf
+**Resistência:** For +10, Des +6, Int +8, Car +7
+
+**No turno:** 2 ataques: Golpe Titânico e Poder do Domínio.
+
+**Ataques:**
+- **Golpe Titânico:** 4d8 + 5
 - **Poder do Domínio** (o Mestre escolhe conforme o Titã): raio/maré/fogo/estelar — 4d6 + efeito temático
 
 **Habilidades especiais:**
-- **Essência do domínio:** resistência ao próprio elemento; um truque ligado ao tema (Prometeu rouba fogo/engana; Oceano invoca água; Krios confunde com constelações).
+- **Essência do domínio:** resistência ao próprio elemento; um truque ligado ao tema (Prometeu rouba fogo e engana; Oceano invoca água; Têmis impõe a lei antiga).
 - **Sem condição especial:** este Titã **não** tem uma saída conveniente — é derrotado pela força, pela profecia, ou por muita criatividade. Um chefe difícil, e mortal por combate normal.
 
 **Suvenires (1d20):**
@@ -1286,51 +1626,83 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 #### Semideus Renegado
 > Semideus hostil · escala com o nível · Origem: qualquer deus
-> *O que dói não é a espada — é ver alguém como você do outro lado. Filho de deus que escolheu o rancor, o poder ou a vingança. Luta com tudo que você luta, e conhece os mesmos truques.*
+> *Um semideus que escolheu o outro lado, por rancor, por poder ou porque alguém prometeu o que os deuses nunca deram. Luke Castellan é o exemplo mais famoso. Luta do mesmo jeito que vocês e conhece os mesmos truques.*
 
-**Stats (referência nv 8):** PV 60 | AC 16 | Iniciativa +3 | XP: 100 (ajuste pelo nível)
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 60 (nv 8) | 16 | 9 m | +3 | como um herói | DC de magia de herói | 100 (ajuste pelo nível) |
 
 **Atributos:** conforme o deus (monte pela ficha da linhagem).
 
-**Ataques e poderes:** Arma Predileta + Estilo de Combate + 2-3 heranças/escolhas/magias do deus dele, até o nível escolhido.
+**No turno:** como um herói: Feito, Deslocamento, Reflexo, Gesto e Rompante.
+
+**Ataques e poderes:** Arma Predileta, Estilo de Combate, Traço de Sangue do deus dele e 2 ou 3 heranças, escolhas ou magias até o nível escolhido. O ataque é d20 + mod + BDP, como o dos heróis.
 
 **Comportamento:** pensa como um PJ — foca o alvo mais frágil, recua quando perde, negocia, trai. **Fraqueza:** o mesmo herói que é; sangra e morre como qualquer semideus.
 
 #### Mercenário Mortal
-> Humano treinado · Tier 1-2 · Origem mortal
+> Humano treinado · Médio · Tier 2 · Origem mortal
 > *Sem uma gota de sangue divino — e mesmo assim durão o bastante para caçar quem tem. Enxerga através da Névoa, compra bronze celestial no mercado negro e cobra caro. Subestime "só um mortal" e descubra o quanto uma emboscada bem armada machuca.*
 
-**Stats:** PV 45 | AC 15 | Iniciativa +2 | XP: 50
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 45 | 15 | 9 m | +2 | **+6** | **14** | 50 |
 
-**Atributos:** For 15 (+2), Des 15 (+2), Int 12 (+1), Car 12 (+1)
+**Atributos:** For 15 (+2) · Des 15 (+2) · Int 12 (+1) · Car 12 (+1)
 
-**Ataques:** armas mortais de qualidade + **munição/lâminas de bronze celestial** (conseguiu comprar). Táticas sujas: emboscada, reféns, granadas.
+**Resistência:** For +5, Des +5, Int +4, Car +4
 
-**Habilidades especiais:** treinado em várias Habilidades; **sem poderes divinos**. Vence por número, preparo e terreno.
+**No turno:** 2 ataques, em qualquer combinação de Pistola e Faca de combate. A Granada substitui os dois.
+
+**Ataques:**
+- **Pistola** (à distância, 30 m): 2d6 + 2 perfurante, com balas de bronze celestial
+- **Faca de combate:** 1d6 + 2 cortante, lâmina de bronze celestial
+- **Granada** (1× por combate, raio 3 m num ponto a até 15 m): 3d6, Des DC 14 para metade
+
+**Habilidades especiais:** Enxerga através da Névoa. Treinado em Espreita e Instinto. **Sem poderes divinos:** vence por número, preparo e terreno (emboscada, reféns, cobertura).
+
+**Comportamento:** luta de trás da cobertura e se rende ou foge quando o pagamento deixa de valer o risco.
 
 #### Cultista
-> Fanático humano · Tier 1-3 (em grupo) · Origem mortal
+> Fanático humano · Médio · Tier 1 · Origem mortal
 > *Servem a coisas que não deviam existir — por fé, por medo ou por uma promessa de poder que nunca vem. Um sozinho é patético. Trinta entoando o mesmo cântico, cercando um altar, já é outra conversa. O perigo raramente são eles: é o que estão acordando.*
 
-**Stats (cada):** PV 30 | AC 13 | Iniciativa +1 | XP: 35
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 30 | 13 | 9 m | +1 | **+4** | **12** | 35 |
 
-**Atributos:** medianos (nada acima de 13).
+**Atributos:** For 10 (0) · Des 12 (+1) · Int 10 (0) · Car 13 (+1)
 
-**Ataques:** adagas rituais, armas improvisadas.
+**Resistência:** For +2, Des +3, Int +2, Car +3
 
-**Habilidades especiais:** **Ritual** — em grupo (5+), gastam turnos para **invocar ou fortalecer** um monstro (o verdadeiro perigo). **Fervor:** imunes a medo enquanto o líder vive.
+**No turno:** 1 ataque de Adaga ritual, **ou** o Feito no Ritual.
+
+**Ataques:**
+- **Adaga ritual:** 1d4 + 1
+
+**Habilidades especiais:**
+- **Ritual:** a cada rodada em que pelo menos **5 cultistas** gastam o Feito entoando, o ritual avança 1 passo. Com **3 passos**, ele se completa: o monstro que eles servem desperta, ou um monstro presente ganha a variante **Alfa** (Variantes rápidas). Derrubar cultistas até sobrarem menos de 5 interrompe a contagem, mas não a zera.
+- **Fervor:** imunes a Amedrontado e Abalado enquanto o líder deles estiver de pé.
 
 #### Senhor Mortal (Imperador)
-> Vilão mortal de poder · chefe de arco · Origem mortal (antiga)
+> Vilão mortal de poder · Médio · Tier 3 · chefe de arco · Origem mortal (antiga)
 > *Um mortal que roubou um naco de imortalidade e nunca devolveu. Séculos de riqueza, exércitos, monstros na coleira e uma paciência de quem tem todo o tempo do mundo. Não luta: comanda. E quando você finalmente o encara, descobre que matar o corpo é a parte fácil — arrancar as raízes é que leva uma campanha.*
 
-**Stats:** PV 120 | AC 17 | Iniciativa +2 | XP: 200
+| PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
+|---|---|---|---|---|---|---|
+| 120 | 17 | 9 m | +2 | **+8** | **16** | 200 |
 
-**Atributos:** For 14 (+2), Des 14 (+2), Int 18 (+4), Car 20 (+5)
+**Atributos:** For 14 (+2) · Des 14 (+2) · Int 18 (+4) · Car 20 (+5)
 
-**Ataques:** raramente os próprios — comanda monstros e capangas. Se acuado: arma encantada + recursos ocultos.
+**Resistência:** For +6, Des +6, Int +8, Car +9
 
-**Habilidades especiais:** **Presença imperial** (aliados imunes a medo; inimigos testam Car DC 16 ou hesitam 1 turno). **Difícil de matar:** recursos, sósias e fortunas fazem dele um **arco inteiro**, não um combate. Imune a controle mental fraco.
+**No turno:** 2 ataques com a Arma encantada, **ou** 1 Ordem. A Presença imperial é um Gesto.
+
+**Ataques:**
+- **Arma encantada:** 2d8 + 2 (o Mestre escolhe a arma; é mágica e fere monstros)
+- **Ordem:** um capanga ou monstro aliado a até 18 m que o ouça faz 1 ataque agora, usando o Reflexo dele.
+
+**Habilidades especiais:** **Presença imperial:** os aliados dele são imunes a medo. **Gesto**, 1× por combate: inimigos a até 18 m testam Car DC 16 ou perdem o Deslocamento e o Reflexo no próximo turno deles. **Difícil de matar:** recursos, sósias e fortunas fazem dele um **arco inteiro**, não um combate. Imune a controle mental fraco.
 
 **Suvenires:** o que um humano deixa — dinheiro, equipamento, documentos, e as **consequências** de tê-lo derrubado.
 
@@ -1493,7 +1865,7 @@ Monstros não dropam ouro nem armas modernas. Esses vêm de inimigos humanos (gu
 
 ### 5.8. Relíquias de campanha
 
-> Uma relíquia **não é comprada nem dropada** — é conquistada. É a recompensa épica de um arco: dada por um deus grato, achada no fundo de uma missão impossível, ou erguida do corpo de um inimigo lendário. E ela **cresce com o herói**.
+> Relíquias não se compram e não caem de monstro: o herói as conquista. São a recompensa de um arco, dadas por um deus agradecido, achadas no fundo de uma missão impossível ou tiradas do corpo de um inimigo lendário. E elas **crescem com o herói**.
 
 **Como funcionam:**
 - **Vínculo.** Cada relíquia se sintoniza com **1 herói** (quem a mereceu). Só ele acessa os poderes dos estágios avançados; nas mãos de outro, é só um item bonito.
@@ -1516,7 +1888,7 @@ Monstros não dropam ouro nem armas modernas. Esses vêm de inimigos humanos (gu
 - **Desperta** (após salvar um aliado caído a 0 PV): +3 AC; 1× por combate, absorve um ataque inteiro destinado a você ou a um aliado adjacente.
 - **Plena:** aliados adjacentes ganham +2 AC; 1× por dia, ergue uma barreira que bloqueia uma magia ou um ataque em área.
 
-**🧭 Bússola das Moiras** — *o fio do destino enrolado num ponteiro. Ela não aponta o norte — aponta para onde a profecia quer você.*
+**🧭 Bússola das Moiras** — *o fio do destino enrolado num ponteiro. Ela aponta para onde a profecia quer levar você.*
 - **Adormecida:** aponta sempre o rumo mais relevante à profecia do arco (ferramenta de Mestre para guiar).
 - **Desperta:** 1× por sessão, faz uma pergunta de **sim/não** sobre o futuro próximo — resposta verdadeira, mas enigmática.
 - **Plena:** 1× por arco, as Moiras concedem um **fio reservado**: refaça uma cena ou decisão crucial (rebobina narrativa). Usar isso atrai a atenção das Moiras — nada é de graça.
@@ -1592,7 +1964,7 @@ Monstros não dropam ouro nem armas modernas. Esses vêm de inimigos humanos (gu
 | **95** | **Ira de Ares** *(temática PJ)* | Você gritou um palavrão que ofendeu Ares. Pelo resto da luta, todos os seus inimigos têm **+1d6 dano** em ataques contra você. |
 | **96** | **Maldição das Moiras** *(temática PJ)* | As Moiras notaram você. Sua próxima rolagem importante (de combate, de teste, qualquer uma) é com **desvantagem cumulativa de 1d4**. |
 | **97** | **Profecia Ruim** *(temática PJ)* | Você ouve sussurro do Oráculo prevendo seu próximo erro. Pelo resto da sessão, qualquer 1 natural rolado por você é tratado como rolagem 95–96 (efeito grave) em vez de menor. |
-| **98** | **777 Caça-Níqueis** | Rola 3d20 e aplica os 3 resultados ao seu personagem (rola 3 efeitos diferentes nessa mesma tabela). Se cair em 93+ em um dos 3, ignora aquele e re-rola. |
+| **98** | **777 Caça-Níqueis** | Role mais 3 vezes nesta tabela (1d100 cada) e sofra os 3 efeitos. Se algum cair em 93 ou mais, ignore-o e role de novo. |
 | **99** | **Seu Irmão Mais Velho** | Você se acerta com o ataque normal. Aplica dano normal a si mesmo. |
 | **100** | **Pare de Se Bater** | Você se acerta com **acerto crítico máximo**: subtrai do seu PV o dano máximo possível desse ataque (rola dado de dano no máximo, dobra). Pode ser fatal. |
 
@@ -1648,13 +2020,13 @@ Uma profecia soa como **destino sendo declarado**, não como instrução ao grup
 - **Tom declarativo, no futuro do destino:** em **2ª pessoa** nas profecias de missão ("irás para o oeste", "falharás em salvar", como as do Percy) ou em **3ª** nas Grandes Profecias ("hão de ir", "um perecerá"). A profecia afirma o que *vai* acontecer, não manda o grupo fazer. Números são bem-vindos ("Cinco devem ir…").
 - **Enigmática por epítetos:** pessoas e lugares aparecem por descrição, **nunca por nome** — "a deusa acorrentada", "a desgraça do Olimpo", "pelas mãos de um parente". O grupo tem que decifrar (e vai errar pelo menos uma linha).
 - **Termina no agourento e pessoal:** a última linha é ambígua e dói.
-- **Rime — e em português.** No original do Rick os versos **rimam**, em **dísticos** (AABB) ou num só som (AAAA) — é a rima que dá o peso de sentença (no cânone: *turned/returned, friend/end*; *bone/own/stone/alone*; *chains/rain, trail/prevail, withstand/hand*). As traduções costumam perder isso — **não perca**. Como o sistema é em PT, faça a rima **em português**, versos curtos e tom grave. Rimar dá trabalho; é esse trabalho que separa uma profecia de um bilhete.
+- **Rime, em português.** No original do Rick os versos **rimam**, em **dísticos** (AABB) ou num só som (AAAA), e é a rima que dá o peso de sentença (no cânone: *turned/returned, friend/end*; *bone/own/stone/alone*; *chains/rain, trail/prevail, withstand/hand*). As traduções costumam perder isso. Como o sistema é em português, faça a rima **em português**, com versos curtos e tom grave.
 
 **Exemplo — a profecia do *Ladrão de Raios*, com a rima vertida para o português:**
-> *Ao oeste, ao deus que virou, hão de ir,*
-> *e o que foi tomado, hão de restituir;*
-> *por um que se diz amigo, hão de tombar,*
-> *e o que mais amam, hão de ver findar.*
+> *Irás para o oeste, ao deus que se voltou,*
+> *e acharás e devolverás o que se roubou;*
+> *por quem te chama de amigo serás traído,*
+> *e no fim falharás em salvar o mais querido.*
 
 (No original: *turned/returned*, *friend/end* — dísticos AABB. A sentença é a mesma; a rima, nossa.)
 
@@ -1670,20 +2042,20 @@ As **Grandes Profecias** do cânone (a do Olimpo, a dos Sete) usam a mesma craft
 - **Uma escolha binária no fim:** o dilema que decide tudo ("preservar ou arrasar").
 - **Nomes próprios míticos e imagética grandiosa** (Portas da Morte, aço amaldiçoado, tempestade ou fogo).
 
-Ela não é a bússola de uma sessão — é o **esqueleto da campanha inteira** (ver 8.4 e 8.5).
+Ela serve de **esqueleto para a campanha inteira**, não para uma sessão só (ver 8.4 e 8.5).
 
 **Exemplos do cânone, com a rima vertida para o português:**
 
 *A Grande Profecia (do Olimpo):*
-> *Um meio-sangue, dos deuses antigos filho,*
-> *Chegará aos dezesseis apesar de empecilhos.*
-> *Num sono sem fim o mundo estará,*
-> *E a alma do herói, a lâmina maldita ceifará.*
-> *Uma escolha seus dias vai encerrar,*
-> *O Olimpo preservar ou arrasar.*
+> *Um meio-sangue dos deuses mais antigos*
+> *chegará aos dezesseis, apesar dos perigos;*
+> *verá o mundo num sono sem fim,*
+> *e a lâmina maldita ceifará sua alma, enfim.*
+> *Uma só escolha seus dias vai findar:*
+> *o Olimpo preservar ou arrasar.*
 
 *A Profecia dos Sete:*
-> *Sete meios sangues ao chamado hão de vir,*
+> *Sete meios-sangues ao chamado hão de vir,*
 > *por tempestade ou fogo, o mundo há de cair.*
 > *Um juramento a cumprir com o alento final,*
 > *e inimigos em armas às Portas da Morte, afinal.*
@@ -1706,10 +2078,10 @@ Ela não é a bússola de uma sessão — é o **esqueleto da campanha inteira**
 
 ### 8.5. Arco em etapas (e como ele vira XP)
 
-Uma profecia central de 5 linhas (8.1) já é o **esqueleto de um arco**: cada linha vira uma ou duas etapas jogáveis. Transformar o verso em etapas dá ao grupo uma bússola e a você os ganchos para soltar o **XP de Jornada** (Livro do Jogador, 5.1.1).
+Uma profecia central (8.1) já é o **esqueleto de um arco**: cada linha vira uma ou duas etapas jogáveis. Transformar o verso em etapas dá ao grupo uma bússola e a você os ganchos para soltar o **XP de Jornada** (Livro do Jogador, 5.1.1).
 
 **Como montar:**
-1. Pegue as 5 linhas da profecia.
+1. Pegue as linhas da profecia.
 2. Para cada linha, defina **1 etapa concreta** — um lugar a alcançar, um inimigo a enfrentar, uma verdade a descobrir.
 3. Conforme o grupo cumpre cada etapa, conceda o XP de Jornada e revele a próxima.
 
@@ -1722,10 +2094,10 @@ Uma profecia central de 5 linhas (8.1) já é o **esqueleto de um arco**: cada l
 
 | Linha da profecia | Etapa jogável | XP de Jornada |
 |---|---|---|
-| "Irás para o oeste enfrentar o deus que se voltou" | Atravessar o país até a entrada do submundo (LA) | 30% |
-| "Devolverás o roubado e retornarás" | Recuperar o raio mestre e escapar de Hades | 30% |
-| "O traidor mais ardiloso revelarás" | Desmascarar o verdadeiro ladrão | +10% (reviravolta) |
-| "No fim, falhas ao salvar o mais importante" | Clímax: a escolha final do arco | 50-100% |
+| "Irás para o oeste, ao deus que se voltou" | Atravessar o país até a entrada do submundo (Los Angeles) | 30% |
+| "e acharás e devolverás o que se roubou" | Recuperar o raio-mestre e escapar de Hades | 30% |
+| "por quem te chama de amigo serás traído" | Desmascarar o verdadeiro ladrão | +10% (reviravolta) |
+| "e no fim falharás em salvar o mais querido" | Clímax: a escolha final do arco | 50-100% |
 
 > **Dica:** anuncie as etapas como objetivos vagos ("o oeste"), não como lista de tarefas. A graça é o grupo **descobrir** o que cada linha queria dizer — e errar pelo menos uma (8.2).
 
@@ -1805,11 +2177,11 @@ Ao fechar um arco, o grupo costuma voltar ao acampamento e passar um tempo lá �
 | **Treinar um Estilo** | 2 semanas + um treinador | Aprende um Estilo de Combate no patamar Iniciado (Jogador 2.7). Treinador = conselheiro de chalé, Quíron/Lupa, ou um aliado que já domine o estilo. |
 | **Recuperar-se por completo** | 1 semana | PV/PM/Ímpeto cheios, **todos os níveis de exaustão** removidos e **ferimentos graves** tratados. |
 | **Forjar / reparar** | varia | Filho de Hefesto/Vulcano (ou o ferreiro do acampamento) cria ou conserta equipamento; bronze celestial / ouro imperial disponível (seção 9). |
-| **Fortalecer um vínculo** | 1 cena | Escolha um aliado (PJ ou NPC) e invista numa cena de convívio. Enquanto ele estiver consciente e por perto, o **+2 do Teste das Moiras** (Jogador 8.6) vira **+3** para você. Os laços salvam de verdade. |
+| **Fortalecer um vínculo** | 1 cena | Escolha um aliado (PJ ou NPC) e invista numa cena de convívio. Enquanto ele estiver consciente e por perto, o **+2 do Teste das Moiras** (Jogador 8.6) vira **+3** para você. |
 | **Buscar orientação** | 1 dia | Oráculo, quadro de missões ou mentor: ganha a próxima pista/missão (gancho de Mestre). |
 | **Pesquisar** | 1 dia | Na biblioteca/arquivos do acampamento, aprende **de antemão** a fraqueza de um monstro ou vilão do próximo arco (como Saber dos Monstros, sem teste). |
 
-> **Ritmo:** ofereça uma janela de downtime a cada arco fechado. É onde o acampamento vira **lar**, não só cenário — e onde os personagens ganham profundidade entre uma profecia e outra.
+> **Ritmo:** ofereça uma janela de downtime a cada arco fechado. É ali que os personagens ganham profundidade entre uma profecia e outra.
 
 ### 10.4. Estrutura e figuras
 

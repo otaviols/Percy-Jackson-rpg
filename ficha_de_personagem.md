@@ -91,6 +91,11 @@ Armas do estilo: ___
 
 ## Poderes
 
+### Traço de Sangue
+
+**___** — ___ *(se o seu deus tiver: como ganha, máximo e como gasta)*
+No combate: ___ / ___
+
 ### Heranças
 
 **Nv 1 · ___** — ___
