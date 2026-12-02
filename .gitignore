@@ -1,0 +1,3 @@
+# Campanhas pessoais: só a aventura de exemplo vai para o repositório
+campanhas/*
+!campanhas/aventura_exemplo.md

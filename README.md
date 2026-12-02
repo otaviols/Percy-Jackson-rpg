@@ -11,14 +11,15 @@
 | **[Livro do Mestre](livro_do_mestre.md)** | Princípios de mestre, **bestiário com 56 monstros** (Titãs, Gigantes anti-deus, antagonistas humanos e variantes inclusos), suvenires, **60 itens mágicos**, **relíquias e dádivas divinas**, **construção de encontros**, tabelas de críticos, profecia e **arcos**, **economia/loja**, **o Acampamento e downtime** |
 | **[Ficha de Personagem](ficha_de_personagem.md)** | Modelo preenchível (1 página), com as fórmulas de cada campo derivado |
 | **[Aventura-exemplo](campanhas/aventura_exemplo.md)** | "Cheiro de Enxofre" — aventura introdutória nv 1-3 pronta para rodar |
-| **[Campanha: A Serra sem Névoa](campanhas/a_serra_sem_nevoa.md)** | Arco médio na Chapada Diamantina (BA) para 5-7 heróis, nv 3-7, 8-10 sessões, com profecia central |
+
+> A pasta `campanhas/` também serve para as suas campanhas. Só a aventura-exemplo vai para o repositório; o resto fica ignorado pelo `.gitignore`.
 
 ## O que este sistema é
 
 - **Mundo moderno + mitologia escondida.** Heróis vão à escola, têm trabalho, e no fim de semana enfrentam Fúrias no shopping.
 - **Linhagem divina importa.** Seu pai ou mãe divino define suas forças, fraquezas e estilo de jogo.
 - **35 ancestrais únicos** com mecânicas distintas (Olimpianos gregos e romanos, Bênção de deusas virgens, Deuses menores como Hécate, Hipnos, Tique).
-- **Combate tático com elementos sobrenaturais.** d20 + atributo + perícia para testes; magias com PM; **Ímpeto** como recurso especial para filhos de Ares/Marte/Belona.
+- **Combate tático com elementos sobrenaturais.** d20 + atributo + BDP (se treinado) para testes; magias com PM; **Ímpeto** como recurso especial para filhos de Ares/Marte/Belona.
 - **Profecia e destino** guiando campanhas grandes.
 
 ## Como começar a jogar
@@ -38,7 +39,6 @@
 🔧 **Próximas melhorias possíveis (não bloqueantes):**
 - Mais itens mágicos
 - Bestiário expandido (mais variantes de cada monstro)
-- Tabela de construção de encontros (orçamento de XP por número de PJs)
 - Mais aventuras-exemplo e relíquias de campanha
 
 ## Conversão para outros formatos
