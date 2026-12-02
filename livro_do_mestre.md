@@ -129,30 +129,47 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 1. Escolha a **dificuldade** e multiplique o valor abaixo pelo **número de heróis** → esse é o **orçamento de XP** do encontro.
 2. Junte monstros cujos XP **somados** caibam no orçamento.
 
-**Orçamento de XP por herói:**
+**Orçamento de XP por herói** (pelo nível médio do grupo):
 
-| Faixa do grupo | Fácil | Padrão | Difícil | Mortal |
+| Nível | Fácil | Padrão | Difícil | Mortal |
 |---|---|---|---|---|
-| **nv 1-5** | 10 | 20 | 35 | 50 |
-| **nv 6-10** | 30 | 55 | 85 | 120 |
-| **nv 11-15** | 70 | 130 | 190 | 260 |
-| **nv 16-20** | 200 | 350 | 500 | 700 |
+| 1 | 10 | 15 | 25 | 30 |
+| 2 | 15 | 20 | 25 | 35 |
+| 3 | 15 | 25 | 30 | 40 |
+| 4 | 20 | 25 | 35 | 45 |
+| 5 | 20 | 30 | 45 | 55 |
+| 6 | 25 | 35 | 45 | 60 |
+| 7 | 25 | 35 | 50 | 60 |
+| 8 | 25 | 40 | 55 | 65 |
+| 9 | 30 | 45 | 60 | 75 |
+| 10 | 35 | 50 | 65 | 80 |
+| 11 | 45 | 65 | 90 | 110 |
+| 12 | 45 | 70 | 90 | 115 |
+| 13 | 55 | 85 | 110 | 140 |
+| 14 | 60 | 90 | 115 | 145 |
+| 15 | 60 | 90 | 120 | 150 |
+| 16 | 75 | 110 | 140 | 175 |
+| 17 | 80 | 115 | 155 | 190 |
+| 18 | 80 | 120 | 160 | 195 |
+| 19 | 85 | 125 | 165 | 200 |
+| 20 | 90 | 135 | 175 | 215 |
 
-> **Orçamento total = valor da tabela × nº de heróis.**
+> **Orçamento total = valor da tabela × nº de heróis.** O que cada dificuldade quer dizer: **fácil** gasta cerca de 15% do PV somado do grupo, **padrão** cerca de 30%, **difícil** metade, e **mortal** três quartos, com boa chance de alguém cair. A tabela foi calculada com um grupo-tipo (um guerreiro, um semideus de linha de frente, um arqueiro e um conjurador) contra monstros medianos de cada Tier; grupos muito otimizados aguentam um degrau acima.
 
-**Regra do bando (ação-economia).** Muitos inimigos agem mais vezes do que um só. Se o encontro tiver **mais monstros que heróis**, multiplique o XP somado dos monstros por **1,25** antes de comparar ao orçamento. Já um **chefe solitário** rende o contrário: pode custar até **1,5×** o orçamento e ainda ser justo (concentra todo o dano num alvo, e o grupo o foca de volta).
+**Regra do bando (ação-economia).** Muitos inimigos agem mais vezes do que um só. Se o encontro tiver **mais monstros que heróis**, multiplique o XP somado dos monstros por **1,25** antes de comparar ao orçamento. Já um **chefe solitário** pode custar até **1,5×** o orçamento e ainda ser justo, porque o grupo inteiro concentra o ataque nele.
 
 **Exemplos (grupo de 4 heróis):**
-- **Nv 2, padrão** → 4 × 20 = **80 XP.** Ex.: 2 Harpias (35+35 = 70). ✓
-- **Nv 8, padrão** → 4 × 55 = **220 XP.** Ex.: 2 Empousai (160) + 2 Dracaenae (60) = 220. ✓
-- **Nv 13, difícil** → 4 × 190 = **760 XP.** Ex.: 4 monstros Tier 3 (~600 somados) × 1,25 (bando) ≈ 750. ✓
-- **Nv 4, chefe** → orçamento padrão 80 × 1,5 = **120.** Ex.: 1 Minotauro (100) como mini-boss da missão. ✓
+- **Nv 2, padrão** → 4 × 20 = **80 XP.** Ex.: 2 Harpias (35 + 35 = 70). ✓
+- **Nv 8, padrão** → 4 × 40 = **160 XP.** Ex.: 2 Empousai (80 + 80). ✓
+- **Nv 13, difícil** → 4 × 110 = **440 XP.** Ex.: Minotauro (100) + 2 Lobisomens de Lycaon (220) + uma Fúria (90) = 410. ✓
+- **Nv 18, padrão** → 4 × 120 = **480 XP.** Ex.: 1 Gigante (350) como chefe, com 1 Fúria (90) ao lado. ✓
+- **Nv 4, chefe** → padrão 4 × 25 = 100, × 1,5 = **150.** Ex.: 1 Minotauro (100) como chefe da missão. ✓
 
-> **Sem tempo para contas?** Regra de bolso: **1 monstro do Tier da faixa por herói** = encontro padrão. Tire monstros para facilitar, adicione (ou suba de Tier) para apertar.
+> **Sem tempo para contas?** Regra de bolso para um encontro padrão com 4 heróis: **4 monstros Tier 1** (nv 1-5), **3 monstros Tier 2** (nv 6-10), **2 a 3 monstros Tier 3** (nv 11-15) ou **1 monstro Tier 4** com um ou dois ajudantes (nv 16-20). No começo de cada faixa, tire um monstro; no fim, ponha um.
 
 > **Cuidado com instakills e controle.** Algumas criaturas (Medusa, Sereia, Cão Infernal em emboscada) podem tirar um herói da luta com **um** teste falho. Num grupo pequeno, isso pesa mais que o XP sugere — dê aos heróis pistas (Saber dos Monstros) e rotas de fuga.
 
-> **No nível alto (nv ~13+), prefira massa ou variantes.** Conforme os heróis destravam o patamar **Mestre** dos Estilos de Combate, o dano sustentado deles dispara e um monstro solitário, por mais forte, derrete rápido. Encontros justos de alto nível usam **vários inimigos** ou criaturas turbinadas (variantes **Alfa**/**Colossal**), não um bicho só — assim a economia de ações e os ataques extras dos estilos encontram resistência à altura.
+> **Tier 4 é chefe, não tropa.** Um monstro Tier 4 tem centenas de PV e bate como um caminhão: contra 4 heróis do nível 16 a 20, **um só** já é um encontro padrão. Quatro de uma vez matam o grupo. Para variar o combate no nível alto, cerque o chefe Tier 4 com monstros Tier 3 ou use bandos de Tier 3 com variantes (**Alfa**, **Veterano**), em vez de empilhar lendários.
 
 ---
 
@@ -321,7 +338,7 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 | PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
 |---|---|---|---|---|---|---|
-| 38 | 11 | 9 m, nado 12 m | +2 | **+4** | **12** | 20 |
+| 38 | 11 | 9 m, nado 12 m | +2 | **+4** | **12** | 30 |
 
 **Atributos:** For 12 (+1) · Des 15 (+2) · Int 12 (+1) · Car 8 (−1)
 
@@ -450,7 +467,7 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 | PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
 |---|---|---|---|---|---|---|
-| 53 | 13 | 9 m | +2 | **+6** | **14** | 30 |
+| 53 | 13 | 9 m | +2 | **+6** | **14** | 55 |
 
 **Atributos:** For 12 (+1) · Des 14 (+2) · Int 12 (+1) · Car 8 (−1)
 
@@ -503,7 +520,7 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 | PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
 |---|---|---|---|---|---|---|
-| 48 | 13 | 9 m | +2 | **+6** | **14** | 30 |
+| 48 | 13 | 9 m | +2 | **+6** | **14** | 65 |
 
 **Atributos:** For 16 (+3) · Des 14 (+2) · Int 11 (0) · Car 9 (−1)
 
@@ -528,7 +545,7 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 | PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
 |---|---|---|---|---|---|---|
-| 42 | 12 | 9 m | +2 | **+6** | **14** | 35 |
+| 42 | 12 | 9 m | +2 | **+6** | **14** | 55 |
 
 **Atributos:** For 15 (+2) · Des 14 (+2) · Int 8 (−1) · Car 6 (−2)
 
@@ -678,7 +695,7 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 | PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
 |---|---|---|---|---|---|---|
-| 48 | 12 | 18 m | +2 | **+6** | **14** | 35 |
+| 48 | 12 | 18 m | +2 | **+6** | **14** | 60 |
 
 **Atributos:** For 16 (+3) · Des 14 (+2) · Int 5 (−3) · Car 6 (−2)
 
@@ -811,13 +828,13 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 | PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
 |---|---|---|---|---|---|---|
-| 29 (uma cabeça do grupo) | 12 | 9 m | +0 | **+8** | **16** | 25 (por unidade) |
+| 29 (uma cabeça do grupo) | 12 | 9 m | +0 | **+8** | **16** | 60 (por unidade) |
 
 **Atributos:** For 16 (+3) · Des 10 (0) · Int 6 (−2) · Car 8 (−1)
 
 **Resistência:** For +7, Des +4, Int +2, Car +3
 
-**No turno:** 6 ataques de Soco (um por braço), contra um ou mais alvos ao alcance.
+**No turno:** 4 ataques de Soco, contra um ou mais alvos ao alcance (são seis braços, mas só quatro alcançam o mesmo lado).
 
 **Ataques:**
 - Soco 2d4 + 3
@@ -835,7 +852,7 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 | PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
 |---|---|---|---|---|---|---|
-| 64 | 11 (em voo: 14) | 9 m, voo 15 m | +2 | **+8** | **16** | 65 |
+| 64 | 11 (em voo: 14) | 9 m, voo 15 m | +2 | **+8** | **16** | 90 |
 
 **Atributos:** For 12 (+1) · Des 14 (+2) · Int 16 (+3) · Car 6 (−2)
 
@@ -886,13 +903,13 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 | PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
 |---|---|---|---|---|---|---|
-| 160 | 17 | nado 18 m | +4 | **+8** | **16** | 280 |
+| 160 | 17 | nado 18 m | +4 | **+8** | **16** | 200 |
 
 **Atributos:** For 14 (+2) · Des 18 (+4) · Int 12 (+1) · Car 6 (−2)
 
 **Resistência:** For +6, Des +8, Int +5, Car +2
 
-**No turno:** 6 ataques, divididos como quiser entre Mordida e Ferrão da Cauda.
+**No turno:** 4 ataques, divididos como quiser entre Mordida e Ferrão da Cauda.
 
 **Ataques:**
 - **Mordida:** 4d6 + 2
@@ -1376,7 +1393,7 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 | PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
 |---|---|---|---|---|---|---|
-| 300 | 16 | 0 m (presa à rocha) | +4 | **+10** | **18** | 350 |
+| 300 | 16 | 0 m (presa à rocha) | +4 | **+10** | **18** | 450 |
 
 **Atributos:** For 20 (+5) · Des 18 (+4) · Int 10 (0) · Car 8 (−1)
 
@@ -1669,7 +1686,7 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 | PV | AC | Deslocamento | Iniciativa | Ataque | DC | XP |
 |---|---|---|---|---|---|---|
-| 30 | 13 | 9 m | +1 | **+4** | **12** | 35 |
+| 30 | 13 | 9 m | +1 | **+4** | **12** | 20 |
 
 **Atributos:** For 10 (0) · Des 12 (+1) · Int 10 (0) · Car 13 (+1)
 
