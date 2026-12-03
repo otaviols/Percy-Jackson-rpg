@@ -38,7 +38,7 @@ Dindo leva os heróis a uma **fonte de praça** e manda uma **mensagem-íris** p
 
 Investigando os sumiços (testes de **Instinto**, **Lábia** com testemunhas, **Saber dos Monstros** se acharem pegadas), os heróis seguem até um **beco/estação velha**. No caminho, **2 Harpias** descem para roubar algo brilhante de um herói.
 
-- **Encontro:** 2 Harpias (PV 32 cada, voam, roubam item no acerto). Vulneráveis a fogo. Boa chance de mostrar terreno (telhados, fios).
+- **Encontro:** 2 Harpias (PV 32 cada, voam, roubam item no acerto). Fraqueza a fogo (+50% de dano). Boa chance de mostrar terreno (telhados, fios).
 - **Pista:** numa das Harpias, um **relógio roubado** com iniciais — confirma que há um ladrão recolhendo objetos pessoais, não aleatórios.
 
 **Recompensa da etapa:** **30% do salto** para o próximo nível (XP de Jornada) + XP de Batalha das Harpias (35 cada) + **2d6 dracmas** achadas no ninho.
