@@ -182,6 +182,13 @@ Leitura de ponta a ponta dos três livros, ficha e aventura. Decisões do autor 
 - **XP de monstros fora da curva** (ameaça × XP mediano do Tier): Telequine 20→30, Dracaenae 30→55, Ciclopes 30→65, Lestrigões 35→55, Cavalos de Diomedes 35→60, Fúrias 65→90, Cila 350→450, Cultista 35→20. Gegêneris faziam 6 socos de 2d4 + 3 por 25 XP: mantêm os 6 socos (um por braço), cada um de 1d4 + 3, por 60 XP. Skolopendra estava acima da faixa do Tier 3 (280): 4 ataques e 200 XP. Sereias, Medusa, Basilisco, Cetos e Senhor Mortal ficam com XP "caro" de propósito: tiram heróis da luta com um teste (petrificar, engolir, encantar), o que o modelo de dano não mede.
 - **Poderes de dano estão alinhados.** O dano por nível e por PM fica parecido entre os deuses (nv 1: 5-7 por 3 PM; áreas de nv 13: ~27 por 35-40 PM). Os Três Grandes ficam um pouco acima, como planejado. O XP de batalha segue como complemento: o ritmo de nível continua vindo do XP de Jornada.
 
+## Traços em grupo contra chefe solitário (2026-12)
+
+- **O problema.** Com o novo orçamento, o encontro típico do nível 16 a 20 é **um** Tier 4 contra quatro heróis. Os Traços somam: Delírio (Tirso dá Delírio sem teste, e 3 Delírios = Confuso), Pálpebras de Hipnos (Inconsciente, fora do limite de 1× por combate), Pedido de Afrodite (teste com −3), Ponta de Ouro de Eros, Apertar de Hécate (DC +2) e Refazer de Tique em cima da resistência que o chefe passou. Revezados, deixam o chefe sem jogar.
+- **Fibra de chefe** (Mestre 2.1): Tier 4 e chefes solitários têm **Teimosia** (passa num teste falho 2× por combate; Titãs 3×; chefe de Tier 1 a 3, 1×) e **Não cede** (imune por uma rodada à condição de que acabou de sair). Preferimos uma regra no monstro a cortar cada Traço, que continuam bons contra bandos.
+- **Tique.** Com Súplica ao Acaso (6 PM por Ficha, 2× por turno), as Fichas quase não acabam. Pelo modelo, gastar 2 Refazer por rodada nos ataques de um Tier 4 cortava cerca de 80% do dano dele. Agora, em d20 de **inimigos**, só 1 Ficha por rodada (2 com Avatar de Tique); nos d20 do grupo, sem limite. Fica em torno de 40%, ainda o melhor defensor do grupo, que é o papel dele.
+- **Conferidos e mantidos:** Plano (Brecha a cada 2 turnos), Descarga de Zeus, Luz, Sintonia, Afeto, Sucata (Gambiarra limita +1 AC por criatura), Embalo, Mudas, Espectro, Marcos. Somados, os bônus de AC do grupo (Antecipar, Gambiarra, Azul, Marco, Escapada) dão +3 ou +4 numa rodada boa, e o chefe ainda acerta perto de 35% das vezes.
+
 ---
 
 > O registro completo das decisões de balanceamento/consolidação até a v1.0.0 (atributos, PM, Sangue Plural, Bênção, a rodada de refino de 2026-06, etc.) está na memória do projeto, fora do repositório.

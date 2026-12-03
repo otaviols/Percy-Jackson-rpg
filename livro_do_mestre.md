@@ -88,6 +88,10 @@ Dicas curtas para conduzir uma campanha de RPG Mitos:
 - **No turno:** o monstro usa o Feito para fazer os ataques dessa linha, além do Deslocamento. Ele também tem 1 Reflexo por rodada, que normalmente gasta em **Bote** (um ataque da lista contra quem sai do alcance dele), e usa Gestos quando a ficha disser. Monstros não têm Rompante.
 - **Ataques sem alcance escrito são corpo a corpo:** 1,5 m para criaturas Pequenas e Médias, 3 m para Grandes e 4,5 m para Enormes ou maiores. O número depois dos dados já é o modificador de atributo. O tipo de dano segue o nome (mordida, presa e ferrão: perfurante; garra e lâmina: cortante; soco, cauda, chifrada e pisão: contundente), a não ser que a ficha diga outro.
 - **Ataques que pedem teste** (Olhar, Canto, Sopro, Cuspe em cone) não rolam ataque: cada alvo testa contra a DC. "1× a cada 2 turnos" quer dizer que, depois de usar, o monstro passa o turno seguinte sem aquele ataque.
+- **Fibra de chefe.** Todo monstro Tier 4, e qualquer monstro que o Mestre ponha como chefe solitário de um encontro, aguenta melhor o controle do grupo inteiro em cima dele:
+  - **Teimosia:** quando falha num teste de resistência, pode passar nele. **2× por combate** (Titãs, 3×; chefe de Tier 1 a 3, 1×). O Mestre decide depois de ver o dado.
+  - **Não cede:** quando sai de **Atordoado**, **Confuso**, **Fascinado**, **Inconsciente**, **Paralisado** ou **Petrificado**, fica imune àquela condição até o fim do próximo turno dele.
+  - Sem isso, quatro heróis que se revezam em sono, confusão e encanto deixam um chefe sem jogar. Com isso, o controle ainda funciona, mas não toda rodada.
 - **Tamanho:** Pequeno e Médio ocupam 1,5 m; Grande, 3 m; Enorme, 4,5 m; Imenso, 6 m ou mais; Colossal é do tamanho de um prédio. Agarrar só funciona contra criaturas até uma categoria acima da sua (Jogador 6.3.1).
 
 ### 2.2. Sistema de Tier
@@ -169,7 +173,7 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 > **Cuidado com instakills e controle.** Algumas criaturas (Medusa, Sereia, Cão Infernal em emboscada) podem tirar um herói da luta com **um** teste falho. Num grupo pequeno, isso pesa mais que o XP sugere — dê aos heróis pistas (Saber dos Monstros) e rotas de fuga.
 
-> **Tier 4 é chefe, não tropa.** Um monstro Tier 4 tem centenas de PV e bate como um caminhão: contra 4 heróis do nível 16 a 20, **um só** já é um encontro padrão. Quatro de uma vez matam o grupo. Para variar o combate no nível alto, cerque o chefe Tier 4 com monstros Tier 3 ou use bandos de Tier 3 com variantes (**Alfa**, **Veterano**), em vez de empilhar lendários.
+> **Tier 4 é chefe, não tropa.** Um monstro Tier 4 tem centenas de PV e bate como um caminhão: contra 4 heróis do nível 16 a 20, **um só** já é um encontro padrão. Quatro de uma vez matam o grupo. Lembre da **Fibra de chefe** (2.1). Para variar o combate no nível alto, cerque o chefe Tier 4 com monstros Tier 3 ou use bandos de Tier 3 com variantes (**Alfa**, **Veterano**), em vez de empilhar lendários.
 
 ---
 

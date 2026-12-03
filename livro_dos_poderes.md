@@ -1569,6 +1569,7 @@ A sorte se acumula perto de você, e você sabe gastá-la.
   - **Refazer** (1 Ficha): um d20 que você vê a até 18 m é rolado de novo, e vale o novo resultado. Serve para o seu dado, o de um aliado ou o de um inimigo.
   - **Empurrar** (2 Fichas): some ou subtraia **1d6** de um d20 que você vê a até 18 m.
 - Cada rolagem só pode ser alterada por Fichas **uma vez**, venham de quem vierem.
+- Em **d20 de inimigos**, você gasta Fichas no máximo **1× por rodada** (Refazer ou Empurrar). Nos seus e nos dos aliados, não há esse limite.
 
 > **Reflexo da sorte:** Crítico Forçado, Trocar Sortes e Esquiva Imprevisível usam o **Reflexo**, mas não gastam o seu Reflexo normal da rodada. Você pode usar 1 deles por rodada, respeitando o custo e o limite de cada um.
 
@@ -1582,7 +1583,7 @@ A sorte se acumula perto de você, e você sabe gastá-la.
 | 7 | Sorte de Mestre | 1× por turno, quando você tira **1 natural** num d20, pode rolar de novo sem gastar Ficha (a rolagem ainda pode ser alterada por Fichas depois). |
 | 10 | Olhar do Destino | **Gesto**, 1× por descanso curto: escolha uma criatura que você veja. O Mestre diz o que ela pretende fazer no próximo turno dela. |
 | 13 | Golpe de Sorte | Quando você faz um inimigo **Refazer** um ataque ou teste e o novo resultado falha, ele sofre **2d6** de dano (um tropeço, um galho, uma telha que cai). |
-| 20 | Avatar de Tique | **Gesto** (ativação), 1× por dia. Por 5 turnos, **Refazer** não custa Fichas (cada rolagem ainda só pode ser alterada uma vez). |
+| 20 | Avatar de Tique | **Gesto** (ativação), 1× por dia. Por 5 turnos, **Refazer** não custa Fichas e você pode alterar até **2 d20 de inimigos por rodada** (cada rolagem ainda só pode ser alterada uma vez). |
 
 ### Escolhas
 
