@@ -203,6 +203,12 @@ Leitura de ponta a ponta dos três livros, ficha e aventura. Decisões do autor 
 - **Néctar e ambrosia** curavam **5d10 + 5** PV e PM fixos, por 5 dracmas: uma dose curava duas vezes o herói de nível 1 e cerca de 18% do herói de nível 18. Agora curam **2d10 + 2 × nível**: cerca de metade do PV no começo e um quarto no fim, sempre útil e nunca um "reset". As regras de dose seguida (a 4ª mata) continuam iguais.
 - **Dia de aventura.** O Mestre 2.4 ganhou uma nota: 3 a 5 encontros padrão por dia com os descansos normais, e a pressão de recursos vem de negar descansos curtos, não de inflar encontros. Os descansos são generosos de propósito: o jogo quer heróis voltando à luta, não contando curativos.
 
+## Assimetrias de propósito (2026-12)
+
+- **Ouro imperial é mais forte que bronze celestial**, e fica assim: fere mortais e causa dano extra, como no cânone. Não é para equilibrar com o bronze.
+- **Sangue Plural é muito forte**, e fica assim: é uma origem raríssima, que quase nunca aparece numa campanha. As reservas somadas de PM e Ímpeto são parte da graça.
+- Revisões futuras de balanceamento não devem "corrigir" essas duas coisas.
+
 ---
 
 > O registro completo das decisões de balanceamento/consolidação até a v1.0.0 (atributos, PM, Sangue Plural, Bênção, a rodada de refino de 2026-06, etc.) está na memória do projeto, fora do repositório.
