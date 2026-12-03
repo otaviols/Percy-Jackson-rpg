@@ -834,10 +834,10 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Resistência:** For +7, Des +4, Int +2, Car +3
 
-**No turno:** 4 ataques de Soco, contra um ou mais alvos ao alcance (são seis braços, mas só quatro alcançam o mesmo lado).
+**No turno:** 6 ataques de Soco (um por braço), contra um ou mais alvos ao alcance.
 
 **Ataques:**
-- Soco 2d4 + 3
+- Soco 1d4 + 3
 
 **Habilidades especiais:** Sai do chão. **Resistência a impacto contundente** (metade do dano de clavas, martelos, etc).
 
