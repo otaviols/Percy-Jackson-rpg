@@ -1229,10 +1229,12 @@ A "comida e bebida dos deuses". Cura semideuses e divindades. **Para mortais, é
 
 | Item | Dose padrão | Efeito | Intervalo |
 |---|---|---|---|
-| **Néctar** | 1 copo (~250 ml) | Cura **5d10 + 5** PV E PM | doses com menos de 1h entre si contam como "seguidas" |
-| **Ambrosia** | 1 tablete (~tamanho de chiclete) | Cura **5d10 + 5** PV E PM | doses com menos de 1h entre si contam como "seguidas" |
+| **Néctar** | 1 copo (~250 ml) | Cura **2d10 + 2 × nível** PV E PM | doses com menos de 1h entre si contam como "seguidas" |
+| **Ambrosia** | 1 tablete (~tamanho de chiclete) | Cura **2d10 + 2 × nível** PV E PM | doses com menos de 1h entre si contam como "seguidas" |
 
 **Exaustão:** o gosto da comida dos deuses — sempre o da comida favorita de quem prova — devolve o ânimo. Uma dose de néctar ou ambrosia também remove **1 nível de exaustão** (6.5.1), mas só se o herói estiver no **nível 1 ou 2**. Do nível 3 para cima, o cansaço é fundo demais: só descanso tira.
+
+> **Por que cresce com o nível.** Uma dose cura **2d10 + 2 × nível** (o nível de quem bebe): cerca de metade do PV de um herói iniciante e um quarto do de um veterano. Com valor fixo, uma dose curava o herói de nível 1 inteiro duas vezes e quase nada no nível 20.
 
 #### 9.2.1. Excesso de néctar/ambrosia (PERIGO)
 - **Limite seguro:** até **3 doses seguidas** (sem esperar 1h entre cada).

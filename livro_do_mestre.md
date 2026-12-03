@@ -169,6 +169,8 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 - **Nv 18, padrão** → 4 × 120 = **480 XP.** Ex.: 1 Gigante (350) como chefe, com 1 Fúria (90) ao lado. ✓
 - **Nv 4, chefe** → padrão 4 × 25 = 100, × 1,5 = **150.** Ex.: 1 Minotauro (100) como chefe da missão. ✓
 
+> **Quantos encontros por dia?** O orçamento mede um encontro só. Com os descansos normais (dois curtos de 50% e um longo por dia, Jogador 9.1), um grupo aguenta **3 a 5 encontros padrão** entre um descanso longo e outro; a reserva de PM de um conjurador que solta a melhor magia dele toda rodada dura uns **2 a 3 combates**. Se quiser pressão de recursos, negue os descansos curtos (perseguição, prazo, terreno hostil) em vez de inflar os encontros.
+
 > **Sem tempo para contas?** Regra de bolso para um encontro padrão com 4 heróis: **4 monstros Tier 1** (nv 1-5), **3 monstros Tier 2** (nv 6-10), **2 a 3 monstros Tier 3** (nv 11-15) ou **1 monstro Tier 4** com um ou dois ajudantes (nv 16-20). No começo de cada faixa, tire um monstro; no fim, ponha um.
 
 > **Cuidado com instakills e controle.** Algumas criaturas (Medusa, Sereia, Cão Infernal em emboscada) podem tirar um herói da luta com **um** teste falho. Num grupo pequeno, isso pesa mais que o XP sugere — dê aos heróis pistas (Saber dos Monstros) e rotas de fuga.
@@ -1774,7 +1776,7 @@ Monstros não dropam ouro nem armas modernas. Esses vêm de inimigos humanos (gu
 |---|---|---|---|
 | Descanso curto | 50% PV/PM | 1h ininterrupta | até 2 por dia |
 | Descanso longo | 100% PV/PM + Ímpeto | 8h dormindo | 1× por dia |
-| Néctar/Ambrosia | 5d10+5 PV E PM | 1 dose | doses com menos de 1h entre si são "seguidas"; a 4ª seguida = morte por queima |
+| Néctar/Ambrosia | 2d10 + 2 × nível PV E PM | 1 dose | doses com menos de 1h entre si são "seguidas"; a 4ª seguida = morte por queima |
 | Ambiente temático do ancestral | 50% PV/PM | 30 min no ambiente | 1× por descanso longo |
 | Refeição calma | 2d8+4 PV/PM | 30 min | 1× por descanso longo; interrompida = só 1d6 |
 | **Ferimento grave** (PV < 25% pós-combate) | PV não passa de 75% até tratar | — | trata com cura mágica direta, Néctar/Ambrosia em dose dobrada, curandeiro semideus (1 dia) ou visita a Acampamento |
@@ -1789,8 +1791,8 @@ Monstros não dropam ouro nem armas modernas. Esses vêm de inimigos humanos (gu
 
 | Item | Efeito | Doses/uso |
 |---|---|---|
-| **Néctar** | Cura **5d10 + 5** PV E PM. Doses com menos de 1h entre si contam como seguidas: até 3 é seguro; a 4ª = morte por queima. | 1 copo (~250 ml) |
-| **Ambrosia** | Cura **5d10 + 5** PV E PM. Mesmas regras. | 1 tablete (~tamanho chiclete) |
+| **Néctar** | Cura **2d10 + 2 × nível** PV E PM. Doses com menos de 1h entre si contam como seguidas: até 3 é seguro; a 4ª = morte por queima. | 1 copo (~250 ml) |
+| **Ambrosia** | Cura **2d10 + 2 × nível** PV E PM. Mesmas regras. | 1 tablete (~tamanho chiclete) |
 | **Frasco de Fogo Grego** | Ao quebrar: **4d12 dano de fogo** em raio 3 m. Acende inflamáveis. Não acende em metal/bronze celestial. | 1 frasco, descartável |
 | **Poção Curativa** | Cura **1d8 PV** ao beber. Efeito instantâneo. | 1 dose |
 | **Poção Curativa Maior** | Cura **3d8 PV + remove 1 condição** (veneno, paralisia, charme). | 1 dose |

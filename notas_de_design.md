@@ -196,6 +196,13 @@ Leitura de ponta a ponta dos três livros, ficha e aventura. Decisões do autor 
 - **Mudanças.** Deuses de 2d6 ganham **1d6 + 1** por nível (média 5, como Apolo). Hécate ganhou **Véu de Névoa** (1 Sintonia, Reflexo: +2 AC contra um ataque) e Hipnos ganhou **Bocejo** (1 Areia, Reflexo: −2 no ataque de quem o ataca). Com isso, Hécate passa a cair em cerca de 2 rodadas sob foco no nível 8, 2,2 no 13 e 2,8 no 18: ainda o mais frágil do grupo, como cabe a um conjurador, mas não mais um ponto fora da curva.
 - **Não mexemos** na vida geral nem nos PV dos monstros: o orçamento de encontros foi calculado sobre o PV do grupo, e subir a vida de todos deixaria os encontros fáceis.
 
+## Economia de PM e cura (2026-12)
+
+- **PM.** Comparamos a reserva (atributo × nível) ao custo mediano das magias das duas faixas mais altas que o herói tem. Soltando a melhor magia toda rodada em 75% das rodadas de um combate de 4 rodadas, a reserva dura **2 a 3 combates** do nível 3 ao 18 (1,2 no nível 1; 1,8 no 20, onde as magias finais custam 80 a 100 e são de 1× por dia). Com dois descansos curtos de 50% e a recuperação temática, o dia rende 5 ou mais combates. Folgado, mas sem ponto fora da curva: não mexemos.
+- **Ímpeto.** O piso de início de combate (nível + mod For) renova o guerreiro a cada luta; só as manifestações de 30 a 50 dependem do descanso longo. Não mexemos.
+- **Néctar e ambrosia** curavam **5d10 + 5** PV e PM fixos, por 5 dracmas: uma dose curava duas vezes o herói de nível 1 e cerca de 18% do herói de nível 18. Agora curam **2d10 + 2 × nível**: cerca de metade do PV no começo e um quarto no fim, sempre útil e nunca um "reset". As regras de dose seguida (a 4ª mata) continuam iguais.
+- **Dia de aventura.** O Mestre 2.4 ganhou uma nota: 3 a 5 encontros padrão por dia com os descansos normais, e a pressão de recursos vem de negar descansos curtos, não de inflar encontros. Os descansos são generosos de propósito: o jogo quer heróis voltando à luta, não contando curativos.
+
 ---
 
 > O registro completo das decisões de balanceamento/consolidação até a v1.0.0 (atributos, PM, Sangue Plural, Bênção, a rodada de refino de 2026-06, etc.) está na memória do projeto, fora do repositório.
