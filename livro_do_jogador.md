@@ -62,6 +62,7 @@
   - 8.4 Armas
   - 8.5 Armaduras
   - 8.6 Caído, Teste das Moiras e Morte
+  - 8.7 Efeitos comuns (tipos de dano, resistência, PV temporários, terreno, empurrão, queda, voo, escuridão, fôlego)
 - [9. Recuperação](#9-recuperação)
   - 9.1 Descanso
   - 9.2 Néctar/Ambrosia
@@ -337,7 +338,7 @@ Ter um estilo é **opcional**. Muitos heróis lutam só com a Arma Predileta e a
 *Escudo numa mão, arma na outra. Você segura a posição e usa o escudo tanto para se proteger quanto para abrir a guarda do inimigo.*
 **Armas:** uma arma de uma mão + escudo.
 - **Iniciado:** com escudo equipado, ganha **+1 AC adicional** (além do bônus do escudo).
-- **Adepto:** **Aparar** (reação): +3 AC contra um ataque; se ele errar por causa disso, contra-ataque imediato (1 ataque).
+- **Adepto:** **Aparar** (Reflexo): +3 AC contra um ataque; se ele errar por causa disso, contra-ataque imediato (1 ataque).
 - **Mestre:** imune a derrubada e empurrão; ataques contra você **nunca têm vantagem** — sua guarda não baixa.
 
 #### Retiarius — Rede e Tridente
@@ -364,9 +365,9 @@ Ter um estilo é **opcional**. Muitos heróis lutam só com a Arma Predileta e a
 #### Veles — Escaramuçador
 *Bate e corre. Quando o inimigo vira, você já está em outro lugar.*
 **Armas:** armas leves e de arremesso (adaga, machadinha, lança de arremesso, funda).
-- **Iniciado:** após atacar, pode **mover-se sem provocar ataque de oportunidade**; armas de arremesso ganham +3 m de alcance.
+- **Iniciado:** após atacar, pode **mover-se sem provocar Bote**; armas de arremesso ganham +3 m de alcance.
 - **Adepto:** **bate-e-corre** — se você se moveu ao menos 4 m antes de atacar, +1d6.
-- **Mestre:** 1× por rodada, ao ser alvo de um ataque corpo a corpo, use a reação para **recuar 3 m e anular o ataque** (esquiva).
+- **Mestre:** 1× por rodada, ao ser alvo de um ataque corpo a corpo, use o Reflexo para **recuar 3 m e anular o ataque** (esquiva).
 
 #### Pancrácio — Luta Desarmada
 *A luta grega sem armas, com socos, chutes e agarrões. Nos Jogos Olímpicos antigos, quase tudo era permitido nela.*
@@ -817,10 +818,10 @@ Várias magias invocam criaturas (zumbi, hipocampo, Karpoi, espírito da tempest
   - **Invocação maior** (espíritos, avatares e feras de magias de nível 13+, quando a ficha disser): PV = nível × 10 e **2 ataques por turno**
 - A magia específica pode subir ou baixar esses números (Ex.: o Leviatã Menor é invocação maior com 4d8 de dano por ataque — isso sobrescreve o padrão).
 
-**Iniciativa e ação:**
+**Iniciativa e turno:**
 - A criatura **age imediatamente após o turno do invocador** (na mesma rodada).
 - Não rola iniciativa separada.
-- A criatura tem **sua própria ação** — o invocador não ganha 2 ações.
+- A criatura tem **o próprio Feito e o próprio Deslocamento**; o invocador não ganha um Feito a mais por isso.
 
 **Inteligência:**
 - O invocador dá **ordens simples** ("ataque aquele inimigo", "defenda fulano", "explore aquela área"). A criatura cumpre o melhor que pode.
@@ -986,6 +987,7 @@ Toda arma e armadura do sistema tem um **material**. Cada material afeta o que o
 | **Bronze celestial** (grego) | **ATRAVESSA** (não fere mortais) | dano normal | dano normal |
 | **Ouro imperial** (romano) | dano normal | dano normal | dano normal **+1d6 contra monstros** |
 | **Ferro estígio** | dano normal (**sem dreno**) | dano normal + **drena 1d4 PV permanente** | dano normal + **drena 1d4 PV permanente** |
+| **Prata** | dano normal | dano normal | **ATRAVESSA**, exceto os **lobisomens de Lycaon**, que só a prata fere |
 
 **Sobre ouro imperial (introduzido em *Heróis do Olimpo*):**
 - É o material mais poderoso do sistema. Forjado pelos romanos antigos sob comando de Vulcano, ainda produzido em Nova Roma.
@@ -1204,6 +1206,55 @@ Os resultados se acumulam (não precisam ser seguidos):
 Se um único ataque reduzir o PV a **−(PV máximo) ou abaixo** — o excedente abaixo de zero iguala ou supera o PV total do personagem — não há Teste das Moiras: a morte é **imediata**. Isso acontece com golpes enormes, como a pancada de um Gigante ou a mordida de um drakon.
 
 > **Nota do Mestre.** Néctar e ambrosia salvam quem está **morrendo** (estabilizam e curam), mas não trazem de volta quem já morreu — isso só por intervenção divina, e sempre a um custo (sequela, dívida, ferimento grave). Em campanhas longas, considere a **queda no Tártaro** como alternativa dramática à morte definitiva (Livro do Mestre, seção 1).
+
+### 8.7. Efeitos comuns
+
+Termos que poderes, monstros e itens usam sem explicar de novo. Quando um efeito trouxer número próprio, vale o número dele.
+
+**Tipos de dano.**
+- **Físicos:** cortante, perfurante e contundente. É o dano das armas, garras, mordidas, quedas e pancadas.
+- **Os outros:** fogo, frio, elétrico, ácido, veneno, radiante (luz e sol), necrótico (morte e podridão), psíquico (mente) e energia (magia pura).
+- Dano sem tipo escrito é do tipo da arma ou do golpe que o causou.
+
+**Resistência, imunidade e fraqueza.**
+- **Resistência a um tipo:** sofre **metade** desse dano (arredonde para baixo).
+- **Imunidade:** não sofre esse dano, ou não pode receber aquela condição.
+- **Fraqueza a um tipo:** sofre **+50%** desse dano.
+- **Resistência a dano físico não mágico** não vale contra armas de bronze celestial, ouro imperial ou ferro estígio, nem contra poderes.
+- Não confunda **fraqueza** com a condição **Vulnerável** (6.5), que torna o próximo acerto um crítico.
+
+**PV temporários.**
+- São uma camada por cima do PV: o dano sai deles primeiro.
+- **Não somam entre si.** Se você ganhar PV temporários de novo, fica com o maior valor.
+- Cura não os recupera, e eles não contam para "PV cheio" nem para "PV ≤ 50%".
+- Somem no fim do combate ou depois de 1 hora, o que vier primeiro, salvo indicação.
+
+**Terreno difícil.** Cada metro dentro dele custa **2 m** de Deslocamento. Exemplos: entulho, mato fechado, lama, escada estreita, água até a cintura.
+
+**Empurrar e puxar.**
+- O alvo se move a distância indicada **em linha reta**, para longe da fonte (empurrar) ou na direção dela (puxar).
+- Esse movimento **não provoca Bote**.
+- Se bater numa parede ou numa criatura, para ali; o efeito só causa dano extra se disser.
+- Efeitos de herói não empurram nem puxam criaturas **Enormes ou maiores**, a menos que digam o contrário.
+
+**Queda.** Quem cai sofre **1d6 contundente a cada 3 m** (máximo 20d6) e fica **Caído**.
+
+**Voo e nado.**
+- **Voar:** uma criatura que voa e fica Caída, Paralisada, Inconsciente ou com Deslocamento 0 despenca e sofre o dano de queda, a menos que a ficha diga que ela **paira**.
+- **Nadar:** quem não tem nado escrito na ficha se move na água como em terreno difícil.
+
+**Luz e escuridão.**
+- **Penumbra:** desvantagem em testes que dependam de visão (Instinto para perceber, Estrada para rastrear).
+- **Escuridão total:** para quem não enxerga no escuro, tudo ali está fora de vista. Ele fica **Cego** em relação ao que está no escuro.
+- **Visão no escuro:** enxerga na escuridão até 18 m como se fosse penumbra.
+
+**Fôlego e afogamento.**
+- Você prende a respiração por **1 + mdf minutos**, no mínimo 30 segundos (5 rodadas).
+- Sem ar depois disso, cai a **0 PV** no fim do seu próximo turno e começa o Teste das Moiras (8.6.1).
+
+**Teleporte.** Teleportar-se não provoca Bote. Você precisa ver o destino ou conhecê-lo bem, e leva só o que veste e carrega, salvo indicação.
+
+**Carregar alguém pelo ar.** Quando um monstro voador agarra um alvo e o leva para o alto, o alvo fica **Restrito** (6.5). Se escapar, ou se o monstro o soltar, ele cai da altura em que estiver.
 
 ## 9. Recuperação
 

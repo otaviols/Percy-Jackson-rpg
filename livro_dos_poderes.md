@@ -881,8 +881,8 @@ Basta você querer, e alguma coisa verde rompe o chão, até no asfalto.
 Servir um desígnio de Hera, revelado pela deusa aos poucos durante a campanha. Recusar ou contradizer abertamente um pedido de Hera dissolve a Bênção.
 
 ### Pacote
-- **Passivo:** +5 em testes de Carisma feitos contra outros semideuses (intimidação, comando, persuasão).
-- **Passivo:** vantagem em testes de liderança e diplomacia.
+- **Passivo:** +5 em testes de Carisma feitos contra outros semideuses (Lábia, Imposição, Palco).
+- **Passivo:** vantagem em testes de Lábia e Imposição para liderar um grupo ou negociar um acordo.
 - **Passivo (negativo):** Zeus nutre antipatia automática contra o abençoado. Mestre usa em momentos-chave (raios, tempestades convenientes, intervenções).
 
 ### Custos permanentes
@@ -1013,7 +1013,7 @@ Tudo desta seção some imediatamente. Semideus mantém ancestralidade e nível,
 | Camada | Variante | Substitui | Efeito |
 |---|---|---|---|
 | Herança nv 5 | **Olhar de Diamante** | Sentir a Morte | Identifica pedras e metais preciosos e o **valor de mercado** de qualquer objeto pelo toque ou olhar; sente veios e túneis a até 30 m sob a terra. |
-| Escolha nv 1 | **Pagamento ao Submundo** (10 PM) | Controle de Fantasmas | Paga com riqueza material e ganha 1 favor de espírito (o Mestre define a escala). 1× por descanso longo. |
+| Escolha nv 1 | **Pagamento ao Submundo** (10 PM) | Controle de Fantasmas | Você enterra ou queima algo de valor (moedas, joias, no mínimo 1 dracma ou 1 denário) e um espírito te deve 1 favor, à sua escolha: responde com verdade a 1 pergunta sobre o lugar onde morreu, guia o grupo por 1 hora debaixo da terra, ou distrai um morto-vivo por 1 minuto (ele perde o próximo Feito). 1× por descanso longo. |
 | Magia nv 3 | **Invocar Cobrador** *(ritual)* (15 PM) | Voz do Submundo | Invoca o espírito de um cobrador antigo que persegue 1 NPC por 1 dia: ele tem **desvantagem em testes monetários/comerciais**. |
 | Magia nv 8 | **Riquezas da Terra** (20 PM) | Legião de Ossos | **Feito.** Ouro, gemas e metais preciosos num raio de 30 m brotam do chão até suas mãos (até 100 moedas ou itens pequenos). **Maldição da riqueza** (como a da Hazel): quem pegar essas riquezas — menos você — tem desvantagem no próximo teste importante e atrai azar (o Mestre cobra). |
 | Magia nv 13 | **Joia de Plutão** (35 PM) | Chamar as Fúrias | **Feito.** Faz brotar uma pedra preciosa que guarda **uma magia sua** (de nível mínimo até 8). Quem a segurar pode liberá-la depois com um Gesto. 1 joia ativa por vez. |
@@ -1255,9 +1255,9 @@ Ver ficha das **Caçadoras de Ártemis** em Parte II do Livro dos Poderes para r
 Servir um desígnio de Juno, revelado pela deusa aos poucos durante a campanha. Recusar ou contradizer abertamente um pedido de Juno dissolve a Bênção.
 
 ### Pacote
-- **Passivo:** +5 em testes de Carisma feitos contra outros semideuses.
-- **Passivo:** vantagem em testes de liderança e diplomacia.
-- **Passivo:** vantagem ADICIONAL em testes de proteção a mulheres, mães e crianças. (Diferença de Hera.)
+- **Passivo:** +5 em testes de Carisma feitos contra outros semideuses (Lábia, Imposição, Palco).
+- **Passivo:** vantagem em testes de Lábia e Imposição para liderar um grupo ou negociar um acordo.
+- **Passivo (diferença de Hera):** quando você está adjacente a uma mulher, mãe ou criança e a defende, ela ganha **+2 AC**, e você tem vantagem em Instinto para perceber ameaças contra ela.
 - **Passivo (negativo):** Júpiter nutre antipatia automática contra o abençoado.
 
 ### Custos permanentes
@@ -1280,10 +1280,10 @@ Pacote some imediatamente. Semideus volta ao normal; mortal vira mortal comum.
 Nunca iniciar combate. O abençoado só pode atacar para defender, contra-atacar ou proteger alguém. Quebrar o termo dissolve a Bênção.
 
 ### Pacote
-- **Passivo:** cura **1d4 PV/turno** enquanto está a 3 m de fogo controlado.
+- **Passivo:** no início de cada turno seu, a até 3 m de um fogo controlado (lareira, fogueira, vela acesa), recupera **1d4 PV**. Fora de combate, 10 minutos perto do fogo contam como descanso curto.
 - **Passivo:** resistência a fogo (metade do dano).
 - **Ativo (1× por descanso longo):** invoca chama-guia que aponta o caminho mais seguro. Dura 1h.
-- **Diferença Vesta:** em ambiente cívico (templo, fórum, edifício público romano), cura **sobe para 1d6 PV/turno e raio aumenta para 5 m**.
+- **Diferença Vesta:** em ambiente cívico (templo, fórum, edifício público romano), a cura **sobe para 1d6 PV** e o raio para **5 m**.
 
 ### Custos permanentes
 Restrição absoluta de não iniciar combate.
@@ -1308,9 +1308,9 @@ Não trair Minerva em escolhas táticas grandes; não trair a entidade à qual j
 
 ### Pacote
 - **Passivo:** +3 em testes de Inteligência ligados a tática, planejamento militar e fortificação.
-- **Passivo:** vantagem em leitura de mapas, formações militares, plantas arquitetônicas.
+- **Passivo:** vantagem em testes de Int para ler mapas, formações militares e plantas de construções.
 - **Passivo:** lê e escreve latim sem dificuldade.
-- **Ativo (Feito, 1× por combate):** **Leitura Tática** — observa 1 inimigo por 1 turno, descobre qual ação ele vai tomar no próximo turno.
+- **Ativo (Feito, 1× por combate):** **Leitura Tática**. Escolha um inimigo a até 18 m que você veja: o Mestre diz o que ele pretende fazer no próximo turno (alvo e tipo de ação). Até o fim desse turno dele, você e os aliados têm **+2 AC** contra os ataques dele.
 
 ### Custos permanentes
 Nenhum além do voto de lealdade.

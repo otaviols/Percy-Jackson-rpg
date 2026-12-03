@@ -209,6 +209,15 @@ Leitura de ponta a ponta dos três livros, ficha e aventura. Decisões do autor 
 - **Sangue Plural é muito forte**, e fica assim: é uma origem raríssima, que quase nunca aparece numa campanha. As reservas somadas de PM e Ímpeto são parte da graça.
 - Revisões futuras de balanceamento não devem "corrigir" essas duas coisas.
 
+## Auditoria de mecânicas inexistentes (2026-12)
+
+- **Como foi feita.** Varredura dos três livros atrás de: termos de D&D (ação bônus, reação, Constituição, Sabedoria, perícias de D&D), condições citadas mas não definidas, referências a seções que não existem, poderes citando poderes que não existem, e fichas de monstro sem os campos do modelo. Os nomes de poderes e as referências de seção estavam certos.
+- **Regras que eram usadas sem existir.** O Jogador ganhou a seção **8.7 Efeitos comuns**: tipos de dano, resistência, imunidade e **fraqueza**, PV temporários, terreno difícil, empurrar e puxar, queda, voo e nado, luz e escuridão, fôlego e afogamento, teleporte, e carregar alguém pelo ar. A **prata** entrou na tabela de materiais (os lobisomens dependiam dela).
+- **"Vulnerável a fogo" virou "Fraqueza a fogo"** nos monstros. *Vulnerável* já era uma condição (próximo acerto é crítico) e significava outra coisa.
+- **Monstros.** 42 fichas tinham efeitos vagos e ficaram precisas: venenos viraram *Envenenado* com dano e duração; "cai no chão" virou *Caído*; olhares ganharam alcance e a regra de lutar de olhos fechados; captura aérea, engolir, olho único, cabeças da Hidra, teia de Aracne, efeitos das cabeças de Tifão, Poder do Domínio do Titã Menor e cones sem teste ganharam regra. O "Bote" do Lobo de Lupa virou **Salto**, porque *Bote* é o ataque de oportunidade. As 55 fichas sem **Comportamento** (campo do modelo 2.1) ganharam uma linha.
+- **Restos de D&D.** Estilos Murmillo e Veles ainda diziam "reação" e "ataque de oportunidade"; invocações diziam "2 ações"; Hipólito e Cronos tinham "ações extras". Tudo virou Feito, Reflexo e Bote.
+- **Bênçãos.** Hera e Juno davam vantagem em "testes de liderança e diplomacia", que não existem: virou Lábia e Imposição. O bônus de Juno "em testes de proteção" virou +2 AC para quem ela defende. Vesta seguiu o texto já corrigido de Héstia. A *Leitura Tática* de Minerva ganhou efeito claro. O *Pagamento ao Submundo* de Plutão ganhou lista de favores.
+
 ---
 
 > O registro completo das decisões de balanceamento/consolidação até a v1.0.0 (atributos, PM, Sangue Plural, Bênção, a rodada de refino de 2026-06, etc.) está na memória do projeto, fora do repositório.

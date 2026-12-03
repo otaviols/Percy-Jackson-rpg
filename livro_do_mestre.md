@@ -92,6 +92,7 @@ Dicas curtas para conduzir uma campanha de RPG Mitos:
   - **Teimosia:** quando falha num teste de resistência, pode passar nele. **2× por combate** (Titãs, 3×; chefe de Tier 1 a 3, 1×). O Mestre decide depois de ver o dado.
   - **Não cede:** quando sai de **Atordoado**, **Confuso**, **Fascinado**, **Inconsciente**, **Paralisado** ou **Petrificado**, fica imune àquela condição até o fim do próximo turno dele.
   - Sem isso, quatro heróis que se revezam em sono, confusão e encanto deixam um chefe sem jogar. Com isso, o controle ainda funciona, mas não toda rodada.
+- **Imunidade, resistência e fraqueza** seguem o Jogador 8.7 (resistência = metade, fraqueza = +50%). Termos como empurrar, queda, voo, terreno difícil e escuridão também estão lá.
 - **Tamanho:** Pequeno e Médio ocupam 1,5 m; Grande, 3 m; Enorme, 4,5 m; Imenso, 6 m ou mais; Colossal é do tamanho de um prédio. Agarrar só funciona contra criaturas até uma categoria acima da sua (Jogador 6.3.1).
 
 ### 2.2. Sistema de Tier
@@ -227,7 +228,9 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 **Ataques:**
 - **Arranhão:** 2d4 + 2
 
-**Habilidades especiais:** Pode se "dissolver" em grãos: imune a dano direto por 1 turno (1× por encontro). Foge da luz solar direta (testa Car DC 12 ou foge).
+**Habilidades especiais:** **Virar grãos** (Reflexo, 1× por combate): quando um ataque o acertaria, ele se desfaz em grãos e não sofre dano desse ataque nem de nenhum outro até o início do próximo turno dele. **Medo do sol:** se começa o turno sob luz solar direta, testa Car (Resistência) contra DC 12; na falha, gasta o turno fugindo para a sombra.
+
+**Comportamento:** Ataca em bando quem estiver perto de plantações e cereais; vira grãos e foge quando sobra só um.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -252,7 +255,9 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 - **Chifrada:** 3d6
 - **Mordida:** 3d4 + 1
 
-**Habilidades especiais:** **Em manada:** +2 dano se há 3 ou mais cabras vivas a 3 m. Carrega doença leve (For DC 12 ou ganha 1 nível de exaustão).
+**Habilidades especiais:** **Em manada:** +2 dano se há 3 ou mais cabras vivas a 3 m. **Doença:** quem é acertado pela Mordida testa For DC 12; na falha, ganha 1 nível de exaustão (6.5.1 do Jogador), no máximo 1 por combate.
+
+**Comportamento:** Cercam o alvo mais próximo e só recuam quando a manada cai para menos de 3.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -276,9 +281,11 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Ataques:**
 - **Espada antiga:** 3d6
-- **Soco podre:** 2d4 + 1d4 dano de doença
+- **Soco podre:** 2d4 contundente + 1d4 necrótico
 
-**Habilidades especiais:** **Imune** a charme, medo, paralisia, sono. **Vulnerável a fogo** (+50% dano de fogo). Não morre até ser decapitado ou queimado.
+**Habilidades especiais:** **Imune** a charme, medo, paralisia, sono. **Fraqueza a fogo.** **Teimoso:** ao cair a 0 PV, levanta com 1 PV no início do próximo turno dele, a menos que o golpe final tenha sido de fogo ou um crítico corpo a corpo (decapitado).
+
+**Comportamento:** Avançam em linha reta contra quem estiver mais perto; não fogem nem negociam.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -304,7 +311,9 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 - **Rajada de Ar:** 2d6 + 3 (alcance 5 m)
 - **Voo Cortante:** 3d4 + 3
 
-**Habilidades especiais:** Voa naturalmente. **Imune a empurrão e derrubada** (etéreo). **Vulnerável a fogo** (+50% dano).
+**Habilidades especiais:** Voa naturalmente. **Imune a empurrão e derrubada** (etéreo). **Fraqueza a fogo.**
+
+**Comportamento:** Atacam de longe com Rajada e mudam de alvo a cada turno; se dispersam quando metade do grupo cai.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -327,9 +336,11 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Ataques:**
 - **Bicada:** 2d4 + 3
-- **Lança Penas:** 2d6 + 1d4 sangramento (alcance 30 m)
+- **Lança Penas:** 2d6 perfurante (alcance 30 m); no acerto, o alvo fica **Sangrando** (1d4 por turno, 2 turnos)
 
-**Habilidades especiais:** Voa (15 m/turno). **Em bando:** +2 dano se 5+ presentes. Penas atiradas causam sangramento (1d4 dano/turno por 2 turnos).
+**Habilidades especiais:** Voa (15 m/turno). **Em bando:** +2 dano se 5+ presentes.
+
+**Comportamento:** Ficam no alto e lançam penas em quem está sem cobertura; barulho forte (sino, címbalo, explosão) espanta o bando por 1d4 turnos.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -356,7 +367,9 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 - **Soco metálico:** 2d4 + 1
 - **Forjar Lâmina (cria pequena lâmina e arremessa):** 2d6 (alcance 10 m)
 
-**Habilidades especiais:** Fala. Pode forjar pequenos itens mágicos rapidamente em batalha (mestre arbitra). Resistência a fogo.
+**Habilidades especiais:** Fala. Fora de combate, forja pequenos objetos de metal em minutos. Resistência a fogo.
+
+**Comportamento:** Preferem armadilhas e emboscadas perto de forjas e da água; fogem pelo mar quando estão perdendo.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -379,10 +392,12 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 **No turno:** 1 ataque: Chifre, **ou** Sopro Venenoso no lugar dele. Olhar Mortífero é um Gesto.
 
 **Ataques:**
-- **Sopro Venenoso (cone 3 m):** 4d4 + For DC 12 ou doente (−2 em testes por 24h)
+- **Sopro Venenoso (cone 3 m):** 4d4 veneno, For DC 12 para metade; na falha, o alvo também fica doente: −2 em todos os testes por 24 horas
 - **Chifre:** 2d6 + 1
 
-**Habilidades especiais:** **Olhar Mortífero:** 1× por encontro, força 1 alvo a testar Car DC 12 ou ficar **Atordoado** por 1 turno (paralisado de terror).
+**Habilidades especiais:** **Olhar Mortífero** (Gesto, 1× por combate): uma criatura a até 9 m que o veja testa Car DC 12; na falha, fica **Atordoado** por 1 turno, travada de terror.
+
+**Comportamento:** Lento e mal-humorado: usa o Olhar no primeiro herói que se aproxima e o Sopro quando é cercado.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -406,9 +421,11 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Ataques:**
 - **Garras:** 2d6 + 3
-- **Voo de Captura:** pode pegar alvo de 1 m raio e levantar até 10 m no ar (For DC 12 do alvo para resistir)
+- **Voo de Captura:** uma criatura Média ou menor adjacente testa For DC 12; na falha, a harpia a agarra e sobe até 10 m com ela (Jogador 8.7, carregar pelo ar). Para escapar, a vítima gasta o Feito e testa For DC 12; a harpia também a solta se sofrer 10 ou mais de dano num golpe.
 
-**Habilidades especiais:** Voa (15 m/turno). **Roubar:** pega 1 item pequeno do alvo automaticamente em sucesso de ataque. **Vulnerável a fogo.**
+**Habilidades especiais:** Voa (15 m/turno). **Roubar:** quando acerta as Garras, pode pegar 1 item pequeno que o alvo carrega à vista (não arma empunhada nem armadura). **Fraqueza a fogo.**
+
+**Comportamento:** Mergulha, rouba e sobe de novo; prefere alvos isolados e foge levando o que pegou quando perde metade do PV.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -436,6 +453,8 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Habilidades especiais:** Aquático. Em viagem, cobre até 90 m por turno na água. Pode carregar 2 pessoas. Obedece filhos de Poseidon/Netuno.
 
+**Comportamento:** Só luta para defender o rebanho ou um filho de Poseidon; foge para o fundo quando ferido.
+
 **Suvenires:** Aliado natural — normalmente sem drops. Se hostil (raro), 1d20=15: escama (talismã, vantagem em testes aquáticos por 1 dia, 1 uso).
 
 #### Lobo de Lupa
@@ -450,13 +469,15 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Resistência:** For +3, Des +5, Int +1, Car +2
 
-**No turno:** 1 ataque: Mordida, **ou** Bote no lugar dela se andou 4 m em linha reta neste turno.
+**No turno:** 1 ataque: Mordida, **ou** Salto no lugar dela se andou 4 m em linha reta neste turno.
 
 **Ataques:**
 - **Mordida:** 2d6 + 1
-- **Bote (após mover 4 m):** 2d4 + 1; alvo testa For DC 12 ou cai no chão
+- **Salto (após mover 4 m):** 2d4 + 1; o alvo testa For DC 12 ou fica **Caído**
 
 **Habilidades especiais:** **Em matilha:** +2 no acerto se houver outro lobo a 3 m do alvo. Faro aguçado (vantagem em rastreio). Poupa quem demonstra valor (decisão do Mestre).
+
+**Comportamento:** A matilha testa o grupo antes de matar: ataca, recua e observa. Poupa quem mostra coragem; foge se o alfa cair.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -485,7 +506,9 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 - **Mordida Venenosa:** 2d6 + 1d4 veneno
 - **Cauda Esmagadora:** 2d6 + 1
 
-**Habilidades especiais:** Pele de cobra (+2 AC inerente, já incluso). **Imune a paralisia.** Veneno: For DC 14 ou 1d4 dano/turno por 3 turnos.
+**Habilidades especiais:** Pele de cobra (+2 AC inerente, já incluso). **Imune a paralisia.** **Veneno:** quem é acertado pela Mordida testa For DC 14; na falha, fica **Envenenado** e sofre 1d4 veneno por turno, por 3 turnos.
+
+**Comportamento:** Lutam em pares, cercando um alvo; preferem quem está sem armadura pesada.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -509,9 +532,11 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Ataques:**
 - **Garras:** 2d6 + 4
-- **Mordida:** 1d8 + 1d4 sangue
+- **Mordida:** 1d8 perfurante + 1d4 necrótico; ela recupera PV igual ao dano necrótico
 
-**Habilidades especiais:** **Forma de Mulher Bela:** pode se transformar (Car vira +3); seduz alvos (Car DC 14 ou ficam **Encantados** e **Atordoados** por 1 turno).
+**Habilidades especiais:** **Forma de Mulher Bela:** fora de combate, parece uma moça bonita (Domínio da Névoa contra DC 14 revela a verdade). **Sedução** (Feito, no lugar dos ataques): uma criatura a até 9 m que a veja testa Car DC 14; na falha, fica **Encantada** por ela e **Atordoada** até o fim do próximo turno dela.
+
+**Comportamento:** Abrem com a Sedução e atacam quem ficou sozinho; fogem quando a farsa é descoberta e estão em desvantagem.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -538,7 +563,9 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 - **Soco Bruto:** 3d8 + 3
 - **Arremesso de Pedra:** 2d6 + 3 (alcance 20 m)
 
-**Habilidades especiais:** **Olho único vulnerável:** ataques com Des DC 14 contra o olho causam **+5 dano + crítico automático**. Pode lançar pedras de até 30 kg.
+**Habilidades especiais:** **Olho único:** antes de rolar, um atacante pode mirar no olho: o ataque tem **desvantagem** e, se acertar, é **crítico automático** com +5 de dano. Pode lançar pedras de até 30 kg.
+
+**Comportamento:** Arremessam pedras de longe e partem para o Soco quando o alvo chega perto; brigam até o fim por comida ou por ordem do dono.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -565,6 +592,8 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Habilidades especiais:** **Resistência a fogo** (metade do dano). **Imune a frio.**
 
+**Comportamento:** Caçam em grupo, jogando bolas de fogo e pedras antes de partir para cima; querem comer, não negociar.
+
 **Suvenires (1d20):**
 | Rolagem | Item |
 |---|---|
@@ -586,9 +615,11 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Ataques:**
 - **Garras (fracas):** 1d6
-- **Canto Hipnótico:** raio 30 m, alvo testa Car DC 14 ou navega/segue até a sereia por 5 turnos
+- **Canto Hipnótico:** cada criatura a até 30 m que ouça testa Car DC 14; na falha, fica **Fascinada** e, em vez de ficar parada, gasta o Deslocamento indo até a sereia (ou levando o barco até ela). Testa de novo no fim de cada turno dela; acaba com sucesso, depois de 5 turnos, com dano ou se um aliado a sacudir. Tapar os ouvidos dá imunidade ao canto.
 
-**Habilidades especiais:** Frágeis em corpo a corpo. Se aproximam, vencem facilmente. **Imune a magias de sono.**
+**Habilidades especiais:** Frágeis em corpo a corpo. **Imunes a sono.**
+
+**Comportamento:** Ficam fora de alcance, cantando; quando alguém chega perto, atacam com as garras e fogem se a vítima resiste.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -615,6 +646,8 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Habilidades especiais:** Em viagem, voa até 90 m por turno. Carrega 2 pessoas. Obedece heróis honrados.
 
+**Comportamento:** Selvagens fogem de briga; se acuados ou defendendo o dono, atacam com Voo de Carga.
+
 **Suvenires:** Aliado natural — normalmente sem drops.
 
 #### Touros de Bronze
@@ -636,6 +669,8 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 - **Patada:** 2d8 + 4
 
 **Habilidades especiais:** **Imune a fogo** (incluindo fogo grego). **Imune a charme.** **Carga:** se moveu 5 m em linha reta antes do ataque, +1d6 dano.
+
+**Comportamento:** Carregam contra o alvo mais próximo e voltam a carregar; não sentem dor e não fogem.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -661,7 +696,9 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 - **Garras:** 2d8 + 2
 - **Mordida:** 3d6 + 2
 
-**Habilidades especiais:** **Voa.** **Enigma Sagrado:** antes de atacar, faz pergunta enigmática (alvo testa Int DC 14 ou fica **Atordoado** por 1 turno, pensando). Pode ser convencida a deixar passar se respondida corretamente (3 perguntas).
+**Habilidades especiais:** **Voa.** **Enigma Sagrado:** Gesto, antes de atacar: faz uma pergunta enigmática a uma criatura que a ouça; o alvo testa Int DC 14 ou fica **Atordoado** por 1 turno, pensando. Pode ser convencida a deixar passar se respondida corretamente (3 perguntas).
+
+**Comportamento:** Prefere o enigma à luta e só ataca quem erra ou tenta passar sem responder; respeita quem acerta as três perguntas.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -687,7 +724,9 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 - **Garras:** 2d6 + 3
 - **Bicada:** 2d8 + 3
 
-**Habilidades especiais:** **Voa** (18 m/turno). **Rapina:** ao acertar as garras, pode agarrar um item solto ou alvo Pequeno e levá-lo ao ar (For DC 14 do alvo para escapar). **Mergulho:** após voar 6 m em linha reta, +1d6 dano.
+**Habilidades especiais:** **Voa** (18 m/turno). **Rapina:** quando acerta as Garras numa criatura Pequena, ela testa For DC 14; na falha, o grifo a leva para o ar (Jogador 8.7, carregar pelo ar; escapar: Feito e For DC 14). Também pode pegar um objeto solto. **Mergulho:** após voar 6 m em linha reta, +1d6 dano.
+
+**Comportamento:** Defende o ninho e o ouro; ataca do alto, leva alvos pequenos e foge se perde metade do PV longe do ninho.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -711,9 +750,11 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Ataques:**
 - **Mordida:** 3d6 + 3
-- **Coice:** 2d8 + 3; alvo testa For DC 14 ou cai no chão
+- **Coice:** 2d8 + 3; o alvo testa For DC 14 ou fica **Caído**
 
-**Habilidades especiais:** **Em manada:** +2 dano se houver 3+ a 5 m. **Sede de sangue:** +1d6 dano contra alvos já feridos (PV ≤ 50%). Só podem ser domadas com correntes de bronze celestial.
+**Habilidades especiais:** **Em manada:** +2 dano se houver 3+ a 5 m. **Sede de sangue:** +1d6 dano contra alvos já feridos (PV ≤ 50%). Só podem ser domados com correntes de bronze celestial.
+
+**Comportamento:** Atacam primeiro o alvo mais ferido; só param de lutar se forem acorrentados ou alimentados.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -737,7 +778,9 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 **Ataques:**
 - **Espada ou lança:** 2d8 + 2
 
-**Habilidades especiais:** **Recomposição:** ao cair a 0 PV, reergue-se com **metade do PV** no início do próximo turno — a menos que destruído por **fogo, esmagamento total ou bênção divina**. **Imune** a veneno, charme, medo e paralisia. Surgem em grupo (semeados juntos).
+**Habilidades especiais:** **Recomposição:** ao cair a 0 PV, reergue-se com **metade do PV** no início do próximo turno — a menos que o golpe final tenha sido de **fogo**, um crítico de arma **contundente** ou um poder **radiante**. **Imune** a veneno, charme, medo e paralisia. Surgem em grupo (semeados juntos).
+
+**Comportamento:** Lutam em formação, como soldados; obedecem a quem os semeou e não fogem.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -761,9 +804,11 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Ataques:**
 - **Pinça:** 2d6 + 2 (no acerto, o alvo fica **Restrito** — agarrado —, For DC 14 para soltar)
-- **Ferrão Venenoso:** 2d8 + veneno (For DC 14 ou 2d6/turno por 3 turnos)
+- **Ferrão Venenoso:** 2d8 perfurante; o alvo testa For DC 14 ou fica **Envenenado** e sofre 2d6 veneno por turno, por 3 turnos
 
-**Habilidades especiais:** **Emboscada da areia** — surge do solo (surpresa); carapaça (+2 AC, já incluso).
+**Habilidades especiais:** **Emboscada da areia:** espera enterrado e costuma pegar o grupo de **surpresa** (Jogador 8.1.1); carapaça (+2 AC, já incluso).
+
+**Comportamento:** Espera enterrado, ataca de surpresa, prende com as pinças e ferroa quem está preso.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -794,7 +839,9 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 - **Mordida:** 2d8 + 2
 - **Lança Espinhos da Cauda:** 2d6 + 3 (alcance 30 m)
 
-**Habilidades especiais:** **Invisibilidade parcial:** +4 AC em ambiente escuro. **Voa** (15 m/turno). **Espinhos da cauda regeneram** 1 por turno (limite 10).
+**Habilidades especiais:** **Pelagem de sombra:** +4 AC na penumbra ou no escuro. **Voa** (15 m/turno). **Espinhos da cauda regeneram** 1 por turno (limite 10).
+
+**Comportamento:** Atira espinhos de longe e foge para o alto quando o grupo se aproxima; fala e tenta enganar antes de atacar.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -821,7 +868,9 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 - **Mordida:** 3d8 + 2
 - **Garras:** 2d6 + 2
 
-**Habilidades especiais:** **AC 19** (pele dourada). **Imune a ataques externos** — só pode ser morto por dentro da boca (forçá-lo a abri-la com For DC 18) ou por ferro estígio.
+**Habilidades especiais:** **AC 19** (pele dourada). **Pele invulnerável:** imune a todo dano que venha de fora, exceto armas de **ferro estígio**. **Abrir a boca:** um herói adjacente gasta o Feito e testa For contra DC 18; no sucesso, a boca fica aberta até o início do próximo turno do leão, e ataques e poderes contra a boca o ferem normalmente.
+
+**Comportamento:** Ataca o mais forte primeiro e não foge; se perceber que alguém tenta abrir a boca dele, foca nesse herói.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -847,6 +896,8 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Habilidades especiais:** Sai do chão. **Resistência a impacto contundente** (metade do dano de clavas, martelos, etc).
 
+**Comportamento:** Brotam em grupo e socam o que estiver ao alcance; burros demais para recuar.
+
 **Suvenires (1d20):**
 | Rolagem | Item |
 |---|---|
@@ -870,7 +921,9 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 - **Garras Flamejantes:** 2d8 + 1d6 fogo
 - **Chicote em Chamas:** 3d6 + 1d6 fogo (alcance 5 m)
 
-**Habilidades especiais:** **Voa.** **Imune a fogo.** **Servem Hades:** podem ser dispensadas com bênção de Hades/Plutão.
+**Habilidades especiais:** **Voa.** **Imune a fogo.** **Servem Hades:** um filho de Hades ou Plutão pode gastar o Feito e testar Car contra DC 16; no sucesso, uma Fúria que o ouça vai embora.
+
+**Comportamento:** Perseguem um alvo marcado (quem ofendeu Hades) e ignoram o resto até derrubá-lo; recuam se o alvo for protegido por um filho de Hades.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -893,10 +946,12 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 **No turno:** Garras (1 ataque) e Olhar Petrificador (teste de resistência, não rolagem de ataque).
 
 **Ataques:**
-- **Olhar Petrificador:** Car DC 16 ou fica **Petrificado** (Jogador 6.5; volta ao normal em 1d6 dias se a Górgona morrer)
+- **Olhar Petrificador:** uma criatura a até 9 m que a encare testa Car DC 16; na falha, fica **Petrificada** (Jogador 6.5). Se a Medusa morrer, as vítimas voltam ao normal em 1d6 dias; se não, só um poder divino as desfaz. Lutar de olhos fechados ou pelo reflexo dá imunidade, mas o herói fica **Cego** em relação a ela.
 - **Garras:** 3d6 + 2
 
-**Habilidades especiais:** **Serpentes do cabelo** atacam adicionalmente: 1d6 + 1d4 veneno. Sua cabeça mantém poder mesmo após decapitada (cuidado!).
+**Habilidades especiais:** **Serpentes do cabelo:** além dos ataques, 1× por turno mordem uma criatura adjacente: 1d6 perfurante + 1d4 veneno. Sua cabeça mantém poder mesmo após decapitada (cuidado!).
+
+**Comportamento:** Conversa, oferece comida e tenta fazer o herói olhar para ela; só parte para as garras quando o grupo está de olhos fechados.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -921,7 +976,9 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 - **Mordida:** 4d6 + 2
 - **Ferrão da Cauda:** 3d8 + 1d6 veneno
 
-**Habilidades especiais:** Aquático. **Veneno mortífero:** For DC 16 ou 1d6 dano/turno por 3 turnos.
+**Habilidades especiais:** Aquático. **Veneno mortífero:** quem é acertado pelo Ferrão testa For DC 16 ou fica **Envenenado** e sofre 1d6 veneno por turno, por 3 turnos.
+
+**Comportamento:** Sobe do fundo, morde o barco ou o nadador mais próximo e volta a mergulhar; foge para o fundo com metade do PV.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -940,14 +997,16 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Resistência:** For +7, Des +6, Int +5, Car +5
 
-**No turno:** 3 ataques, um por cabeça: Leão, Cabra e Cobra.
+**No turno:** 3 ataques, um por cabeça: Leão, Cabra e Cobra. A cada 2 turnos, o Cuspe de Fogo pode substituir a mordida do Leão.
 
 **Ataques:**
 - **Leão (mordida):** 3d6 + 3
 - **Cabra (chifrada):** 2d8 + 3
 - **Cobra (mordida):** 2d6 + 1d6 veneno
 
-**Habilidades especiais:** **Cuspe de Fogo** (cone 5 m, 1× por turno): 4d8 dano de fogo. **Imune a fogo.**
+**Habilidades especiais:** **Cuspe de Fogo** (cone 5 m, 1× a cada 2 turnos): 4d8 fogo, Des DC 16 para metade. **Imune a fogo.**
+
+**Comportamento:** Cospe fogo no grupo maior e morde quem chega perto; prefere filhos de Zeus e de Poseidon, que a humilharam no mito.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -971,9 +1030,11 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Ataques:**
 - **Mordida:** 4d6 + 4
-- **Engolir:** For DC 16 ou alvo é engolido (2d8 dano/turno até escapar com For DC 16)
+- **Engolir:** o alvo da Mordida, se for Médio ou menor, testa For DC 16; na falha, é engolido: fica **Cego** e **Restrito** e sofre 2d8 ácido no início de cada turno dele. Para sair, gasta o Feito e testa For DC 16, ou é cuspido se o Cetos sofrer 20 ou mais de dano num turno.
 
 **Habilidades especiais:** Aquático. Pode levar pessoas para dentro do estômago.
+
+**Comportamento:** Ataca de baixo d'água, engole e mergulha; solta a vítima e foge se sofre dano de dentro.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -1000,6 +1061,8 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Habilidades especiais:** **Carga** (linha reta 5 m, +2d6 dano). **Imune a confusão e charme** (instinto puro). Machado é de bronze celestial.
 
+**Comportamento:** Faz Carga contra o mais próximo e só para quando o alvo cai; persegue até o fim do labirinto.
+
 **Suvenires (1d20):**
 | Rolagem | Item |
 |---|---|
@@ -1024,9 +1087,11 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 **Ataques:**
 - **Mordida:** 3d8 + 3
 - **Cauda:** 2d8 + 3
-- **Cuspe de Veneno** (cone 3 m): 3d6 + 1d6 veneno
+- **Cuspe de Veneno** (cone 3 m): 3d6 ácido + 1d6 veneno, Des DC 16 para metade
 
 **Habilidades especiais:** Escamas (+5 AC, já incluso). Algumas variações voam.
+
+**Comportamento:** Cospe veneno no início da luta e depois morde o alvo mais perigoso; nunca deixa o que guarda.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -1052,9 +1117,11 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Ataques:**
 - **Garras de bronze:** 2d8 + 2
-- **Presas venenosas:** 2d6 + 1d6 veneno (For DC 16 ou +1d4/turno por 2 turnos)
+- **Presas venenosas:** 2d6 + 1d6 veneno (For DC 16 ou fica **Envenenado** e sofre 1d4 veneno por turno, por 2 turnos)
 
-**Habilidades especiais:** **Imortais:** ao cair a 0 PV, dissipam-se e **se recompõem em 1d4 dias** — não há como matá-las em definitivo, só afastá-las ou retardá-las. **Faro de sangue:** sempre sabem a direção de uma presa que marcaram. **Cabelo de serpentes:** +1d4 + 1d4 veneno contra quem estiver adjacente.
+**Habilidades especiais:** **Imortais:** ao cair a 0 PV, dissipam-se e **se recompõem em 1d4 dias** — não há como matá-las em definitivo, só afastá-las ou retardá-las. **Faro de sangue:** sempre sabem a direção de uma presa que marcaram. **Cabelo de serpentes:** no início do turno dela, cada inimigo adjacente sofre 1d4 perfurante + 1d4 veneno.
+
+**Comportamento:** Caçam juntas um alvo marcado; dissipam-se e voltam dias depois para terminar o serviço.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -1077,9 +1144,11 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Ataques:**
 - **Garras:** 2d8 + 3
-- **Mordida:** 2d6 + 3; alvo testa For DC 16 ou cai no chão
+- **Mordida:** 2d6 + 3; o alvo testa For DC 16 ou fica **Caído**
 
 **Habilidades especiais:** **Maldição lupina:** só sofre dano de **prata** (armas, balas ou objetos de prata). **Qualquer outro material — inclusive bronze celestial e ouro imperial — não o fere** (atravessa, como aço mortal contra monstro). **Regeneração:** +1d8 PV/turno se não foi ferido por prata naquele turno. **Em alcateia:** +2 no acerto. (Lycaon, o líder, é imortal — só a prata o expulsa.)
+
+**Comportamento:** Atacam em alcateia o alvo mais fraco; fogem da prata e voltam quando o portador dela está longe.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -1101,10 +1170,12 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 **No turno:** 1 ataque de Mordida. Olhar Mortal é um Gesto, 1× a cada 2 turnos.
 
 **Ataques:**
-- **Mordida:** 2d6 + **veneno fulminante** (For DC 16 ou 3d6/turno por 3 turnos)
-- **Olhar Mortal** (1× a cada 2 turnos): quem o encara testa For DC 16 ou sofre 4d8 (a vida drena). Lutar pelo reflexo é imune.
+- **Mordida:** 2d6 perfurante + **veneno fulminante**: For DC 16 ou fica **Envenenado** e sofre 3d6 veneno por turno, por 3 turnos
+- **Olhar Mortal** (1× a cada 2 turnos): cada criatura a até 9 m que o encare testa For DC 16 ou sofre 4d8 necrótico. Quem luta de olhos fechados ou pelo reflexo é imune, mas fica **Cego** em relação a ele.
 
-**Habilidades especiais:** **Hálito Murchante** — plantas e criaturas pequenas morrem ao redor; o veneno **corrói armas de aço mortal** (bronze celestial resiste).
+**Habilidades especiais:** **Hálito Murchante:** plantas e bichos pequenos morrem ao redor dele; a Mordida e o veneno estragam armas de aço mortal que o tocam (bronze celestial resiste).
+
+**Comportamento:** Usa o Olhar assim que vê o grupo e se esconde para recarregar; morde quem chega perto.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -1127,10 +1198,12 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 **No turno:** 2 ataques, em qualquer combinação de Clava Descomunal e Arremesso de Pedra.
 
 **Ataques:**
-- **Clava Descomunal:** 4d8 + 5 (**atordoar**, For DC 16)
+- **Clava Descomunal:** 4d8 + 5; o alvo testa For DC 16 ou fica **Atordoado** por 1 turno
 - **Arremesso de Pedra:** 3d8 (alcance 30 m)
 
-**Habilidades especiais:** **Olho único vulnerável** (Des DC 16 → +5 dano + crítico automático). **Faro de sátiro:** rastreia sátiros e semideuses pelo cheiro. **Enganável:** Ulisses o venceu com astúcia, não força — uma solução esperta (Atena/Hermes) rende XP total.
+**Habilidades especiais:** **Olho único:** como o dos Ciclopes (mirar no olho: desvantagem; acerto = crítico automático com +5 de dano). **Faro de sátiro:** rastreia sátiros e semideuses pelo cheiro. **Enganável:** Ulisses o venceu com astúcia, não força — uma solução esperta (Atena/Hermes) rende XP total.
+
+**Comportamento:** Arremessa pedras e depois esmaga; cai em truques bobos e fica furioso quando percebe.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -1154,9 +1227,11 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Ataques:**
 - **Mordida:** 3d10 + 4
-- **Cauda:** 3d8 + 4 (**derrubar**, For DC 16)
+- **Cauda:** 3d8 + 4; o alvo testa For DC 16 ou fica **Caído**
 
 **Habilidades especiais:** **Nunca dorme** — imune a sono e hipnose, salvo **música mágica poderosa** (à la Medéia/Orfeu: solução temática de Apolo/Dionísio). Escamas de bronze (+5 AC, incluso), resistência a fogo.
+
+**Comportamento:** Não sai de perto do que guarda; morde quem se aproxima e derruba com a cauda quem tenta passar.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -1184,9 +1259,11 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Ataques:**
 - **2× Kopis:** 3d8 cada
-- Cobras (1d8 cobras × 1d4 dano cada — corpo a corpo)
+- **Cobras:** cada inimigo adjacente testa Des DC 18 ou sofre 4d4 veneno
 
-**Habilidades especiais:** **Voa.** **Resistência a magia:** cada vez que sofre dano mágico, recupera 1d4 PV. **Cobras venenosas** atacam quem está adjacente.
+**Habilidades especiais:** **Voa.** **Fome de magia:** cada vez que sofre dano de um poder, recupera 1d4 PV depois do dano.
+
+**Comportamento:** Carcereira do Tártaro: ataca quem tenta libertar prisioneiros e persegue fugitivos sem parar.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -1213,6 +1290,8 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Habilidades especiais:** **Imune a charme, medo, paralisia.** Reconhece e respeita filhos de Hades/Plutão (não os ataca).
 
+**Comportamento:** Não deixa ninguém sair do Mundo Inferior; entrar é fácil. Uma bola, música ou comida o distrai por alguns turnos.
+
 **Suvenires (1d20):**
 | Rolagem | Item |
 |---|---|
@@ -1237,9 +1316,11 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Ataques:**
 - **Mordida:** 3d6 + 1
-- **Cuspe de Veneno (1 cabeça por turno):** 2d8
+- **Cuspe de Veneno** (1 cabeça por turno, alcance 9 m): 2d8 ácido; o alvo testa For DC 18 ou fica **Envenenado** e sofre 1d4 veneno por turno, por 3 turnos
 
-**Habilidades especiais:** **Cortar cabeça regenera 2 cabeças** a menos que cauterizada com fogo. Cuspe é venenoso (For DC 18 ou 1d4 dano/turno por 3 turnos).
+**Habilidades especiais:** **Cabeças:** começa com **5**. Cada ataque contra a Hidra mira uma cabeça; a cabeça cai ao perder os 12 PV dela. No início do próximo turno da Hidra, nascem **2 cabeças** no lugar, a menos que o toco tenha sofrido dano de **fogo** depois do corte (máximo de 12 cabeças). A Hidra morre quando não sobra nenhuma.
+
+**Comportamento:** Morde tudo ao alcance e cospe em quem fica longe; não recua e fica mais perigosa a cada cabeça cortada sem fogo.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -1279,10 +1360,12 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | **Encélado** | Atena/Minerva | Imune a ilusão e a truques táticos; incendeia áreas |
 | **Clytius** | Hécate | **Zona morta**: magia falha num raio de 10 m dele; envolto em sombras/fumaça |
 | **Mimas** | Hefesto/Vulcano | Imune a fogo; forja armas na hora (ataques variados) |
-| **Hipólito** | Hermes/Mercúrio | Rápido (2 ações/turno); rouba itens no acerto; impede teleporte/fuga |
+| **Hipólito** | Hermes/Mercúrio | Rápido (2 Feitos por turno); rouba itens no acerto; impede teleporte/fuga |
 | **Orion** | Ártemis/Apolo | Caçador infalível (rastreia qualquer alvo); arco gigante (3d10 à distância) |
 | **Efialtes & Otis** | Dionísio/Baco | Gêmeos teatrais; ilusões e loucura que se voltam contra o grupo |
 | **Damasen** | Ares/Marte | Criado contra a Guerra — mas **pacífico**; gigante bom, aliado em potencial (cânone) |
+
+**Comportamento:** Persegue o filho do deus que odeia e zomba dele; recua para a terra quando está perdendo, para voltar depois.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -1306,12 +1389,14 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Ataques:**
 - **Lança de Guerra Colossal:** 5d10 + 7 (alcance 3 m)
-- **Tempestade Roubada** (raio 15 m): 4d8 elétrico — o poder do próprio Zeus, virado contra os heróis
+- **Tempestade Roubada** (raio 15 m ao redor dele): 4d8 elétrico, Des DC 18 para metade — o poder do próprio Zeus, virado contra os heróis
 
 **Habilidades especiais:**
 - **Anti-Zeus:** imune a dano elétrico e a vento; ataques de raio **o curam** (metade do dano vira PV).
 - **REGRA DO CÂNONE (mais rígida):** só pode ser morto por **Zeus/Júpiter + um semideus** juntos (foi assim que Jason e Júpiter o derrubaram). Qualquer outra combinação apenas o retarda.
 - **Presença de rei:** gigantes aliados a 20 m ganham +2 no acerto e no dano.
+
+**Comportamento:** Comanda os outros gigantes e guarda a Tempestade para quando o grupo se junta; quer humilhar Zeus, não só vencer.
 
 **Suvenires:** itens de campanha — a queda do Rei dos Gigantes é um marco, não um saque.
 
@@ -1330,13 +1415,15 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 **No turno:** 4 ataques, um por cabeça.
 
 **Ataques:**
-- **Cada cabeça:** 4d10 + 7 + efeito elemental (fogo, gelo, raio, veneno — uma diferente cada)
+- **Cada cabeça:** 4d10 + 7, mais o efeito da cabeça: **fogo** (+2d6 fogo), **gelo** (+2d6 frio e −3 m de Deslocamento até o fim do próximo turno do alvo), **raio** (+2d6 elétrico) ou **veneno** (For DC 18 ou **Envenenado**, 2d6 veneno por turno, por 3 turnos)
 
 **Habilidades especiais:**
 - **Regeneração:** +50 PV por turno
 - **Imune a:** charme, medo, paralisia, sono, confusão
-- **Cuspe ambiental:** pode causar tempestades, terremotos, ondas em raio 1 km
+- **Catástrofe:** fora do combate, a passagem dele causa tempestades, terremotos e ondas num raio de 1 km (efeito de cena)
 - **Regra especial (cânone):** **só pode ser derrotado pelos deuses do Olimpo lutando juntos**. Semideuses não podem feri-lo de morte — podem distraí-lo, retardá-lo, machucar, mas não matar. Em *O Último Olimpiano*, os Olimpianos só o venceram quando **Poseidon largou a própria guerra no mar** e se juntou a Zeus e aos outros; juntos o lançaram de volta ao Tártaro. Em campanha, esse momento exige que os PJs convençam ou forcem a união dos deuses divididos.
+
+**Comportamento:** Não luta contra semideuses, passa por cima deles; os heróis só conseguem atrasá-lo.
 
 **Suvenires:** Itens lendários (mestre define ao morrer — armas mitológicas únicas, artefatos divinos).
 
@@ -1357,9 +1444,11 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 **Ataques:**
 - **2× Mordida:** 4d8 cada
 - **Cauda Esmagadora:** 4d8 + 4
-- **Cuspe (cone 10 m):** 5d6 + veneno potente (For DC 18)
+- **Cuspe (cone 10 m):** 5d6 ácido, Des DC 18 para metade; quem falhar também fica **Envenenado** e sofre 1d6 veneno por turno, por 3 turnos
 
 **Habilidades especiais:** **Escamas espessas** (resistência a cortante e perfurante, metade do dano). Algumas variações **voam** (mestre escolhe).
+
+**Comportamento:** Cospe no grupo e depois esmaga quem estiver mais perto; guarda território e não foge.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -1382,10 +1471,12 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 **No turno:** 3 ataques: Presas venenosas e 2 Patas afiadas. A Teia mestra substitui os três.
 
 **Ataques:**
-- **Presas venenosas:** 3d8 + 2d6 veneno (For DC 18 ou +1d6/turno por 3 turnos)
+- **Presas venenosas:** 3d8 + 2d6 veneno (For DC 18 ou fica **Envenenado** e sofre 1d6 veneno por turno, por 3 turnos)
 - **2× Patas afiadas:** 2d8 + 4 cada
 
-**Habilidades especiais:** **Teia mestra:** tece a área (raio 10 m) — alvos testam For DC 18 ou ficam **restritos** (escapam gastando 1 Feito). Lança teia à distância (15 m): For DC 18 ou colado. **Sentir vibrações:** imune a furtividade e invisibilidade enquanto o alvo toca a teia. **Obsessão por Atena:** prioriza filhos de Atena, com +1d6 dano contra eles. **Fraqueza:** é vencida pela própria vaidade — desafios de tecelagem/astúcia podem derrotá-la onde a força falha (uso narrativo).
+**Habilidades especiais:** **Teia mestra** (Feito, no lugar dos ataques): cada criatura num raio de 10 m dela testa For DC 18 ou fica **Restrita** (escapa gastando o Feito e vencendo For DC 18). **Fio de teia** (Gesto, 1× por turno): uma criatura a até 15 m testa For DC 18 ou fica **Restrita** do mesmo jeito. **Sentir vibrações:** imune a furtividade e invisibilidade enquanto o alvo toca a teia. **Obsessão por Atena:** prioriza filhos de Atena, com +1d6 dano contra eles. **Fraqueza:** é vencida pela própria vaidade — desafios de tecelagem/astúcia podem derrotá-la onde a força falha (uso narrativo).
+
+**Comportamento:** Prende o grupo na teia e ataca primeiro os filhos de Atena; aceita um desafio de tecelagem ou astúcia se for provocada.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -1411,6 +1502,8 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 - **Mordida:** 3d8 + 5; no acerto pode **agarrar** e erguer um alvo Médio (For DC 18 para escapar; senão é engolido no turno seguinte, 4d8/turno)
 
 **Habilidades especiais:** **Presa ao penhasco** — não sai da toca; é um perigo de **passagem**, não de perseguição. Cortar uma cabeça não a mata (regenera em 1 dia). O clássico dilema: passar por ela é escolher **perder alguns em vez de todos** (Cila × Caríbdis).
+
+**Comportamento:** Não sai da toca: ataca tudo o que passa a até 15 m e leva quem conseguir agarrar.
 
 **Suvenires:** raramente derrotada; se sim, 15 — Presa (lança +5 dano, mortal contra marinhos).
 
@@ -1465,9 +1558,11 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 - **Distorção Temporal** (raio 10 m): alvos testam Int DC 20 ou ficam **Atordoados** e sem Deslocamento por 1 turno (congelados no tempo)
 
 **Habilidades especiais:**
-- **Senhor do tempo:** 1× por rodada, acelera a si mesmo (uma ação extra) ou retarda um herói (perde o Reflexo e metade do Deslocamento).
+- **Senhor do tempo:** 1× por rodada, acelera a si mesmo (um Feito extra) ou retarda um herói (perde o Reflexo e metade do Deslocamento).
 - **Regeneração:** +40 PV/turno. **Imune** a charme, medo, sono, e a efeitos de tempo.
 - **REGRA ESPECIAL (cânone):** Cronos manifesta-se **possuindo um hospedeiro** (mortal ou semideus). **Não pode ser destruído por dano** — reduzido a 0 PV, é apenas **banido**, e volta a se reformar por eras. Selá-lo de verdade é um ato de **história**, não de combate: libertar/redimir o hospedeiro, uma escolha das Moiras, um sacrifício (à la Luke). O confronto final é narrativo — o HP só mede quanto tempo os heróis aguentam.
+
+**Comportamento:** Fala, oferece acordos e tenta dividir o grupo; usa o tempo para tirar de cena quem é mais perigoso.
 
 **Suvenires:** — (o que Cronos deixa são itens de campanha e consequências, definidos pelo Mestre).
 
@@ -1492,6 +1587,8 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 **Habilidades especiais:**
 - **Força colossal:** derruba estruturas, arremessa pedras de tonelada.
 - **SAÍDA TEMÁTICA (cânone):** Atlas carrega a **maldição do fardo do céu**. Se for **enganado ou forçado a reassumir a abóbada celeste** (uma manobra narrativa engenhosa, ou um teste de Lábia/Imposição *lendário*, DC 22), fica preso de novo — derrota **sem precisar matá-lo**. Fora isso, é combatível, mas brutalmente forte.
+
+**Comportamento:** Luta de frente, com desprezo; foca o líder do grupo e não percebe truques que mexam com o fardo do céu.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -1519,12 +1616,14 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Ataques:**
 - **Golpe Flamejante:** 4d8 + 2d6 fogo
-- **Explosão Solar** (cone 6 m, 1× a cada 2 turnos): 5d6 fogo + alvos testam For DC 18 ou ficam **cegos** por 1 turno
+- **Explosão Solar** (cone 6 m, 1× a cada 2 turnos): 5d6 fogo + alvos testam For DC 18 ou ficam **Cegos** por 1 turno
 
 **Habilidades especiais:**
 - **Aura ofuscante:** inimigos que começam o turno adjacentes testam For DC 18 ou atacam com desvantagem (ofuscados). **Imune a fogo.**
 - **Matável por combate.** No cânone foi *contido* — Grover o aprisionou numa árvore —, mas isso é uma **opção narrativa** de quem não quer (ou não consegue) matá-lo, não a única saída.
-- **Skill opcional (Mestre):** *Nova* — 1× por combate explode em luz (raio 10 m): 6d6 fogo e todos testam For DC 18 ou ficam **cegos** por 2 turnos.
+- **Skill opcional (Mestre):** *Nova* — 1× por combate explode em luz (raio 10 m): 6d6 fogo e todos testam For DC 18 ou ficam **Cegos** por 2 turnos.
+
+**Comportamento:** Queima tudo ao redor e fica no meio do grupo; arrogante, persegue quem o feriu por último.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -1553,6 +1652,8 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 - **Regeneração da Morte:** recupera **30 PV/turno** (governa o próprio fim). Resistência a veneno e a dano necrótico.
 - **Skill opcional (Mestre):** *Toque do Lethe* — pelo toque, o alvo testa Int DC 18 ou **esquece os últimos minutos** (perde concentração e alvos declarados); ou inverta o tema e deixe Jápeto **curar um aliado 3d8/turno**.
 
+**Comportamento:** Empala um herói e luta perto dele; se regenera e espera o grupo cansar.
+
 **Suvenires (1d20):**
 | Rolagem | Item |
 |---|---|
@@ -1580,6 +1681,8 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 - **Manto de Estrelas:** à noite ou sob céu aberto, **+3 AC e regenera 15 PV/turno**.
 - **Skill opcional (Mestre):** *Chuva de Meteoros* — 1× por combate, meteoros caem num raio 10 m: 6d6 (Des DC 18 para metade).
 
+**Comportamento:** Luta à noite ou a céu aberto sempre que pode; arremessa meteoros em quem fica longe.
+
 **Suvenires (1d20):**
 | Rolagem | Item |
 |---|---|
@@ -1605,7 +1708,9 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Habilidades especiais:**
 - **Presciência:** sabe os golpes antes de virem — ataques contra Coio têm **desvantagem** no primeiro turno de cada inimigo; imune a surpresa e flanqueamento.
-- **Skill opcional (Mestre):** *Decreto do Oráculo* — 1× por combate, declara um destino: escolhe um herói e **cancela a próxima ação bem-sucedida** dele ("estava escrito que falharia").
+- **Skill opcional (Mestre):** *Decreto do Oráculo* — 1× por combate, declara um destino: escolhe um herói: o próximo ataque ou teste dele que daria certo vira falha ("estava escrito que falharia").
+
+**Comportamento:** Prevê o grupo: desfaz o plano principal com o Decreto e ataca quem parece estar comandando.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -1628,11 +1733,13 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 
 **Ataques:**
 - **Golpe Titânico:** 4d8 + 5
-- **Poder do Domínio** (o Mestre escolhe conforme o Titã): raio/maré/fogo/estelar — 4d6 + efeito temático
+- **Poder do Domínio** (raio de 6 m num ponto a até 18 m): 4d6 do tipo do domínio (elétrico, frio, fogo, radiante…), Des DC 18 para metade; quem falhar sofre um efeito do tema à escolha do Mestre: **Caído**, **Cego** ou **Restrito** até o fim do próximo turno
 
 **Habilidades especiais:**
 - **Essência do domínio:** resistência ao próprio elemento; um truque ligado ao tema (Prometeu rouba fogo e engana; Oceano invoca água; Têmis impõe a lei antiga).
 - **Sem condição especial:** este Titã **não** tem uma saída conveniente — é derrotado pela força, pela profecia, ou por muita criatividade. Um chefe difícil, e mortal por combate normal.
+
+**Comportamento:** Luta pelo próprio domínio; aceita negociar se o grupo oferecer algo que sirva ao plano dele.
 
 **Suvenires (1d20):**
 | Rolagem | Item |
@@ -1707,6 +1814,8 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 - **Ritual:** a cada rodada em que pelo menos **5 cultistas** gastam o Feito entoando, o ritual avança 1 passo. Com **3 passos**, ele se completa: o monstro que eles servem desperta, ou um monstro presente ganha a variante **Alfa** (Variantes rápidas). Derrubar cultistas até sobrarem menos de 5 interrompe a contagem, mas não a zera.
 - **Fervor:** imunes a Amedrontado e Abalado enquanto o líder deles estiver de pé.
 
+**Comportamento:** Protege o ritual: metade entoa, metade ataca quem se aproxima do altar; fogem quando o líder cai.
+
 #### Senhor Mortal (Imperador)
 > Vilão mortal de poder · Médio · Tier 3 · chefe de arco · Origem mortal (antiga)
 > *Um mortal que roubou um naco de imortalidade e nunca devolveu. Séculos de riqueza, exércitos, monstros na coleira e uma paciência de quem tem todo o tempo do mundo. Não luta: comanda. E quando você finalmente o encara, descobre que matar o corpo é a parte fácil — arrancar as raízes é que leva uma campanha.*
@@ -1725,7 +1834,9 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 - **Arma encantada:** 2d8 + 2 (o Mestre escolhe a arma; é mágica e fere monstros)
 - **Ordem:** um capanga ou monstro aliado a até 18 m que o ouça faz 1 ataque agora, usando o Reflexo dele.
 
-**Habilidades especiais:** **Presença imperial:** os aliados dele são imunes a medo. **Gesto**, 1× por combate: inimigos a até 18 m testam Car DC 16 ou perdem o Deslocamento e o Reflexo no próximo turno deles. **Difícil de matar:** recursos, sósias e fortunas fazem dele um **arco inteiro**, não um combate. Imune a controle mental fraco.
+**Habilidades especiais:** **Presença imperial:** os aliados dele são imunes a medo. **Gesto**, 1× por combate: inimigos a até 18 m testam Car DC 16 ou perdem o Deslocamento e o Reflexo no próximo turno deles. **Difícil de matar:** recursos, sósias e fortunas fazem dele um **arco inteiro**, não um combate. Vantagem nos testes contra **Encantado** e **Fascinado**.
+
+**Comportamento:** Nunca luta primeiro: manda capangas e monstros, foge por uma rota preparada e volta em outro arco.
 
 **Suvenires:** o que um humano deixa — dinheiro, equipamento, documentos, e as **consequências** de tê-lo derrubado.
 
@@ -1742,7 +1853,7 @@ O **XP** de cada monstro (seção 2.2) também serve de **orçamento de ameaça*
 | **Veterano** | +25% PV · ganha 1 manobra tática (desarmar, derrubar ou recuar de graça) · XP +15% | o sobrevivente calejado que já lutou com heróis |
 | **Corrompido (do Tártaro)** | +25% PV · ataques causam +1d6 necrótico · imune a medo · XP +25% | criaturas tocadas pelo abismo |
 | **Faminto / Enfurecido** | +3 no dano · −2 AC (ataca sem se defender) · não recua | besta desesperada, encurralada ou provocada |
-| **Espectral** | metade do dano físico o atravessa (resistência) · move-se por paredes · **vulnerável a bronze celestial** (+50%) | o fantasma persistente da criatura |
+| **Espectral** | metade do dano físico o atravessa (resistência) · move-se por paredes · **fraqueza a bronze celestial** (+50%) | o fantasma persistente da criatura |
 | **Colossal** | dobra o PV e o tamanho · ataques atingem todos os adjacentes ao alvo · −2 iniciativa · XP +50% | a versão "boss" de um monstro comum |
 
 ## 3. Suvenires e drops — regras gerais
