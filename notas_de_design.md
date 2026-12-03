@@ -189,6 +189,13 @@ Leitura de ponta a ponta dos três livros, ficha e aventura. Decisões do autor 
 - **Tique.** Com Súplica ao Acaso (6 PM por Ficha, 2× por turno), as Fichas quase não acabam. Pelo modelo, gastar 2 Refazer por rodada nos ataques de um Tier 4 cortava cerca de 80% do dano dele. Agora, em d20 de **inimigos**, só 1 Ficha por rodada (2 com Avatar de Tique); nos d20 do grupo, sem limite. Fica em torno de 40%, ainda o melhor defensor do grupo, que é o papel dele.
 - **Conferidos e mantidos:** Plano (Brecha a cada 2 turnos), Descarga de Zeus, Luz, Sintonia, Afeto, Sucata (Gambiarra limita +1 AC por criatura), Embalo, Mudas, Espectro, Marcos. Somados, os bônus de AC do grupo (Antecipar, Gambiarra, Azul, Marco, Escapada) dão +3 ou +4 numa rodada boa, e o chefe ainda acerta perto de 35% das vezes.
 
+## Vida dos heróis frágeis (2026-12)
+
+- **Hipótese que não se confirmou.** Achávamos que o conjurador ficava frágil demais no nível alto (cerca de 90 PV contra golpes de 25 a 35). O modelo diz o contrário: um golpe médio de Tier 4 leva cerca de 26% do PV de um filho de Hécate no nível 18, contra 34% de um golpe de Tier 1 no nível 3. A curva de vida acompanha a dos monstros, e um chefe Tier 4 sozinho leva perto de 2 rodadas focando nele, o mesmo que dois monstros de Tier 2 ou 3 nas faixas do meio.
+- **O problema real eram os deuses de 2d6** (Hécate, Hipnos, Terminus). Pela regra de arredondar o número de dados para cima, 3d6 e 4d6 viram 2d6 por nível (média 7), e 2d6 vira 1d6 (média 4). Esses três tinham metade da vida de Ares e caíam em **1,6 a 1,8 rodadas** sob foco nos níveis 8 a 13, contra 2,3 a 3,8 dos outros frágeis. Hécate e Hipnos também não tinham nenhum poder de defesa (Terminus tem vários).
+- **Mudanças.** Deuses de 2d6 ganham **1d6 + 1** por nível (média 5, como Apolo). Hécate ganhou **Véu de Névoa** (1 Sintonia, Reflexo: +2 AC contra um ataque) e Hipnos ganhou **Bocejo** (1 Areia, Reflexo: −2 no ataque de quem o ataca). Com isso, Hécate passa a cair em cerca de 2 rodadas sob foco no nível 8, 2,2 no 13 e 2,8 no 18: ainda o mais frágil do grupo, como cabe a um conjurador, mas não mais um ponto fora da curva.
+- **Não mexemos** na vida geral nem nos PV dos monstros: o orçamento de encontros foi calculado sobre o PV do grupo, e subir a vida de todos deixaria os encontros fáceis.
+
 ---
 
 > O registro completo das decisões de balanceamento/consolidação até a v1.0.0 (atributos, PM, Sangue Plural, Bênção, a rodada de refino de 2026-06, etc.) está na memória do projeto, fora do repositório.

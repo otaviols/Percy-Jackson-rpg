@@ -199,7 +199,7 @@ Algumas linhagens existem, mas quase nunca aparecem: **filhos dos Três Grandes*
 **Pontos de Vida (PV):**
 - PV inicial = **10 + dado do ancestral divino** (ver tabela dos deuses).
 - **Exemplo.** A Mia, filha de Apolo (2d8 de vida), tirou 5 e 7 no dado: 10 + 12 = **22 PV**. Pouco para quem vive na linha de frente — mas ela prefere acertar de longe, com o arco, a apanhar de perto.
-- A cada nível, ganha **metade dos dados do ancestral** — arredonde o **número de dados** para cima: Apolo 2d8 → **1d8**; Zeus/Hades 3d8 → **2d8**; Afrodite/Hefesto/Demeter 3d6 → **2d6**; Atena 4d6 → **2d6**; Ares 4d8 → **2d8**. A cada nível, você escolhe **rolar** esses dados ou pegar a **média deles, arredondada para cima** (valor fixo garantido).
+- A cada nível, ganha **metade dos dados do ancestral** — arredonde o **número de dados** para cima: Apolo 2d8 → **1d8**; Zeus/Hades 3d8 → **2d8**; Afrodite/Hefesto/Demeter 3d6 → **2d6**; Atena 4d6 → **2d6**; Ares 4d8 → **2d8**; Hécate/Hipnos/Terminus 2d6 → **1d6 + 1** (o +1 compensa o salto de 2d6 para 1d6, que deixava esses três com bem menos vida que todos os outros). A cada nível, você escolhe **rolar** esses dados ou pegar a **média deles, arredondada para cima** (valor fixo garantido).
 - **Mortal abençoado (sem linhagem):** PV inicial = **10 + 1d6** (dado mortal). A cada nível, ganha 1d6 adicional (ou 4 fixo, à escolha).
 
 **Pontos de Magia (PM):**

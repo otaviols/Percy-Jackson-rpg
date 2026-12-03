@@ -1339,6 +1339,7 @@ Cada feitiço que você solta deixa a Névoa mais fácil de dobrar.
   - **Estender** (1): o alcance da magia dobra, ou a área dela aumenta 1,5 m de raio.
   - **Apertar** (2): a DC de magia dessa magia aumenta em **2**.
   - **Economizar** (2): a magia custa **metade do PM** (arredonde para cima).
+- **Véu de Névoa** (1 Sintonia, **Reflexo**): quando um ataque te acertaria, a Névoa embaralha a sua posição e você ganha **+2 AC** contra ele.
 
 ### Heranças
 
@@ -1415,6 +1416,7 @@ Você carrega a areia que pesa nos olhos de quem devia estar dormindo.
 - **Gastar** (**Gesto**, 1× por turno):
   - **Pitada** (1): uma criatura a até 9 m testa For (DC de magia); na falha, perde o Reflexo e tem **−2 AC** até o início do próximo turno dela.
   - **Pálpebras** (2): uma criatura a até 9 m que já tenha pelo menos 1 nível de exaustão testa Int (DC de magia); na falha, fica **Inconsciente** (dorme) até o fim do próximo turno dela. Segue a regra especial do sono, mas não conta no limite de 1× por combate dos outros poderes de sono.
+- **Bocejo** (1 Areia, **Reflexo**, fora do limite de 1× por turno): quando uma criatura a até 9 m te ataca, ela boceja no meio do golpe e tem **−2** nesse ataque.
 
 ### Heranças
 
