@@ -126,13 +126,21 @@ O seu corpo guarda eletricidade como uma bateria, e você a solta nos golpes.
 
 ### Traço de Sangue — Maré
 
-O seu poder cresce com a água por perto. A **Maré** diz quanta água você tem à mão; confira no início de cada turno seu (o Mestre arbitra os casos duvidosos).
+Você puxa a água ao seu redor e a solta em golpes, jatos e ondas. A **Maré** diz quanta água você tem à mão (confira no início de cada turno seu; o Mestre arbitra os casos duvidosos), e a água à mão vira **Ondas**, que você gasta como quiser.
 
 | Maré | Situação | Efeito (cada nível inclui os anteriores) |
 |---|---|---|
-| **1 · Molhado** | encharcado, na chuva, ou com pelo menos 1 litro de água a até 3 m (garrafa, pia, fonte) | Seus **poderes de água** custam **2 PM a menos** (mínimo 1). |
-| **2 · Pés na água** | água pelo menos até os tornozelos, ou numa poça ou área criada por um poder seu | **+1 AC**, e no início de cada turno seu você **recupera PV igual ao seu BDP**. |
-| **3 · Submerso** | dentro de um rio, lago ou do mar | **Vantagem** em ataques e testes de For; ninguém consegue te derrubar nem te empurrar contra a sua vontade. |
+| **1 · Molhado** | encharcado, na chuva, ou com pelo menos 1 litro de água a até 3 m (garrafa, pia, fonte) | Ganha **1 Onda** no início de cada turno seu. Seus **poderes de água** custam **2 PM a menos** (mínimo 1). |
+| **2 · Pés na água** | água pelo menos até os tornozelos, ou numa poça ou área criada por um poder seu | No início de cada turno seu, **recupera PV igual ao seu BDP**. O **Golpe de Onda** usa **d8** em vez de d6. |
+| **3 · Submerso** | dentro de um rio, lago ou do mar | Ganha **2 Ondas** no início de cada turno seu (em vez de 1). **Vantagem** em ataques e testes de For; ninguém consegue te derrubar nem te empurrar contra a sua vontade. |
+
+- **Ganhar:** pela Maré, como na tabela, e **1 Onda** quando você acerta um ataque com arma ou um poder de água (no máximo 1 por turno dessa forma; é assim que você ganha Ondas longe da água).
+- **Máximo:** igual ao seu BDP. As Ondas somem no fim do combate.
+- **Gastar** (sem custo de ação, salvo onde está escrito):
+  - **Golpe de Onda:** quando você acerta um ataque ou poder que causa dano, gaste quantas Ondas quiser: **+1d6 contundente** por Onda (d8 em Maré 2 ou mais).
+  - **Correnteza:** 1 Onda, quando você acerta uma criatura: ela é empurrada 3 m para longe ou puxada 3 m na sua direção, sem teste. Se o empurrão a jogar contra uma parede, um obstáculo ou outra criatura, ela fica **Caída**.
+  - **Surfe:** 1 Onda, 1× por turno, no seu turno: um jato de água te leva até 6 m em qualquer direção, inclusive para cima (você precisa terminar em chão firme ou na água), sem provocar Bote.
+  - **Muralha d'Água:** 2 Ondas, como **Reflexo**, quando você ou um aliado a até 3 m é acertado: uma parede de água se ergue e o dano desse ataque cai **1d10 + seu BDP**.
 
 *Poderes de água* são os de Poseidon e Netuno que criam, movem ou usam água (Controle Parcial da Água, Lança de Coral, Maré Crescente e afins).
 
